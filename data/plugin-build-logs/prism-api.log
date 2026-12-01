@@ -47,22 +47,13 @@
 [INFO] 
 [INFO] --- frontend:2.0.2:npm (npm install) @ prism-api ---
 [INFO] Running 'npm ci' in /tmp/plugin-builds/prism-api
-[ERROR] npm warn deprecated glob@10.5.0: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 [INFO] 
-[INFO] added 226 packages, and audited 227 packages in 2s
+[INFO] added 247 packages, and audited 248 packages in 2s
 [INFO] 
-[INFO] 114 packages are looking for funding
+[INFO] 123 packages are looking for funding
 [INFO]   run `npm fund` for details
 [INFO] 
-[INFO] 8 moderate severity vulnerabilities
-[INFO] 
-[INFO] To address issues that do not require attention, run:
-[INFO]   npm audit fix
-[INFO] 
-[INFO] To address all issues (including breaking changes), run:
-[INFO]   npm audit fix --force
-[INFO] 
-[INFO] Run `npm audit` for details.
+[INFO] found 0 vulnerabilities
 [INFO] 
 [INFO] --- localizer:1.31:generate (default) @ prism-api ---
 [INFO] 
@@ -101,22 +92,13 @@
 [INFO] 
 [INFO] --- frontend:2.0.2:npm (npm install) @ prism-api ---
 [INFO] Running 'npm ci' in /tmp/plugin-builds/prism-api
-[ERROR] npm warn deprecated glob@10.5.0: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 [INFO] 
-[INFO] added 226 packages, and audited 227 packages in 2s
+[INFO] added 247 packages, and audited 248 packages in 3s
 [INFO] 
-[INFO] 114 packages are looking for funding
+[INFO] 123 packages are looking for funding
 [INFO]   run `npm fund` for details
 [INFO] 
-[INFO] 8 moderate severity vulnerabilities
-[INFO] 
-[INFO] To address issues that do not require attention, run:
-[INFO]   npm audit fix
-[INFO] 
-[INFO] To address all issues (including breaking changes), run:
-[INFO]   npm audit fix --force
-[INFO] 
-[INFO] Run `npm audit` for details.
+[INFO] found 0 vulnerabilities
 [INFO] 
 [INFO] --- localizer:1.31:generate (default) @ prism-api ---
 [INFO] 
@@ -129,7 +111,7 @@
 [INFO] --- javadoc:3.12.0:javadoc (default) @ prism-api ---
 [INFO] 
 [INFO] --- resources:3.5.0:resources (default-resources) @ prism-api ---
-[INFO] Copying 27 resources from src/main/resources to target/classes
+[INFO] Copying 35 resources from src/main/resources to target/classes
 [INFO] 
 [INFO] --- flatten:1.8.0:flatten (flatten) @ prism-api ---
 [INFO] Generating flattened POM of project io.jenkins.plugins:prism-api:hpi:1.30.0-999999-SNAPSHOT...
@@ -144,7 +126,7 @@
 [INFO] 
 [INFO] --- compiler:3.16.0:compile (default-compile) @ prism-api ---
 [INFO] Recompiling the module because of changed source code.
-[INFO] Compiling 15 source files with javac [debug parameters release 21] to target/classes
+[INFO] Compiling 17 source files with javac [debug parameters release 21] to target/classes
 [INFO] io.jenkins.plugins.prism.PermittedSourceCodeDirectory.DescriptorImpl indexed under hudson.Extension
 [INFO] io.jenkins.plugins.prism.PrismAppearanceConfiguration indexed under hudson.Extension
 [INFO] io.jenkins.plugins.prism.PrismConfiguration indexed under hudson.Extension
@@ -188,6 +170,21 @@
 [INFO] 
 [INFO] --- frontend:2.0.2:npm (npm mvntest) @ prism-api ---
 [INFO] Running 'npm run mvntest' in /tmp/plugin-builds/prism-api
+[INFO] 
+[INFO] > prism-api@1.30.0 mvntest
+[INFO] > vitest run
+[INFO] 
+[INFO] 
+[INFO]  RUN  v5.1.2 /tmp/plugin-builds/prism-api
+[INFO] 
+[INFO]  ✓ src/test/js/source-code.test.js (40 tests) 387ms
+[INFO] 
+[INFO]  Test Files  1 passed (1)
+[INFO]       Tests  40 passed (40)
+[INFO]    Start at  01:12:30
+[INFO]    Duration  1.10s (environment 54%, tests 39%, transform 5%, import 2%)
+[INFO] 
+[INFO] JUNIT report written to /tmp/plugin-builds/prism-api/target/surefire-reports/TEST-vitest.xml
 [INFO] 
 [INFO] --- license:210.v568d0b_a_2b_e44:process (default) @ prism-api ---
 [INFO] Generated /tmp/plugin-builds/prism-api/target/prism-api/WEB-INF/licenses.xml
@@ -250,6 +247,13 @@
 [INFO] 
 [INFO] --- pmd:3.28.0:pmd (run-pmd-javascript) @ prism-api ---
 [INFO] PMD version: 7.29.0-metrics
+[WARNING] 6 javascript problems found:
+/tmp/plugin-builds/prism-api/src/main/resources/io/jenkins/plugins/prism/SourceCodeViewModel/source-code.js:229:14: TypeError: redeclaration of const index.
+/tmp/plugin-builds/prism-api/src/main/resources/io/jenkins/plugins/prism/SourceCodeViewModel/source-code.js:435:23: syntax error
+/tmp/plugin-builds/prism-api/src/main/resources/io/jenkins/plugins/prism/SourceCodeViewModel/source-code.js:444:21: syntax error
+/tmp/plugin-builds/prism-api/src/main/resources/io/jenkins/plugins/prism/SourceCodeViewModel/source-code.js:446:27: syntax error
+/tmp/plugin-builds/prism-api/src/main/resources/io/jenkins/plugins/prism/SourceCodeViewModel/source-code.js:600:11: TypeError: redeclaration of const track.
+/tmp/plugin-builds/prism-api/src/main/resources/io/jenkins/plugins/prism/SourceCodeViewModel/source-code.js:619:27: syntax error
 [INFO] Rendering content with org.apache.maven.skins:maven-fluido-skin:jar:2.0.0-M9 skin
 [INFO] 
 [INFO] >>> pmd:3.28.0:check (run-pmd-javascript) > :pmd @ prism-api >>>
@@ -293,8 +297,8 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.diffplug.spotless.java.ModuleHelper (file:/home/runner/.m2/repository/com/diffplug/spotless/spotless-lib/4.10.4/spotless-lib-4.10.4.jar)
 WARNING: Please consider reporting this to the maintainers of class com.diffplug.spotless.java.ModuleHelper
 WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
-[INFO] Spotless.Java is keeping 27 files clean - 0 needs changes to be clean, 27 were already clean, 0 were skipped because caching determined they were already clean
-[INFO] Sorting file /tmp/pom12239688936818551056.xml
+[INFO] Spotless.Java is keeping 30 files clean - 0 needs changes to be clean, 30 were already clean, 0 were skipped because caching determined they were already clean
+[INFO] Sorting file /tmp/pom17008429610627989325.xml
 [INFO] Pom file is already sorted, exiting
 [INFO] Spotless.Pom is keeping 1 files clean - 0 needs changes to be clean, 1 were already clean, 0 were skipped because caching determined they were already clean
 [INFO] 
@@ -315,6 +319,6 @@ WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  01:17 min
-[INFO] Finished at: 2026-11-24T00:57:29Z
+[INFO] Total time:  01:28 min
+[INFO] Finished at: 2026-12-01T01:13:25Z
 [INFO] ------------------------------------------------------------------------
