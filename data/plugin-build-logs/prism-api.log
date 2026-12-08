@@ -4,7 +4,7 @@
 [WARNING] The POM for org.jenkins-ci.tools:maven-hpi-plugin:jar:3.1841.va_2f3e25d3a_5f is missing, no dependency information available
 [INFO] Artifact org.jenkins-ci.tools:maven-hpi-plugin:jar:3.1841.va_2f3e25d3a_5f is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central (https://repo.maven.apache.org/maven2, default, releases)]
 [INFO] Artifact org.jenkins-ci.tools:maven-hpi-plugin:jar:3.1841.va_2f3e25d3a_5f is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central (https://repo.maven.apache.org/maven2, default, releases)]
-[WARNING] Failed to build parent project for org.jvnet.hudson.plugins:analysis-pom:pom:12.3432.v079fc1460123
+[WARNING] Failed to build parent project for org.jvnet.hudson.plugins:analysis-pom:pom:12.3451.v55e2906fc6ff
 [WARNING] Failed to build parent project for io.jenkins.plugins:prism-api:hpi:1.30.0-999999-SNAPSHOT
 [INFO] 
 [INFO] --------------------< io.jenkins.plugins:prism-api >--------------------
@@ -48,12 +48,17 @@
 [INFO] --- frontend:2.0.2:npm (npm install) @ prism-api ---
 [INFO] Running 'npm ci' in /tmp/plugin-builds/prism-api
 [INFO] 
-[INFO] added 247 packages, and audited 248 packages in 2s
+[INFO] added 247 packages, and audited 248 packages in 11s
 [INFO] 
 [INFO] 123 packages are looking for funding
 [INFO]   run `npm fund` for details
 [INFO] 
-[INFO] found 0 vulnerabilities
+[INFO] 1 low severity vulnerability
+[INFO] 
+[INFO] To address all issues, run:
+[INFO]   npm audit fix
+[INFO] 
+[INFO] Run `npm audit` for details.
 [INFO] 
 [INFO] --- localizer:1.31:generate (default) @ prism-api ---
 [INFO] 
@@ -93,12 +98,17 @@
 [INFO] --- frontend:2.0.2:npm (npm install) @ prism-api ---
 [INFO] Running 'npm ci' in /tmp/plugin-builds/prism-api
 [INFO] 
-[INFO] added 247 packages, and audited 248 packages in 3s
+[INFO] added 247 packages, and audited 248 packages in 9s
 [INFO] 
 [INFO] 123 packages are looking for funding
 [INFO]   run `npm fund` for details
 [INFO] 
-[INFO] found 0 vulnerabilities
+[INFO] 1 low severity vulnerability
+[INFO] 
+[INFO] To address all issues, run:
+[INFO]   npm audit fix
+[INFO] 
+[INFO] Run `npm audit` for details.
 [INFO] 
 [INFO] --- localizer:1.31:generate (default) @ prism-api ---
 [INFO] 
@@ -177,12 +187,12 @@
 [INFO] 
 [INFO]  RUN  v5.1.2 /tmp/plugin-builds/prism-api
 [INFO] 
-[INFO]  ✓ src/test/js/source-code.test.js (40 tests) 387ms
+[INFO]  ✓ src/test/js/source-code.test.js (40 tests) 2026ms
 [INFO] 
 [INFO]  Test Files  1 passed (1)
 [INFO]       Tests  40 passed (40)
-[INFO]    Start at  01:12:30
-[INFO]    Duration  1.10s (environment 54%, tests 39%, transform 5%, import 2%)
+[INFO]    Start at  01:20:33
+[INFO]    Duration  5.03s (environment 53%, tests 44%, transform 3%, import 1%)
 [INFO] 
 [INFO] JUNIT report written to /tmp/plugin-builds/prism-api/target/surefire-reports/TEST-vitest.xml
 [INFO] 
@@ -291,6 +301,32 @@
 [INFO] Error size is 0
 [INFO] No errors/warnings found
 [INFO] 
+[INFO] >>> spotbugs:4.10.5.0:check (run-spotbugs) > :spotbugs @ prism-api >>>
+[INFO] 
+[INFO] --- spotbugs:4.10.5.0:spotbugs (spotbugs) @ prism-api ---
+The following errors occurred during analysis:
+  Unable to read filter: /tmp/plugin-builds/prism-api/target/spotbugs-exclusion-filter.xml : Premature end of file.
+    java.io.IOException: Premature end of file.
+      At edu.umd.cs.findbugs.filter.Filter.<init>(Filter.java:137)
+      At edu.umd.cs.findbugs.FindBugs.configureFilter(FindBugs.java:467)
+      At edu.umd.cs.findbugs.FindBugs2.addFilter(FindBugs2.java:404)
+      At edu.umd.cs.findbugs.FindBugs2.configureFilters(FindBugs2.java:551)
+      At edu.umd.cs.findbugs.FindBugs2.setUserPreferences(FindBugs2.java:505)
+      At edu.umd.cs.findbugs.TextUICommandLine.configureEngine(TextUICommandLine.java:750)
+      At edu.umd.cs.findbugs.FindBugs.processCommandLine(FindBugs.java:354)
+      At edu.umd.cs.findbugs.FindBugs2.main(FindBugs2.java:1222)
+
+[INFO] Done SpotBugs Analysis....
+[INFO] Skipping com.github.spotbugs:spotbugs-maven-plugin:4.10.5.0:spotbugs report goal
+[INFO] 
+[INFO] <<< spotbugs:4.10.5.0:check (run-spotbugs) < :spotbugs @ prism-api <<<
+[INFO] 
+[INFO] 
+[INFO] --- spotbugs:4.10.5.0:check (run-spotbugs) @ prism-api ---
+[INFO] BugInstance size is 0
+[INFO] Error size is 0
+[INFO] No errors/warnings found
+[INFO] 
 [INFO] --- spotless:3.10.4:check (default) @ prism-api ---
 [INFO] Index file does not exist. Fallback to an empty index
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
@@ -298,7 +334,7 @@ WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.diffplug.spotle
 WARNING: Please consider reporting this to the maintainers of class com.diffplug.spotless.java.ModuleHelper
 WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
 [INFO] Spotless.Java is keeping 30 files clean - 0 needs changes to be clean, 30 were already clean, 0 were skipped because caching determined they were already clean
-[INFO] Sorting file /tmp/pom17008429610627989325.xml
+[INFO] Sorting file /tmp/pom302402514781870175.xml
 [INFO] Pom file is already sorted, exiting
 [INFO] Spotless.Pom is keeping 1 files clean - 0 needs changes to be clean, 1 were already clean, 0 were skipped because caching determined they were already clean
 [INFO] 
@@ -319,6 +355,6 @@ WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  01:28 min
-[INFO] Finished at: 2026-12-01T01:13:25Z
+[INFO] Total time:  03:04 min
+[INFO] Finished at: 2026-12-08T01:22:23Z
 [INFO] ------------------------------------------------------------------------
