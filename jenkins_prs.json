@@ -7525,7 +7525,7 @@
     "updatedAt": "2025-04-01T08:24:11Z",
     "user": "gounthar",
     "repository": "jenkinsci/dtkit-plugin",
-    "pluginName": "dtkit",
+    "pluginName": "dtkit-api",
     "labels": null,
     "url": "https://github.com/jenkinsci/dtkit-plugin/pull/17",
     "description": "Hello dtkit developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nWhy is this important?\nJenkins plugins declare a minimum supported Jenkins version.\nThe minimum Jenkins version is a useful way for plugin developers to indicate the range of Jenkins versions they are willing to support and test.\nSee the developer documentation to learn more about the recommended minimum Jenkins version.\nThe current minimum required Jenkins version is 2.462.3, which is why this pull request has been made.\nIf the plugin is already using the plugin bill of materials, then the bill of materials also needs to be updated with the matching artifactId for the minimum required Jenkins version.\nI can't see any change to the Jenkins version, how come?\nThis means your plugin POM was already using the 2.462.3 version but still required a few adjustments.\nThe checks fail, why?\nFor security reasons, the Jenkins infrastructure does not execute Jenkinsfiles proposed in pull requests.\nInstead, it builds the code using the Jenkinsfile from the default branch.\nIn this case, the existing Jenkinsfile specifies Java 8, not Java 11, which is causing the check to fail.\nTo resolve this,\na maintainer can replay the failed build\nby substituting the current Jenkinsfile content with our proposed changes using the \"replay the build\"\nfeature in Jenkins.\nPlease let us know if you need any assistance with this process.\nThanks for taking the time to review this PR.\n🙏",
@@ -13593,5 +13593,603 @@
     "url": "https://github.com/jenkinsci/swarm-agents-cloud-plugin/pull/36",
     "description": "Reverts the \u003cdevelopers\u003e section added in #35.\nWhy\nPer review feedback from @jonesbusy on #35: the \u003cdevelopers\u003e tag in pom.xml has been deprecated for years. The source of truth for plugin maintainers/developers is the Repository Permission Updater (RPU), and this plugin is already correctly declared there:\n# jenkins-infra/repository-permissions-updater/permissions/plugin-swarm-agents-cloud.yml\ndevelopers:\n- \"aronmav\"\nThe plugin-modernizer-tool even ships an OpenRewrite recipe (RemoveDevelopersTag) that strips this tag, since it is redundant metadata that diverges from the RPU.\nSo the pom needs no \u003cdevelopers\u003e section — removing it aligns the plugin with current Jenkins infrastructure standards.",
     "checkStatus": "SUCCESS"
+  },
+  {
+    "number": 58,
+    "title": "refactor(tests): Migrate tests to JUnit 5",
+    "state": "MERGED",
+    "createdAt": "2026-12-06T17:32:36Z",
+    "updatedAt": "2026-12-07T10:45:13Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/mysql-api-plugin",
+    "pluginName": "mysql-api",
+    "labels": null,
+    "url": "https://github.com/jenkinsci/mysql-api-plugin/pull/58",
+    "description": "Hello mysql-api developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipe to modernize the plugin:\n\n    Migrate to JUnit 5\n    io.jenkins.tools.pluginmodernizer.MigrateToJUnit5\n    Migrate tests to JUnit5.\n\nJUnit 5 migration\nThis recipe can make the following changes:\n\nSet ban-junit4-imports.skip to false to check for remaining JUnit 4 imports",
+    "checkStatus": "SUCCESS"
+  },
+  {
+    "number": 116,
+    "title": "refactor(tests): Migrate tests to JUnit 5",
+    "state": "MERGED",
+    "createdAt": "2026-12-06T17:30:36Z",
+    "updatedAt": "2026-12-07T10:43:37Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/mariadb-api-plugin",
+    "pluginName": "mariadb-api",
+    "labels": [
+      "chore"
+    ],
+    "url": "https://github.com/jenkinsci/mariadb-api-plugin/pull/116",
+    "description": "Hello mariadb-api developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipe to modernize the plugin:\n\n    Migrate to JUnit 5\n    io.jenkins.tools.pluginmodernizer.MigrateToJUnit5\n    Migrate tests to JUnit5.\n\nJUnit 5 migration\nThis recipe can make the following changes:\n\nSet ban-junit4-imports.skip to false to check for remaining JUnit 4 imports",
+    "checkStatus": "SUCCESS"
+  },
+  {
+    "number": 54,
+    "title": "refactor(tests): Migrate tests to JUnit 5",
+    "state": "MERGED",
+    "createdAt": "2026-12-06T09:46:49Z",
+    "updatedAt": "2026-12-06T09:53:45Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/simple-priority-sorter-plugin",
+    "pluginName": "simple-priority-sorter",
+    "labels": null,
+    "url": "https://github.com/jenkinsci/simple-priority-sorter-plugin/pull/54",
+    "description": "Hello simple-priority-sorter developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipe to modernize the plugin:\n\n    Migrate to JUnit 5\n    io.jenkins.tools.pluginmodernizer.MigrateToJUnit5\n    Migrate tests to JUnit5.\n\nJUnit 5 migration\nThis recipe can make the following changes:\n\nRemove public visibility from test classes and methods",
+    "checkStatus": "PENDING"
+  },
+  {
+    "number": 41,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "MERGED",
+    "createdAt": "2026-12-04T09:02:55Z",
+    "updatedAt": "2026-12-04T09:39:26Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/webhook-secret-credentials-provider-plugin",
+    "pluginName": "webhook-secret-credentials-provider",
+    "labels": [
+      "developer"
+    ],
+    "url": "https://github.com/jenkinsci/webhook-secret-credentials-provider-plugin/pull/41",
+    "description": "Hello webhook-secret-credentials-provider developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.\nPlugin dependencies\nThe Jenkins plugin BOM is added or updated to match the baseline.",
+    "checkStatus": "SUCCESS"
+  },
+  {
+    "number": 53,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "MERGED",
+    "createdAt": "2026-12-04T09:00:18Z",
+    "updatedAt": "2026-12-04T09:39:45Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/simple-priority-sorter-plugin",
+    "pluginName": "simple-priority-sorter",
+    "labels": [
+      "developer"
+    ],
+    "url": "https://github.com/jenkinsci/simple-priority-sorter-plugin/pull/53",
+    "description": "Hello simple-priority-sorter developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.\nPlugin dependencies\nThe Jenkins plugin BOM is added or updated to match the baseline.",
+    "checkStatus": "SUCCESS"
+  },
+  {
+    "number": 337,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "MERGED",
+    "createdAt": "2026-12-04T08:58:11Z",
+    "updatedAt": "2026-12-04T09:39:52Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/skip-notifications-trait-plugin",
+    "pluginName": "skip-notifications-trait",
+    "labels": [
+      "developer"
+    ],
+    "url": "https://github.com/jenkinsci/skip-notifications-trait-plugin/pull/337",
+    "description": "Hello skip-notifications-trait developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.\nPlugin dependencies\nThe Jenkins plugin BOM is added or updated to match the baseline.",
+    "checkStatus": "SUCCESS"
+  },
+  {
+    "number": 155,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "MERGED",
+    "createdAt": "2026-12-04T08:55:47Z",
+    "updatedAt": "2026-12-04T10:31:53Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/scm-filter-branch-pr-plugin",
+    "pluginName": "scm-filter-branch-pr",
+    "labels": [
+      "dependencies"
+    ],
+    "url": "https://github.com/jenkinsci/scm-filter-branch-pr-plugin/pull/155",
+    "description": "Hello scm-filter-branch-pr developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.\nPlugin dependencies\nThe Jenkins plugin BOM is added or updated to match the baseline.",
+    "checkStatus": "SUCCESS"
+  },
+  {
+    "number": 91,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "CLOSED",
+    "createdAt": "2026-12-04T08:54:01Z",
+    "updatedAt": "2026-12-04T14:25:09Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/s3-jobcacher-storage-plugin",
+    "pluginName": "s3-jobcacher-storage",
+    "labels": [
+      "developer"
+    ],
+    "url": "https://github.com/jenkinsci/s3-jobcacher-storage-plugin/pull/91",
+    "description": "Hello s3-jobcacher-storage developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.\nPlugin dependencies\nThe Jenkins plugin BOM is added or updated to match the baseline.",
+    "checkStatus": "FAILURE"
+  },
+  {
+    "number": 83,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "MERGED",
+    "createdAt": "2026-12-04T08:48:42Z",
+    "updatedAt": "2026-12-04T14:17:06Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/pipeline-cps-oras-plugin",
+    "pluginName": "pipeline-cps-oras",
+    "labels": [
+      "developer"
+    ],
+    "url": "https://github.com/jenkinsci/pipeline-cps-oras-plugin/pull/83",
+    "description": "Hello pipeline-cps-oras developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.\nPlugin dependencies\nThe Jenkins plugin BOM is added or updated to match the baseline.",
+    "checkStatus": "SUCCESS"
+  },
+  {
+    "number": 81,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "MERGED",
+    "createdAt": "2026-12-04T08:46:23Z",
+    "updatedAt": "2026-12-04T14:17:12Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/pipeline-lib-oras-plugin",
+    "pluginName": "pipeline-lib-oras",
+    "labels": [
+      "developer"
+    ],
+    "url": "https://github.com/jenkinsci/pipeline-lib-oras-plugin/pull/81",
+    "description": "Hello pipeline-lib-oras developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.\nPlugin dependencies\nThe Jenkins plugin BOM is added or updated to match the baseline.",
+    "checkStatus": "SUCCESS"
+  },
+  {
+    "number": 285,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "CLOSED",
+    "createdAt": "2026-12-04T08:43:23Z",
+    "updatedAt": "2026-12-04T14:17:19Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/pipeline-npm-plugin",
+    "pluginName": "pipeline-npm",
+    "labels": null,
+    "url": "https://github.com/jenkinsci/pipeline-npm-plugin/pull/285",
+    "description": "Hello pipeline-npm developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.",
+    "checkStatus": "FAILURE"
+  },
+  {
+    "number": 105,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "MERGED",
+    "createdAt": "2026-12-04T08:41:02Z",
+    "updatedAt": "2026-12-04T14:21:40Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/pipeline-cps-http-plugin",
+    "pluginName": "pipeline-cps-http",
+    "labels": [
+      "developer"
+    ],
+    "url": "https://github.com/jenkinsci/pipeline-cps-http-plugin/pull/105",
+    "description": "Hello pipeline-cps-http developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.\nPlugin dependencies\nThe Jenkins plugin BOM is added or updated to match the baseline.",
+    "checkStatus": "SUCCESS"
+  },
+  {
+    "number": 183,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "MERGED",
+    "createdAt": "2026-12-04T08:38:17Z",
+    "updatedAt": "2026-12-04T14:22:02Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/parameter-separator-plugin",
+    "pluginName": "parameter-separator",
+    "labels": [
+      "developer"
+    ],
+    "url": "https://github.com/jenkinsci/parameter-separator-plugin/pull/183",
+    "description": "Hello parameter-separator developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.\nPlugin dependencies\nThe Jenkins plugin BOM is added or updated to match the baseline.",
+    "checkStatus": "SUCCESS"
+  },
+  {
+    "number": 347,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "MERGED",
+    "createdAt": "2026-12-04T08:35:18Z",
+    "updatedAt": "2026-12-04T14:22:19Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/openshift-k8s-credentials-plugin",
+    "pluginName": "openshift-k8s-credentials",
+    "labels": [
+      "developer"
+    ],
+    "url": "https://github.com/jenkinsci/openshift-k8s-credentials-plugin/pull/347",
+    "description": "Hello openshift-k8s-credentials developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.\nPlugin dependencies\nThe Jenkins plugin BOM is added or updated to match the baseline.",
+    "checkStatus": "SUCCESS"
+  },
+  {
+    "number": 206,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "MERGED",
+    "createdAt": "2026-12-04T08:33:00Z",
+    "updatedAt": "2026-12-04T14:22:44Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/nunit-plugin",
+    "pluginName": "nunit",
+    "labels": [
+      "developer"
+    ],
+    "url": "https://github.com/jenkinsci/nunit-plugin/pull/206",
+    "description": "Hello nunit developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.\nPlugin dependencies\nThe Jenkins plugin BOM is added or updated to match the baseline.",
+    "checkStatus": "SUCCESS"
+  },
+  {
+    "number": 245,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "MERGED",
+    "createdAt": "2026-12-04T08:29:26Z",
+    "updatedAt": "2026-12-04T08:37:14Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/next-executions-plugin",
+    "pluginName": "next-executions",
+    "labels": [
+      "developer"
+    ],
+    "url": "https://github.com/jenkinsci/next-executions-plugin/pull/245",
+    "description": "Hello next-executions developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.\nPlugin dependencies\nThe Jenkins plugin BOM is added or updated to match the baseline.",
+    "checkStatus": "SUCCESS"
+  },
+  {
+    "number": 197,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "MERGED",
+    "createdAt": "2026-12-04T08:26:31Z",
+    "updatedAt": "2026-12-04T14:25:01Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/login-theme-plugin",
+    "pluginName": "login-theme",
+    "labels": [
+      "developer"
+    ],
+    "url": "https://github.com/jenkinsci/login-theme-plugin/pull/197",
+    "description": "Hello login-theme developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.\nPlugin dependencies\nThe Jenkins plugin BOM is added or updated to match the baseline.",
+    "checkStatus": "SUCCESS"
+  },
+  {
+    "number": 390,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "MERGED",
+    "createdAt": "2026-12-04T08:24:08Z",
+    "updatedAt": "2026-12-04T14:24:34Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/locale-plugin",
+    "pluginName": "locale",
+    "labels": [
+      "developer"
+    ],
+    "url": "https://github.com/jenkinsci/locale-plugin/pull/390",
+    "description": "Hello locale developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.\nPlugin dependencies\nThe Jenkins plugin BOM is added or updated to match the baseline.",
+    "checkStatus": "SUCCESS"
+  },
+  {
+    "number": 40,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "MERGED",
+    "createdAt": "2026-12-04T08:21:42Z",
+    "updatedAt": "2026-12-04T14:24:16Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/oras-parameters-plugin",
+    "pluginName": "oras-parameters",
+    "labels": [
+      "dependencies"
+    ],
+    "url": "https://github.com/jenkinsci/oras-parameters-plugin/pull/40",
+    "description": "Hello oras-parameters developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.\nPlugin dependencies\nThe Jenkins plugin BOM is added or updated to match the baseline.",
+    "checkStatus": "SUCCESS"
+  },
+  {
+    "number": 133,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "MERGED",
+    "createdAt": "2026-12-04T08:19:02Z",
+    "updatedAt": "2026-12-04T14:26:47Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/jobcacher-oras-storage-plugin",
+    "pluginName": "jobcacher-oras-storage",
+    "labels": [
+      "developer"
+    ],
+    "url": "https://github.com/jenkinsci/jobcacher-oras-storage-plugin/pull/133",
+    "description": "Hello jobcacher-oras-storage developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.\nPlugin dependencies\nThe Jenkins plugin BOM is added or updated to match the baseline.",
+    "checkStatus": "FAILURE"
+  },
+  {
+    "number": 148,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "MERGED",
+    "createdAt": "2026-12-04T08:15:39Z",
+    "updatedAt": "2026-12-04T14:23:57Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/jobcacher-artifactory-storage-plugin",
+    "pluginName": "jobcacher-artifactory-storage",
+    "labels": [
+      "developer"
+    ],
+    "url": "https://github.com/jenkinsci/jobcacher-artifactory-storage-plugin/pull/148",
+    "description": "Hello jobcacher-artifactory-storage developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.\nPlugin dependencies\nThe Jenkins plugin BOM is added or updated to match the baseline.",
+    "checkStatus": "SUCCESS"
+  },
+  {
+    "number": 15,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "MERGED",
+    "createdAt": "2026-12-04T08:13:17Z",
+    "updatedAt": "2026-12-04T18:20:02Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/oras-artifact-manager-plugin",
+    "pluginName": "oras-artifact-manager",
+    "labels": [
+      "dependencies"
+    ],
+    "url": "https://github.com/jenkinsci/oras-artifact-manager-plugin/pull/15",
+    "description": "Hello oras-artifact-manager developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.\nPlugin dependencies\nThe Jenkins plugin BOM is added or updated to match the baseline.",
+    "checkStatus": "FAILURE"
+  },
+  {
+    "number": 78,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "MERGED",
+    "createdAt": "2026-12-04T08:05:12Z",
+    "updatedAt": "2026-12-04T14:23:26Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/jcaptcha-plugin",
+    "pluginName": "jcaptcha-plugin",
+    "labels": [
+      "developer"
+    ],
+    "url": "https://github.com/jenkinsci/jcaptcha-plugin/pull/78",
+    "description": "Hello jcaptcha-plugin developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.\nPlugin dependencies\nThe Jenkins plugin BOM is added or updated to match the baseline.",
+    "checkStatus": "SUCCESS"
+  },
+  {
+    "number": 285,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "MERGED",
+    "createdAt": "2026-12-04T08:03:24Z",
+    "updatedAt": "2026-12-04T14:29:29Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/hidden-parameter-plugin",
+    "pluginName": "hidden-parameter",
+    "labels": [
+      "developer"
+    ],
+    "url": "https://github.com/jenkinsci/hidden-parameter-plugin/pull/285",
+    "description": "Hello hidden-parameter developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.\nPlugin dependencies\nThe Jenkins plugin BOM is added or updated to match the baseline.",
+    "checkStatus": "FAILURE"
+  },
+  {
+    "number": 66,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "MERGED",
+    "createdAt": "2026-12-04T08:00:43Z",
+    "updatedAt": "2026-12-04T14:26:24Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/git-version-monitor-plugin",
+    "pluginName": "git-version-monitor",
+    "labels": [
+      "developer"
+    ],
+    "url": "https://github.com/jenkinsci/git-version-monitor-plugin/pull/66",
+    "description": "Hello git-version-monitor developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.\nPlugin dependencies\nThe Jenkins plugin BOM is added or updated to match the baseline.",
+    "checkStatus": "SUCCESS"
+  },
+  {
+    "number": 326,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "MERGED",
+    "createdAt": "2026-12-04T07:58:06Z",
+    "updatedAt": "2026-12-04T14:26:00Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/gitlab-kubernetes-credentials-plugin",
+    "pluginName": "gitlab-kubernetes-credentials",
+    "labels": [
+      "developer"
+    ],
+    "url": "https://github.com/jenkinsci/gitlab-kubernetes-credentials-plugin/pull/326",
+    "description": "Hello gitlab-kubernetes-credentials developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.\nPlugin dependencies\nThe Jenkins plugin BOM is added or updated to match the baseline.",
+    "checkStatus": "SUCCESS"
+  },
+  {
+    "number": 229,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "MERGED",
+    "createdAt": "2026-12-04T07:53:32Z",
+    "updatedAt": "2026-12-04T14:25:44Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/file-operations-plugin",
+    "pluginName": "file-operations",
+    "labels": [
+      "developer"
+    ],
+    "url": "https://github.com/jenkinsci/file-operations-plugin/pull/229",
+    "description": "Hello file-operations developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.\nPlugin dependencies\nThe Jenkins plugin BOM is added or updated to match the baseline.",
+    "checkStatus": "SUCCESS"
+  },
+  {
+    "number": 70,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "MERGED",
+    "createdAt": "2026-12-04T07:49:54Z",
+    "updatedAt": "2026-12-04T08:01:31Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/extended-read-permission-plugin",
+    "pluginName": "extended-read-permission",
+    "labels": [
+      "dependencies"
+    ],
+    "url": "https://github.com/jenkinsci/extended-read-permission-plugin/pull/70",
+    "description": "Hello extended-read-permission developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.",
+    "checkStatus": "SUCCESS"
+  },
+  {
+    "number": 216,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "MERGED",
+    "createdAt": "2026-12-04T07:48:01Z",
+    "updatedAt": "2026-12-04T08:01:42Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/extra-tool-installers-plugin",
+    "pluginName": "extra-tool-installers",
+    "labels": [
+      "developer"
+    ],
+    "url": "https://github.com/jenkinsci/extra-tool-installers-plugin/pull/216",
+    "description": "Hello extra-tool-installers developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.\nPlugin dependencies\nThe Jenkins plugin BOM is added or updated to match the baseline.",
+    "checkStatus": "SUCCESS"
+  },
+  {
+    "number": 185,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "MERGED",
+    "createdAt": "2026-12-04T07:45:35Z",
+    "updatedAt": "2026-12-04T08:02:03Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/extension-filter-plugin",
+    "pluginName": "extension-filter",
+    "labels": [
+      "developer"
+    ],
+    "url": "https://github.com/jenkinsci/extension-filter-plugin/pull/185",
+    "description": "Hello extension-filter developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.\nPlugin dependencies\nThe Jenkins plugin BOM is added or updated to match the baseline.",
+    "checkStatus": "SUCCESS"
+  },
+  {
+    "number": 42,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "MERGED",
+    "createdAt": "2026-12-04T07:43:13Z",
+    "updatedAt": "2026-12-04T08:01:52Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/exclusive-labels-plugin",
+    "pluginName": "exclusive-label-plugin",
+    "labels": [
+      "developer"
+    ],
+    "url": "https://github.com/jenkinsci/exclusive-labels-plugin/pull/42",
+    "description": "Hello exclusive-label-plugin developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.\nPlugin dependencies\nThe Jenkins plugin BOM is added or updated to match the baseline.",
+    "checkStatus": "SUCCESS"
+  },
+  {
+    "number": 151,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "MERGED",
+    "createdAt": "2026-12-04T07:33:11Z",
+    "updatedAt": "2026-12-04T08:02:14Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/coverage-badges-extension-plugin",
+    "pluginName": "coverage-badges-extension",
+    "labels": [
+      "developer"
+    ],
+    "url": "https://github.com/jenkinsci/coverage-badges-extension-plugin/pull/151",
+    "description": "Hello coverage-badges-extension developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.\nPlugin dependencies\nThe Jenkins plugin BOM is added or updated to match the baseline.",
+    "checkStatus": "SUCCESS"
+  },
+  {
+    "number": 123,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "MERGED",
+    "createdAt": "2026-12-04T07:30:43Z",
+    "updatedAt": "2026-12-04T08:02:24Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/build-history-metrics-plugin",
+    "pluginName": "build-history-metrics-plugin",
+    "labels": [
+      "developer"
+    ],
+    "url": "https://github.com/jenkinsci/build-history-metrics-plugin/pull/123",
+    "description": "Hello build-history-metrics-plugin developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.\nPlugin dependencies\nThe Jenkins plugin BOM is added or updated to match the baseline.",
+    "checkStatus": "SUCCESS"
+  },
+  {
+    "number": 200,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "OPEN",
+    "createdAt": "2026-12-04T07:26:39Z",
+    "updatedAt": "2026-12-04T07:26:41Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/artifactory-artifact-manager-plugin",
+    "pluginName": "artifactory-artifact-manager",
+    "labels": [
+      "developer"
+    ],
+    "url": "https://github.com/jenkinsci/artifactory-artifact-manager-plugin/pull/200",
+    "description": "Hello artifactory-artifact-manager developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.\nPlugin dependencies\nThe Jenkins plugin BOM is added or updated to match the baseline.",
+    "checkStatus": "FAILURE"
+  },
+  {
+    "number": 18,
+    "title": "chore(pom): Use recommended core version 2.568.3",
+    "state": "MERGED",
+    "createdAt": "2026-12-03T16:45:45Z",
+    "updatedAt": "2026-12-03T17:08:48Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/oras-scm-plugin",
+    "pluginName": "oras-scm",
+    "labels": [
+      "dependencies"
+    ],
+    "url": "https://github.com/jenkinsci/oras-scm-plugin/pull/18",
+    "description": "Hello oras-scm developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version\n    io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion\n    Upgrade to the latest recommended core version and ensure the BOM matches the core version.\n\nJenkins baseline or plugin BOM\nThe Jenkins baseline or plugin BOM is updated. Check pom.xml for the baseline and dependency changes. See the developer documentation for guidance on choosing a baseline.\nPlugin dependencies\nThe Jenkins plugin BOM is added or updated to match the baseline.",
+    "checkStatus": "SUCCESS"
+  },
+  {
+    "number": 5,
+    "title": "chore(github): Add CODEOWNERS",
+    "state": "OPEN",
+    "createdAt": "2026-12-02T14:33:37Z",
+    "updatedAt": "2026-12-02T14:33:37Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/icescrum-plugin",
+    "pluginName": "icescrum",
+    "labels": null,
+    "url": "https://github.com/jenkinsci/icescrum-plugin/pull/5",
+    "description": "Hello icescrum developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Add CODEOWNERS file\n    io.jenkins.tools.pluginmodernizer.AddCodeOwner\n    Adds a CODEOWNERS file to a Jenkins plugin.\n\nWhy is this important?\nTo improve GitHub integration and enhance the plugin health score.\nTesting Done\nNone. We rely on GitHub checks of the pull request.",
+    "checkStatus": "UNKNOWN"
+  },
+  {
+    "number": 4,
+    "title": "Require 2.346.3",
+    "state": "OPEN",
+    "createdAt": "2026-12-02T14:25:30Z",
+    "updatedAt": "2026-12-02T14:25:30Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/icescrum-plugin",
+    "pluginName": "icescrum",
+    "labels": null,
+    "url": "https://github.com/jenkinsci/icescrum-plugin/pull/4",
+    "description": "Hello icescrum developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Upgrade to latest LTS core version supporting Java 8\n    io.jenkins.tools.pluginmodernizer.UpgradeToLatestJava8CoreVersion\n    Upgrade to latest LTS core version supporting Java 8.",
+    "checkStatus": "UNKNOWN"
+  },
+  {
+    "number": 17,
+    "title": "Applied recipe UseJsonApiPlugin",
+    "state": "CLOSED",
+    "createdAt": "2026-12-01T15:26:13Z",
+    "updatedAt": "2026-12-01T15:27:16Z",
+    "user": "jonesbusy",
+    "repository": "jenkinsci/oras-scm-plugin",
+    "pluginName": "oras-scm",
+    "labels": [
+      "developer"
+    ],
+    "url": "https://github.com/jenkinsci/oras-scm-plugin/pull/17",
+    "description": "Hello oras-scm developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipes to modernize the plugin:\n\n    Use JSON API plugin instead of direct dependency\n    io.jenkins.tools.pluginmodernizer.UseJsonApiPlugin\n    Use JSON API plugin instead of direct dependency",
+    "checkStatus": "PENDING"
   }
 ]
