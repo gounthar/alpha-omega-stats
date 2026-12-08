@@ -4,7 +4,7 @@
 [WARNING] The POM for org.jenkins-ci.tools:maven-hpi-plugin:jar:3.1841.va_2f3e25d3a_5f is missing, no dependency information available
 [INFO] Artifact org.jenkins-ci.tools:maven-hpi-plugin:jar:3.1841.va_2f3e25d3a_5f is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central (https://repo.maven.apache.org/maven2, default, releases)]
 [INFO] Artifact org.jenkins-ci.tools:maven-hpi-plugin:jar:3.1841.va_2f3e25d3a_5f is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [central (https://repo.maven.apache.org/maven2, default, releases)]
-[WARNING] Failed to build parent project for org.jvnet.hudson.plugins:analysis-pom:pom:12.3432.v079fc1460123
+[WARNING] Failed to build parent project for org.jvnet.hudson.plugins:analysis-pom:pom:12.3451.v55e2906fc6ff
 [WARNING] Failed to build parent project for io.jenkins.plugins:data-tables-api:hpi:2.3.8-999999-SNAPSHOT
 [INFO] 
 [INFO] -----------------< io.jenkins.plugins:data-tables-api >-----------------
@@ -48,7 +48,7 @@
 [INFO] Running 'npm ci' in /tmp/plugin-builds/data-tables-api
 [ERROR] npm warn deprecated glob@10.5.0: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 [INFO] 
-[INFO] added 239 packages, and audited 240 packages in 2s
+[INFO] added 239 packages, and audited 240 packages in 5s
 [INFO] 
 [INFO] 114 packages are looking for funding
 [INFO]   run `npm fund` for details
@@ -102,7 +102,7 @@
 [INFO] Running 'npm ci' in /tmp/plugin-builds/data-tables-api
 [ERROR] npm warn deprecated glob@10.5.0: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 [INFO] 
-[INFO] added 239 packages, and audited 240 packages in 3s
+[INFO] added 239 packages, and audited 240 packages in 4s
 [INFO] 
 [INFO] 114 packages are looking for funding
 [INFO]   run `npm fund` for details
@@ -294,6 +294,32 @@
 [INFO] Error size is 0
 [INFO] No errors/warnings found
 [INFO] 
+[INFO] >>> spotbugs:4.10.5.0:check (run-spotbugs) > :spotbugs @ data-tables-api >>>
+[INFO] 
+[INFO] --- spotbugs:4.10.5.0:spotbugs (spotbugs) @ data-tables-api ---
+The following errors occurred during analysis:
+  Unable to read filter: /tmp/plugin-builds/data-tables-api/target/spotbugs-exclusion-filter.xml : Premature end of file.
+    java.io.IOException: Premature end of file.
+      At edu.umd.cs.findbugs.filter.Filter.<init>(Filter.java:137)
+      At edu.umd.cs.findbugs.FindBugs.configureFilter(FindBugs.java:467)
+      At edu.umd.cs.findbugs.FindBugs2.addFilter(FindBugs2.java:404)
+      At edu.umd.cs.findbugs.FindBugs2.configureFilters(FindBugs2.java:551)
+      At edu.umd.cs.findbugs.FindBugs2.setUserPreferences(FindBugs2.java:505)
+      At edu.umd.cs.findbugs.TextUICommandLine.configureEngine(TextUICommandLine.java:750)
+      At edu.umd.cs.findbugs.FindBugs.processCommandLine(FindBugs.java:354)
+      At edu.umd.cs.findbugs.FindBugs2.main(FindBugs2.java:1222)
+
+[INFO] Done SpotBugs Analysis....
+[INFO] Skipping com.github.spotbugs:spotbugs-maven-plugin:4.10.5.0:spotbugs report goal
+[INFO] 
+[INFO] <<< spotbugs:4.10.5.0:check (run-spotbugs) < :spotbugs @ data-tables-api <<<
+[INFO] 
+[INFO] 
+[INFO] --- spotbugs:4.10.5.0:check (run-spotbugs) @ data-tables-api ---
+[INFO] BugInstance size is 0
+[INFO] Error size is 0
+[INFO] No errors/warnings found
+[INFO] 
 [INFO] --- spotless:3.10.4:check (default) @ data-tables-api ---
 [INFO] Index file does not exist. Fallback to an empty index
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
@@ -301,7 +327,7 @@ WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.diffplug.spotle
 WARNING: Please consider reporting this to the maintainers of class com.diffplug.spotless.java.ModuleHelper
 WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
 [INFO] Spotless.Java is keeping 11 files clean - 0 needs changes to be clean, 11 were already clean, 0 were skipped because caching determined they were already clean
-[INFO] Sorting file /tmp/pom13634747293958650016.xml
+[INFO] Sorting file /tmp/pom9948614115087902002.xml
 [INFO] Pom file is already sorted, exiting
 [INFO] Spotless.Pom is keeping 1 files clean - 0 needs changes to be clean, 1 were already clean, 0 were skipped because caching determined they were already clean
 [INFO] 
@@ -322,6 +348,6 @@ WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  01:12 min
-[INFO] Finished at: 2026-12-01T01:05:22Z
+[INFO] Total time:  01:45 min
+[INFO] Finished at: 2026-12-08T01:09:51Z
 [INFO] ------------------------------------------------------------------------

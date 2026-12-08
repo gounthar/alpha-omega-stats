@@ -4,10 +4,10 @@
 [WARNING] The POM for org.jenkins-ci.tools:maven-hpi-plugin:jar:3.1841.va_2f3e25d3a_5f is missing, no dependency information available
 [INFO] Artifact org.jenkins-ci.tools:maven-hpi-plugin:jar:3.1841.va_2f3e25d3a_5f is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [incrementals (https://repo.jenkins-ci.org/incrementals/, default, releases), central (https://repo.maven.apache.org/maven2, default, releases)]
 [INFO] Artifact org.jenkins-ci.tools:maven-hpi-plugin:jar:3.1841.va_2f3e25d3a_5f is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [incrementals (https://repo.jenkins-ci.org/incrementals/, default, releases), central (https://repo.maven.apache.org/maven2, default, releases)]
-[WARNING] Failed to build parent project for org.allurereport.jenkins:allure-jenkins-plugin:hpi:3.1-SNAPSHOT
+[WARNING] Failed to build parent project for org.allurereport.jenkins:allure-jenkins-plugin:hpi:3.2-SNAPSHOT
 [INFO] 
 [INFO] -----------< org.allurereport.jenkins:allure-jenkins-plugin >-----------
-[INFO] Building Allure 3.1-SNAPSHOT
+[INFO] Building Allure 3.2-SNAPSHOT
 [INFO]   from pom.xml
 [INFO] --------------------------------[ hpi ]---------------------------------
 [INFO] 
@@ -71,27 +71,30 @@ WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
 [INFO] Index file does not exist. Fallback to an empty index
 [INFO] 
 [INFO] --- frontend:2.0.2:install-node-and-npm (install-node-for-allure3-runtime) @ allure-jenkins-plugin ---
-[INFO] Installing node version v24.14.1
-[INFO] Downloading https://repo.jenkins-ci.org/nodejs-dist/v24.14.1/node-v24.14.1-linux-x64.tar.gz to /home/runner/.m2/repository/com/github/eirslett/node/24.14.1/node-24.14.1-linux-x64.tar.gz
+[INFO] Installing node version v26.14.0
+[INFO] Downloading https://repo.jenkins-ci.org/nodejs-dist/v26.14.0/node-v26.14.0-linux-x64.tar.gz to /home/runner/.m2/repository/com/github/eirslett/node/26.14.0/node-26.14.0-linux-x64.tar.gz
 [INFO] No proxies configured
 [INFO] No proxy was configured, downloading directly
-[INFO] Unpacking /home/runner/.m2/repository/com/github/eirslett/node/24.14.1/node-24.14.1-linux-x64.tar.gz into /tmp/plugin-builds/allure-jenkins-plugin/target/allure3-build-node/node/tmp
-[INFO] Copying node binary from /tmp/plugin-builds/allure-jenkins-plugin/target/allure3-build-node/node/tmp/node-v24.14.1-linux-x64/bin/node to /tmp/plugin-builds/allure-jenkins-plugin/target/allure3-build-node/node/node
+[INFO] Unpacking /home/runner/.m2/repository/com/github/eirslett/node/26.14.0/node-26.14.0-linux-x64.tar.gz into /tmp/plugin-builds/allure-jenkins-plugin/target/allure3-build-node/node/tmp
+[INFO] Copying node binary from /tmp/plugin-builds/allure-jenkins-plugin/target/allure3-build-node/node/tmp/node-v26.14.0-linux-x64/bin/node to /tmp/plugin-builds/allure-jenkins-plugin/target/allure3-build-node/node/node
 [INFO] Installed node locally.
-[INFO] Installing npm version 11.6.2
-[INFO] Unpacking /home/runner/.m2/repository/com/github/eirslett/npm/11.6.2/npm-11.6.2.tar.gz into /tmp/plugin-builds/allure-jenkins-plugin/target/allure3-build-node/node/node_modules
+[INFO] Installing npm version 11.21.3
+[INFO] Downloading https://repo.jenkins-ci.org/npm-dist/npm-11.21.3.tgz to /home/runner/.m2/repository/com/github/eirslett/npm/11.21.3/npm-11.21.3.tar.gz
+[INFO] No proxies configured
+[INFO] No proxy was configured, downloading directly
+[INFO] Unpacking /home/runner/.m2/repository/com/github/eirslett/npm/11.21.3/npm-11.21.3.tar.gz into /tmp/plugin-builds/allure-jenkins-plugin/target/allure3-build-node/node/node_modules
 [INFO] Installed npm locally.
 [INFO] 
 [INFO] --- frontend:2.0.2:npm (install-allure3-runtime) @ allure-jenkins-plugin ---
 [INFO] Running 'npm ci --omit=dev --ignore-scripts --no-audit --no-fund' in /tmp/plugin-builds/allure-jenkins-plugin/target/allure3-runtime
 [INFO] 
-[INFO] added 158 packages in 4s
+[INFO] added 158 packages in 5s
 [INFO] 
 [INFO] --- resources:3.5.0:resources (default-resources) @ allure-jenkins-plugin ---
 [INFO] Copying 23 resources from src/main/resources to target/classes
 [INFO] 
 [INFO] --- flatten:1.8.0:flatten (flatten) @ allure-jenkins-plugin ---
-[INFO] Generating flattened POM of project org.allurereport.jenkins:allure-jenkins-plugin:hpi:3.1-SNAPSHOT...
+[INFO] Generating flattened POM of project org.allurereport.jenkins:allure-jenkins-plugin:hpi:3.2-SNAPSHOT...
 [INFO] 
 [INFO] --- antrun:3.2.0:run (bundle-allure3-runtime) @ allure-jenkins-plugin ---
 [INFO] Executing tasks
@@ -196,8 +199,8 @@ WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
 [INFO] Skipping packaging of the test-jar
 [INFO] 
 [INFO] --- download:1.13.0:wget (download-commandline) @ allure-jenkins-plugin ---
-Dec 01, 2026 1:32:29 AM org.apache.http.client.protocol.ResponseProcessCookies processCookies
-WARNING: Invalid cookie header: "set-cookie: __cf_bm=ZxN5ty7Q51qqQX5WdgUwer8w7PCwppMY6YqLpfrfrdY-1796088749.6836648-1.0.1.1-njBv7obA4g6FsRCZcyJAJiG2yaFwe90_o8s8sLmx5d_OQ_BYbjWpYYdBF8soEuPApKZNcPmL1FLumyTadfpsVPnj1CI1ZuIvIXETii3UzOr_SwbsuiqpNfT3XkMKWBnq; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=maven.org; Expires=Tue, 01 Dec 2026 02:02:29 GMT". Invalid 'expires' attribute: Tue, 01 Dec 2026 02:02:29 GMT
+Dec 08, 2026 1:49:41 AM org.apache.http.client.protocol.ResponseProcessCookies processCookies
+WARNING: Invalid cookie header: "set-cookie: __cf_bm=hCZM3e5E5HUfoB0XsHZvhPznwj08GCrJ7p4GDxUx31U-1796694581.2778683-1.0.1.1-FNN6OGcpwmGYPSqP9s3rQJRE2Yy3VRU7xcKrQmvlkjZzl5leJ4N0XwmGnSd5sKGgbzjpiBSxVZD8s7yxpEv2i190DNMpxRKXWnnBbyqQBakHfOapBpvP3AXY4wQMfCFZ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=maven.org; Expires=Tue, 08 Dec 2026 02:19:41 GMT". Invalid 'expires' attribute: Tue, 08 Dec 2026 02:19:41 GMT
 [INFO] 
 [INFO] --- failsafe:3.6.1:integration-test (default) @ allure-jenkins-plugin ---
 [INFO] Tests are skipped.
@@ -222,12 +225,12 @@ WARNING: Invalid cookie header: "set-cookie: __cf_bm=ZxN5ty7Q51qqQX5WdgUwer8w7PC
 [INFO] Tests are skipped.
 [INFO] 
 [INFO] --- install:3.2.0:install (default-install) @ allure-jenkins-plugin ---
-[INFO] Installing /tmp/plugin-builds/allure-jenkins-plugin/target/allure-jenkins-plugin-3.1-SNAPSHOT.pom to /home/runner/.m2/repository/org/allurereport/jenkins/allure-jenkins-plugin/3.1-SNAPSHOT/allure-jenkins-plugin-3.1-SNAPSHOT.pom
-[INFO] Installing /tmp/plugin-builds/allure-jenkins-plugin/target/allure-jenkins-plugin.hpi to /home/runner/.m2/repository/org/allurereport/jenkins/allure-jenkins-plugin/3.1-SNAPSHOT/allure-jenkins-plugin-3.1-SNAPSHOT.hpi
-[INFO] Installing /tmp/plugin-builds/allure-jenkins-plugin/target/allure-jenkins-plugin.jar to /home/runner/.m2/repository/org/allurereport/jenkins/allure-jenkins-plugin/3.1-SNAPSHOT/allure-jenkins-plugin-3.1-SNAPSHOT.jar
+[INFO] Installing /tmp/plugin-builds/allure-jenkins-plugin/target/allure-jenkins-plugin-3.2-SNAPSHOT.pom to /home/runner/.m2/repository/org/allurereport/jenkins/allure-jenkins-plugin/3.2-SNAPSHOT/allure-jenkins-plugin-3.2-SNAPSHOT.pom
+[INFO] Installing /tmp/plugin-builds/allure-jenkins-plugin/target/allure-jenkins-plugin.hpi to /home/runner/.m2/repository/org/allurereport/jenkins/allure-jenkins-plugin/3.2-SNAPSHOT/allure-jenkins-plugin-3.2-SNAPSHOT.hpi
+[INFO] Installing /tmp/plugin-builds/allure-jenkins-plugin/target/allure-jenkins-plugin.jar to /home/runner/.m2/repository/org/allurereport/jenkins/allure-jenkins-plugin/3.2-SNAPSHOT/allure-jenkins-plugin-3.2-SNAPSHOT.jar
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  01:18 min
-[INFO] Finished at: 2026-12-01T01:32:42Z
+[INFO] Total time:  01:57 min
+[INFO] Finished at: 2026-12-08T01:50:00Z
 [INFO] ------------------------------------------------------------------------
