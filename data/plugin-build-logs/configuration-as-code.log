@@ -1,9 +1,9 @@
 [INFO] Scanning for projects...
-[INFO] Artifact org.jenkins-ci.tools:maven-hpi-plugin:pom:3.1802.v14f4709445a_b_ is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [incrementals (https://repo.jenkins-ci.org/incrementals/, default, releases), central (https://repo.maven.apache.org/maven2, default, releases)]
-[INFO] Artifact org.jenkins-ci.tools:maven-hpi-plugin:pom:3.1802.v14f4709445a_b_ is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [incrementals (https://repo.jenkins-ci.org/incrementals/, default, releases), central (https://repo.maven.apache.org/maven2, default, releases)]
-[WARNING] The POM for org.jenkins-ci.tools:maven-hpi-plugin:jar:3.1802.v14f4709445a_b_ is missing, no dependency information available
-[INFO] Artifact org.jenkins-ci.tools:maven-hpi-plugin:jar:3.1802.v14f4709445a_b_ is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [incrementals (https://repo.jenkins-ci.org/incrementals/, default, releases), central (https://repo.maven.apache.org/maven2, default, releases)]
-[INFO] Artifact org.jenkins-ci.tools:maven-hpi-plugin:jar:3.1802.v14f4709445a_b_ is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [incrementals (https://repo.jenkins-ci.org/incrementals/, default, releases), central (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Artifact org.jenkins-ci.tools:maven-hpi-plugin:pom:3.1841.va_2f3e25d3a_5f is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [incrementals (https://repo.jenkins-ci.org/incrementals/, default, releases), central (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Artifact org.jenkins-ci.tools:maven-hpi-plugin:pom:3.1841.va_2f3e25d3a_5f is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [incrementals (https://repo.jenkins-ci.org/incrementals/, default, releases), central (https://repo.maven.apache.org/maven2, default, releases)]
+[WARNING] The POM for org.jenkins-ci.tools:maven-hpi-plugin:jar:3.1841.va_2f3e25d3a_5f is missing, no dependency information available
+[INFO] Artifact org.jenkins-ci.tools:maven-hpi-plugin:jar:3.1841.va_2f3e25d3a_5f is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [incrementals (https://repo.jenkins-ci.org/incrementals/, default, releases), central (https://repo.maven.apache.org/maven2, default, releases)]
+[INFO] Artifact org.jenkins-ci.tools:maven-hpi-plugin:jar:3.1841.va_2f3e25d3a_5f is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [incrementals (https://repo.jenkins-ci.org/incrementals/, default, releases), central (https://repo.maven.apache.org/maven2, default, releases)]
 [WARNING] Failed to build parent project for io.jenkins.configuration-as-code:parent:pom:999999-SNAPSHOT
 [INFO] ------------------------------------------------------------------------
 [INFO] Reactor Build Order:
@@ -20,29 +20,33 @@
 [INFO] 
 [INFO] --- clean:3.5.0:clean (default-clean) @ parent ---
 [INFO] 
-[INFO] --- enforcer:3.6.2:enforce (display-info) @ parent ---
-[INFO] Rule 0: io.jenkins.tools.incrementals.enforcer.RequireExtensionVersion passed
-[INFO] Rule 1: org.apache.maven.enforcer.rules.version.RequireMavenVersion passed
+[INFO] --- enforcer:3.6.3:enforce (display-info) @ parent ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireMavenVersion passed
+[INFO] Rule 1: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
 [INFO] Rule 2: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
-[INFO] Rule 3: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
-[INFO] Rule 4: org.apache.maven.enforcer.rules.RequirePluginVersions passed
-[INFO] Rule 5: org.codehaus.mojo.extraenforcer.dependencies.EnforceBytecodeVersion passed
+[INFO] Rule 3: org.apache.maven.enforcer.rules.RequirePluginVersions passed
+[INFO] Rule 4: org.codehaus.mojo.extraenforcer.dependencies.EnforceBytecodeVersion passed
+[INFO] Rule 5: org.apache.maven.enforcer.rules.dependency.BannedDependencies passed
 [INFO] Rule 6: org.apache.maven.enforcer.rules.dependency.BannedDependencies passed
-[INFO] Rule 7: org.apache.maven.enforcer.rules.dependency.BannedDependencies passed
-[INFO] Rule 8: org.apache.maven.enforcer.rules.dependency.RequireUpperBoundDeps passed
+[INFO] Rule 7: org.apache.maven.enforcer.rules.dependency.RequireUpperBoundDeps passed
+[INFO] banObsoleteDependencyOverrides skipped
+[INFO] Rule 8: io.jenkins.tools.maven.jenkins_enforcer_rules.BanObsoleteDependencyOverrides passed
 [INFO] 
-[INFO] --- enforcer:3.6.2:enforce (no-snapshots-in-release) @ parent ---
+[INFO] --- enforcer:3.6.3:enforce (no-snapshots-in-release) @ parent ---
 [INFO] Rule 0: org.apache.maven.enforcer.rules.dependency.RequireReleaseDeps passed
 [INFO] 
 [INFO] --- localizer:1.31:generate (default) @ parent ---
 [INFO] 
-[INFO] --- enforcer:3.6.2:enforce (check-junit-imports) @ parent ---
+[INFO] --- enforcer:3.6.3:enforce (check-junit-imports) @ parent ---
 [INFO] Skipping Rule Enforcement.
 [INFO] 
-[INFO] --- enforcer:3.6.2:enforce (check-commons-lang-imports) @ parent ---
+[INFO] --- enforcer:3.6.3:enforce (check-commons-lang-imports) @ parent ---
 [INFO] Skipping Rule Enforcement.
 [INFO] 
-[INFO] --- flatten:1.7.3:flatten (flatten) @ parent ---
+[INFO] --- enforcer:3.6.3:enforce (check-deprecated-stapler-imports) @ parent ---
+[INFO] Skipping Rule Enforcement.
+[INFO] 
+[INFO] --- flatten:1.8.0:flatten (flatten) @ parent ---
 [INFO] Generating flattened POM of project io.jenkins.configuration-as-code:parent:pom:999999-SNAPSHOT...
 [INFO] 
 [INFO] --- bridge-method-injector:1.32:process (default) @ parent ---
@@ -52,33 +56,33 @@
 [INFO]     [mkdir] Created dir: /tmp/plugin-builds/configuration-as-code/target/tmp
 [INFO] Executed tasks
 [INFO] 
-[INFO] --- license:203.vffb_768f15d51:process (default) @ parent ---
+[INFO] --- license:210.v568d0b_a_2b_e44:process (default) @ parent ---
 [INFO] Generated /tmp/plugin-builds/configuration-as-code/target/parent/WEB-INF/licenses.xml
 [INFO] 
-[INFO] --- jar:3.5.0:test-jar (maybe-test-jar) @ parent ---
+[INFO] --- jar:3.5.1:test-jar (maybe-test-jar) @ parent ---
 [INFO] Skipping packaging of the test-jar
 [INFO] 
-[INFO] >>> spotbugs:4.9.8.2:check (spotbugs) > :spotbugs @ parent >>>
+[INFO] >>> spotbugs:4.10.5.0:check (spotbugs) > :spotbugs @ parent >>>
 [INFO] 
-[INFO] --- spotbugs:4.9.8.2:spotbugs (spotbugs) @ parent ---
-[INFO] No files found to run spotbugs; check compile phase has been run.
-[INFO] Skipping com.github.spotbugs:spotbugs-maven-plugin:4.9.8.2:spotbugs report goal
+[INFO] --- spotbugs:4.10.5.0:spotbugs (spotbugs) @ parent ---
+[WARNING] No files found to generate report on. Check if compile phase has been run.
+[INFO] Skipping com.github.spotbugs:spotbugs-maven-plugin:4.10.5.0:spotbugs report goal
 [INFO] 
-[INFO] <<< spotbugs:4.9.8.2:check (spotbugs) < :spotbugs @ parent <<<
+[INFO] <<< spotbugs:4.10.5.0:check (spotbugs) < :spotbugs @ parent <<<
 [INFO] 
 [INFO] 
-[INFO] --- spotbugs:4.9.8.2:check (spotbugs) @ parent ---
+[INFO] --- spotbugs:4.10.5.0:check (spotbugs) @ parent ---
 [INFO] 
-[INFO] --- spotless:3.2.1:check (default) @ parent ---
+[INFO] --- spotless:3.10.4:check (default) @ parent ---
 [INFO] Index file does not exist. Fallback to an empty index
-[INFO] Sorting file /tmp/pom2389933958972143438.xml
+[INFO] Sorting file /tmp/pom12959478545148710195.xml
 [INFO] Pom file is already sorted, exiting
 [INFO] Spotless.Pom is keeping 1 files clean - 0 needs changes to be clean, 1 were already clean, 0 were skipped because caching determined they were already clean
 [INFO] 
 [INFO] --- checkstyle:3.6.0:check (default) @ parent ---
 [INFO] You have 0 Checkstyle violations.
 [INFO] 
-[INFO] --- install:3.1.4:install (default-install) @ parent ---
+[INFO] --- install:3.2.0:install (default-install) @ parent ---
 [INFO] Installing /tmp/plugin-builds/configuration-as-code/target/parent-999999-SNAPSHOT.pom to /home/runner/.m2/repository/io/jenkins/configuration-as-code/parent/999999-SNAPSHOT/parent-999999-SNAPSHOT.pom
 [INFO] 
 [INFO] ------------------< io.jenkins:configuration-as-code >------------------
@@ -88,39 +92,44 @@
 [INFO] 
 [INFO] --- clean:3.5.0:clean (default-clean) @ configuration-as-code ---
 [INFO] 
-[INFO] --- hpi:3.1802.v14f4709445a_b_:validate (default-validate) @ configuration-as-code ---
-[INFO] Created marker file /tmp/plugin-builds/configuration-as-code/plugin/target/java-level/17
+[INFO] --- hpi:3.1841.va_2f3e25d3a_5f:validate (default-validate) @ configuration-as-code ---
+[INFO] Created marker file /tmp/plugin-builds/configuration-as-code/plugin/target/java-level/21
 [INFO] 
-[INFO] --- hpi:3.1802.v14f4709445a_b_:validate-hpi (default-validate-hpi) @ configuration-as-code ---
+[INFO] --- hpi:3.1841.va_2f3e25d3a_5f:validate-hpi (default-validate-hpi) @ configuration-as-code ---
 [INFO] 
-[INFO] --- enforcer:3.6.2:enforce (display-info) @ configuration-as-code ---
-[INFO] Rule 4: org.apache.maven.enforcer.rules.RequirePluginVersions passed
-[INFO] Rule 5: org.codehaus.mojo.extraenforcer.dependencies.EnforceBytecodeVersion passed
+[INFO] --- enforcer:3.6.3:enforce (display-info) @ configuration-as-code ---
+[INFO] Rule 3: org.apache.maven.enforcer.rules.RequirePluginVersions passed
+[INFO] Rule 4: org.codehaus.mojo.extraenforcer.dependencies.EnforceBytecodeVersion passed
+[INFO] Rule 5: org.apache.maven.enforcer.rules.dependency.BannedDependencies passed
 [INFO] Rule 6: org.apache.maven.enforcer.rules.dependency.BannedDependencies passed
-[INFO] Rule 7: org.apache.maven.enforcer.rules.dependency.BannedDependencies passed
 [INFO] Ignoring requireUpperBoundDeps in org.ow2.asm:asm
-[INFO] Rule 8: org.apache.maven.enforcer.rules.dependency.RequireUpperBoundDeps passed
+[INFO] Rule 7: org.apache.maven.enforcer.rules.dependency.RequireUpperBoundDeps passed
+[INFO] banObsoleteDependencyOverrides skipped
+[INFO] Rule 8: io.jenkins.tools.maven.jenkins_enforcer_rules.BanObsoleteDependencyOverrides passed
 [INFO] 
-[INFO] --- enforcer:3.6.2:enforce (no-snapshots-in-release) @ configuration-as-code ---
+[INFO] --- enforcer:3.6.3:enforce (no-snapshots-in-release) @ configuration-as-code ---
 [INFO] Rule 0: org.apache.maven.enforcer.rules.dependency.RequireReleaseDeps passed
 [INFO] 
 [INFO] --- localizer:1.31:generate (default) @ configuration-as-code ---
 [INFO] 
-[INFO] --- enforcer:3.6.2:enforce (check-junit-imports) @ configuration-as-code ---
+[INFO] --- enforcer:3.6.3:enforce (check-junit-imports) @ configuration-as-code ---
 [INFO] Skipping Rule Enforcement.
 [INFO] 
-[INFO] --- enforcer:3.6.2:enforce (check-commons-lang-imports) @ configuration-as-code ---
+[INFO] --- enforcer:3.6.3:enforce (check-commons-lang-imports) @ configuration-as-code ---
 [INFO] Skipping Rule Enforcement.
 [INFO] 
-[INFO] --- resources:3.4.0:resources (default-resources) @ configuration-as-code ---
+[INFO] --- enforcer:3.6.3:enforce (check-deprecated-stapler-imports) @ configuration-as-code ---
+[INFO] Skipping Rule Enforcement.
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ configuration-as-code ---
 [INFO] Copying 15 resources from src/main/resources to target/classes
 [INFO] 
-[INFO] --- flatten:1.7.3:flatten (flatten) @ configuration-as-code ---
+[INFO] --- flatten:1.8.0:flatten (flatten) @ configuration-as-code ---
 [INFO] Generating flattened POM of project io.jenkins:configuration-as-code:hpi:999999-SNAPSHOT...
 [INFO] 
-[INFO] --- compiler:3.15.0:compile (default-compile) @ configuration-as-code ---
+[INFO] --- compiler:3.16.0:compile (default-compile) @ configuration-as-code ---
 [INFO] Recompiling the module because of changed source code.
-[INFO] Compiling 99 source files with javac [debug parameters release 17] to target/classes
+[INFO] Compiling 98 source files with javac [debug parameters release 21] to target/classes
 [WARNING] unknown enum constant javax.annotation.meta.When.MAYBE
   reason: class file for javax.annotation.meta.When not found
 [WARNING] unknown enum constant javax.annotation.meta.When.ALWAYS
@@ -176,7 +185,7 @@
 [WARNING] unknown enum constant javax.annotation.meta.When.MAYBE
   reason: class file for javax.annotation.meta.When not found
 [WARNING] unknown enum constant javax.annotation.meta.When.ALWAYS
-[WARNING] /tmp/plugin-builds/configuration-as-code/plugin/src/main/java/io/jenkins/plugins/casc/impl/configurators/DataBoundConfigurator.java:[107,43] non-varargs call of varargs method with inexact argument type for last parameter;
+[WARNING] /tmp/plugin-builds/configuration-as-code/plugin/src/main/java/io/jenkins/plugins/casc/impl/configurators/DataBoundConfigurator.java:[109,43] non-varargs call of varargs method with inexact argument type for last parameter;
   cast to java.lang.Object for a varargs call
   cast to java.lang.Object[] for a non-varargs call and to suppress this warning
 [INFO] /tmp/plugin-builds/configuration-as-code/plugin/src/main/java/io/jenkins/plugins/casc/SecretSourceResolver.java: Some input files use or override a deprecated API.
@@ -188,34 +197,34 @@
 [INFO] 
 [INFO] --- bridge-method-injector:1.32:process (default) @ configuration-as-code ---
 [INFO] 
-[INFO] --- hpi:3.1802.v14f4709445a_b_:insert-test (default-insert-test) @ configuration-as-code ---
+[INFO] --- hpi:3.1841.va_2f3e25d3a_5f:insert-test (default-insert-test) @ configuration-as-code ---
 [INFO] 
 [INFO] --- antrun:3.2.0:run (createTempDir) @ configuration-as-code ---
 [INFO] Executing tasks
 [INFO]     [mkdir] Created dir: /tmp/plugin-builds/configuration-as-code/plugin/target/tmp
 [INFO] Executed tasks
 [INFO] 
-[INFO] --- resources:3.4.0:testResources (default-testResources) @ configuration-as-code ---
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ configuration-as-code ---
 [INFO] Not copying test resources
 [INFO] 
-[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ configuration-as-code ---
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ configuration-as-code ---
 [INFO] Not compiling test sources
 [INFO] 
-[INFO] --- hpi:3.1802.v14f4709445a_b_:test-hpl (default-test-hpl) @ configuration-as-code ---
+[INFO] --- hpi:3.1841.va_2f3e25d3a_5f:test-hpl (default-test-hpl) @ configuration-as-code ---
 [INFO] Generating /tmp/plugin-builds/configuration-as-code/plugin/target/test-classes/the.hpl
 [INFO] 
-[INFO] --- hpi:3.1802.v14f4709445a_b_:resolve-test-dependencies (default-resolve-test-dependencies) @ configuration-as-code ---
+[INFO] --- hpi:3.1841.va_2f3e25d3a_5f:resolve-test-dependencies (default-resolve-test-dependencies) @ configuration-as-code ---
 [INFO] 
-[INFO] --- hpi:3.1802.v14f4709445a_b_:test-runtime (default-test-runtime) @ configuration-as-code ---
+[INFO] --- hpi:3.1841.va_2f3e25d3a_5f:test-runtime (default-test-runtime) @ configuration-as-code ---
 [INFO] Tests are skipped.
 [INFO] 
-[INFO] --- surefire:3.5.4:test (default-test) @ configuration-as-code ---
+[INFO] --- surefire:3.6.1:test (default-test) @ configuration-as-code ---
 [INFO] Tests are skipped.
 [INFO] 
-[INFO] --- license:203.vffb_768f15d51:process (default) @ configuration-as-code ---
+[INFO] --- license:210.v568d0b_a_2b_e44:process (default) @ configuration-as-code ---
 [INFO] Generated /tmp/plugin-builds/configuration-as-code/plugin/target/configuration-as-code/WEB-INF/licenses.xml
 [INFO] 
-[INFO] --- hpi:3.1802.v14f4709445a_b_:hpi (default-hpi) @ configuration-as-code ---
+[INFO] --- hpi:3.1841.va_2f3e25d3a_5f:hpi (default-hpi) @ configuration-as-code ---
 [INFO] Generating /tmp/plugin-builds/configuration-as-code/plugin/target/configuration-as-code/META-INF/MANIFEST.MF
 [INFO] Checking for attached .jar artifact ...
 [INFO] Generating jar /tmp/plugin-builds/configuration-as-code/plugin/target/configuration-as-code.jar
@@ -228,39 +237,38 @@
 [INFO] Generating hpi /tmp/plugin-builds/configuration-as-code/plugin/target/configuration-as-code.hpi
 [INFO] Building jar: /tmp/plugin-builds/configuration-as-code/plugin/target/configuration-as-code.hpi
 [INFO] 
-[INFO] --- jar:3.5.0:test-jar (maybe-test-jar) @ configuration-as-code ---
+[INFO] --- jar:3.5.1:test-jar (maybe-test-jar) @ configuration-as-code ---
 [INFO] Skipping packaging of the test-jar
 [INFO] 
-[INFO] >>> spotbugs:4.9.8.2:check (spotbugs) > :spotbugs @ configuration-as-code >>>
+[INFO] >>> spotbugs:4.10.5.0:check (spotbugs) > :spotbugs @ configuration-as-code >>>
 [INFO] 
-[INFO] --- spotbugs:4.9.8.2:spotbugs (spotbugs) @ configuration-as-code ---
-[INFO] Fork Value is true
+[INFO] --- spotbugs:4.10.5.0:spotbugs (spotbugs) @ configuration-as-code ---
 [INFO] Done SpotBugs Analysis....
-[INFO] Skipping com.github.spotbugs:spotbugs-maven-plugin:4.9.8.2:spotbugs report goal
+[INFO] Skipping com.github.spotbugs:spotbugs-maven-plugin:4.10.5.0:spotbugs report goal
 [INFO] 
-[INFO] <<< spotbugs:4.9.8.2:check (spotbugs) < :spotbugs @ configuration-as-code <<<
+[INFO] <<< spotbugs:4.10.5.0:check (spotbugs) < :spotbugs @ configuration-as-code <<<
 [INFO] 
 [INFO] 
-[INFO] --- spotbugs:4.9.8.2:check (spotbugs) @ configuration-as-code ---
+[INFO] --- spotbugs:4.10.5.0:check (spotbugs) @ configuration-as-code ---
 [INFO] BugInstance size is 0
 [INFO] Error size is 0
 [INFO] No errors/warnings found
 [INFO] 
-[INFO] --- spotless:3.2.1:check (default) @ configuration-as-code ---
+[INFO] --- spotless:3.10.4:check (default) @ configuration-as-code ---
 [INFO] Index file does not exist. Fallback to an empty index
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.diffplug.spotless.java.ModuleHelper (file:/home/runner/.m2/repository/com/diffplug/spotless/spotless-lib/4.3.0/spotless-lib-4.3.0.jar)
+WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.diffplug.spotless.java.ModuleHelper (file:/home/runner/.m2/repository/com/diffplug/spotless/spotless-lib/4.10.4/spotless-lib-4.10.4.jar)
 WARNING: Please consider reporting this to the maintainers of class com.diffplug.spotless.java.ModuleHelper
 WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
-[INFO] Spotless.Java is keeping 152 files clean - 0 needs changes to be clean, 152 were already clean, 0 were skipped because caching determined they were already clean
-[INFO] Sorting file /tmp/pom17790854233893438158.xml
+[INFO] Spotless.Java is keeping 153 files clean - 0 needs changes to be clean, 153 were already clean, 0 were skipped because caching determined they were already clean
+[INFO] Sorting file /tmp/pom5651747355915095055.xml
 [INFO] Pom file is already sorted, exiting
 [INFO] Spotless.Pom is keeping 1 files clean - 0 needs changes to be clean, 1 were already clean, 0 were skipped because caching determined they were already clean
 [INFO] 
 [INFO] --- checkstyle:3.6.0:check (default) @ configuration-as-code ---
 [INFO] You have 0 Checkstyle violations.
 [INFO] 
-[INFO] --- install:3.1.4:install (default-install) @ configuration-as-code ---
+[INFO] --- install:3.2.0:install (default-install) @ configuration-as-code ---
 [INFO] Installing /tmp/plugin-builds/configuration-as-code/plugin/target/configuration-as-code-999999-SNAPSHOT.pom to /home/runner/.m2/repository/io/jenkins/configuration-as-code/999999-SNAPSHOT/configuration-as-code-999999-SNAPSHOT.pom
 [INFO] Installing /tmp/plugin-builds/configuration-as-code/plugin/target/configuration-as-code.hpi to /home/runner/.m2/repository/io/jenkins/configuration-as-code/999999-SNAPSHOT/configuration-as-code-999999-SNAPSHOT.hpi
 [INFO] Installing /tmp/plugin-builds/configuration-as-code/plugin/target/configuration-as-code.jar to /home/runner/.m2/repository/io/jenkins/configuration-as-code/999999-SNAPSHOT/configuration-as-code-999999-SNAPSHOT.jar
@@ -272,34 +280,39 @@ WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
 [INFO] 
 [INFO] --- clean:3.5.0:clean (default-clean) @ test-harness ---
 [INFO] 
-[INFO] --- enforcer:3.6.2:enforce (display-info) @ test-harness ---
+[INFO] --- enforcer:3.6.3:enforce (display-info) @ test-harness ---
 [INFO] Rule 0: org.apache.maven.enforcer.rules.dependency.BannedDependencies passed
 [INFO] Ignoring requireUpperBoundDeps in org.ow2.asm:asm
 [INFO] Ignoring requireUpperBoundDeps in org.json:json
 [INFO] Rule 1: org.apache.maven.enforcer.rules.dependency.RequireUpperBoundDeps passed
-[INFO] Rule 6: org.apache.maven.enforcer.rules.RequirePluginVersions passed
-[INFO] Rule 7: org.codehaus.mojo.extraenforcer.dependencies.EnforceBytecodeVersion passed
+[INFO] Rule 5: org.apache.maven.enforcer.rules.RequirePluginVersions passed
+[INFO] Rule 6: org.codehaus.mojo.extraenforcer.dependencies.EnforceBytecodeVersion passed
+[INFO] banObsoleteDependencyOverrides skipped
+[INFO] Rule 7: io.jenkins.tools.maven.jenkins_enforcer_rules.BanObsoleteDependencyOverrides passed
 [INFO] 
-[INFO] --- enforcer:3.6.2:enforce (no-snapshots-in-release) @ test-harness ---
+[INFO] --- enforcer:3.6.3:enforce (no-snapshots-in-release) @ test-harness ---
 [INFO] Rule 0: org.apache.maven.enforcer.rules.dependency.RequireReleaseDeps passed
 [INFO] 
 [INFO] --- localizer:1.31:generate (default) @ test-harness ---
 [INFO] 
-[INFO] --- enforcer:3.6.2:enforce (check-junit-imports) @ test-harness ---
+[INFO] --- enforcer:3.6.3:enforce (check-junit-imports) @ test-harness ---
 [INFO] Skipping Rule Enforcement.
 [INFO] 
-[INFO] --- enforcer:3.6.2:enforce (check-commons-lang-imports) @ test-harness ---
+[INFO] --- enforcer:3.6.3:enforce (check-commons-lang-imports) @ test-harness ---
 [INFO] Skipping Rule Enforcement.
 [INFO] 
-[INFO] --- resources:3.4.0:resources (default-resources) @ test-harness ---
+[INFO] --- enforcer:3.6.3:enforce (check-deprecated-stapler-imports) @ test-harness ---
+[INFO] Skipping Rule Enforcement.
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ test-harness ---
 [INFO] skip non existing resourceDirectory /tmp/plugin-builds/configuration-as-code/test-harness/src/main/resources
 [INFO] 
-[INFO] --- flatten:1.7.3:flatten (flatten) @ test-harness ---
+[INFO] --- flatten:1.8.0:flatten (flatten) @ test-harness ---
 [INFO] Generating flattened POM of project io.jenkins.configuration-as-code:test-harness:jar:999999-SNAPSHOT...
 [INFO] 
-[INFO] --- compiler:3.15.0:compile (default-compile) @ test-harness ---
+[INFO] --- compiler:3.16.0:compile (default-compile) @ test-harness ---
 [INFO] Recompiling the module because of changed dependency.
-[INFO] Compiling 16 source files with javac [debug parameters release 17] to target/classes
+[INFO] Compiling 16 source files with javac [debug parameters release 21] to target/classes
 [WARNING] unknown enum constant javax.annotation.meta.When.ALWAYS
   reason: class file for javax.annotation.meta.When not found
 [WARNING] unknown enum constant javax.annotation.meta.When.ALWAYS
@@ -316,52 +329,52 @@ WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
 [INFO]     [mkdir] Created dir: /tmp/plugin-builds/configuration-as-code/test-harness/target/tmp
 [INFO] Executed tasks
 [INFO] 
-[INFO] --- resources:3.4.0:testResources (default-testResources) @ test-harness ---
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ test-harness ---
 [INFO] Not copying test resources
 [INFO] 
-[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ test-harness ---
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ test-harness ---
 [INFO] Not compiling test sources
 [INFO] 
-[INFO] --- hpi:3.1802.v14f4709445a_b_:resolve-test-dependencies (prepare-test-plugins) @ test-harness ---
+[INFO] --- hpi:3.1841.va_2f3e25d3a_5f:resolve-test-dependencies (prepare-test-plugins) @ test-harness ---
 [INFO] 
-[INFO] --- surefire:3.5.4:test (default-test) @ test-harness ---
+[INFO] --- surefire:3.6.1:test (default-test) @ test-harness ---
 [INFO] Tests are skipped.
 [INFO] 
-[INFO] --- hpi:3.1802.v14f4709445a_b_:test-runtime (test-runtime) @ test-harness ---
+[INFO] --- hpi:3.1841.va_2f3e25d3a_5f:test-runtime (test-runtime) @ test-harness ---
 [INFO] Tests are skipped.
 [INFO] 
-[INFO] --- license:203.vffb_768f15d51:process (default) @ test-harness ---
+[INFO] --- license:210.v568d0b_a_2b_e44:process (default) @ test-harness ---
 [INFO] Generated /tmp/plugin-builds/configuration-as-code/test-harness/target/test-harness/WEB-INF/licenses.xml
 [INFO] 
-[INFO] --- jar:3.5.0:jar (default-jar) @ test-harness ---
+[INFO] --- jar:3.5.1:jar (default-jar) @ test-harness ---
 [INFO] Building jar: /tmp/plugin-builds/configuration-as-code/test-harness/target/test-harness.jar
 [INFO] 
-[INFO] --- jar:3.5.0:test-jar (maybe-test-jar) @ test-harness ---
+[INFO] --- jar:3.5.1:test-jar (maybe-test-jar) @ test-harness ---
 [INFO] Skipping packaging of the test-jar
 [INFO] 
-[INFO] >>> spotbugs:4.9.8.2:check (spotbugs) > :spotbugs @ test-harness >>>
+[INFO] >>> spotbugs:4.10.5.0:check (spotbugs) > :spotbugs @ test-harness >>>
 [INFO] 
-[INFO] --- spotbugs:4.9.8.2:spotbugs (spotbugs) @ test-harness ---
+[INFO] --- spotbugs:4.10.5.0:spotbugs (spotbugs) @ test-harness ---
 [INFO] Spotbugs plugin skipped
-[INFO] Skipping com.github.spotbugs:spotbugs-maven-plugin:4.9.8.2:spotbugs report goal
+[INFO] Skipping com.github.spotbugs:spotbugs-maven-plugin:4.10.5.0:spotbugs report goal
 [INFO] 
-[INFO] <<< spotbugs:4.9.8.2:check (spotbugs) < :spotbugs @ test-harness <<<
+[INFO] <<< spotbugs:4.10.5.0:check (spotbugs) < :spotbugs @ test-harness <<<
 [INFO] 
 [INFO] 
-[INFO] --- spotbugs:4.9.8.2:check (spotbugs) @ test-harness ---
+[INFO] --- spotbugs:4.10.5.0:check (spotbugs) @ test-harness ---
 [INFO] Spotbugs plugin skipped
 [INFO] 
-[INFO] --- spotless:3.2.1:check (default) @ test-harness ---
+[INFO] --- spotless:3.10.4:check (default) @ test-harness ---
 [INFO] Index file does not exist. Fallback to an empty index
-[INFO] Spotless.Java is keeping 67 files clean - 0 needs changes to be clean, 67 were already clean, 0 were skipped because caching determined they were already clean
-[INFO] Sorting file /tmp/pom5574996204080780456.xml
+[INFO] Spotless.Java is keeping 66 files clean - 0 needs changes to be clean, 66 were already clean, 0 were skipped because caching determined they were already clean
+[INFO] Sorting file /tmp/pom8051253711361822602.xml
 [INFO] Pom file is already sorted, exiting
 [INFO] Spotless.Pom is keeping 1 files clean - 0 needs changes to be clean, 1 were already clean, 0 were skipped because caching determined they were already clean
 [INFO] 
 [INFO] --- checkstyle:3.6.0:check (default) @ test-harness ---
 [INFO] You have 0 Checkstyle violations.
 [INFO] 
-[INFO] --- install:3.1.4:install (default-install) @ test-harness ---
+[INFO] --- install:3.2.0:install (default-install) @ test-harness ---
 [INFO] Installing /tmp/plugin-builds/configuration-as-code/test-harness/target/test-harness-999999-SNAPSHOT.pom to /home/runner/.m2/repository/io/jenkins/configuration-as-code/test-harness/999999-SNAPSHOT/test-harness-999999-SNAPSHOT.pom
 [INFO] Installing /tmp/plugin-builds/configuration-as-code/test-harness/target/test-harness.jar to /home/runner/.m2/repository/io/jenkins/configuration-as-code/test-harness/999999-SNAPSHOT/test-harness-999999-SNAPSHOT.jar
 [INFO] 
@@ -372,32 +385,37 @@ WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
 [INFO] 
 [INFO] --- clean:3.5.0:clean (default-clean) @ integrations ---
 [INFO] 
-[INFO] --- enforcer:3.6.2:enforce (display-info) @ integrations ---
-[INFO] Rule 4: org.apache.maven.enforcer.rules.RequirePluginVersions passed
-[INFO] Rule 5: org.codehaus.mojo.extraenforcer.dependencies.EnforceBytecodeVersion passed
+[INFO] --- enforcer:3.6.3:enforce (display-info) @ integrations ---
+[INFO] Rule 3: org.apache.maven.enforcer.rules.RequirePluginVersions passed
+[INFO] Rule 4: org.codehaus.mojo.extraenforcer.dependencies.EnforceBytecodeVersion passed
+[INFO] Rule 5: org.apache.maven.enforcer.rules.dependency.BannedDependencies passed
 [INFO] Rule 6: org.apache.maven.enforcer.rules.dependency.BannedDependencies passed
-[INFO] Rule 7: org.apache.maven.enforcer.rules.dependency.BannedDependencies passed
-[INFO] Rule 8: org.apache.maven.enforcer.rules.dependency.RequireUpperBoundDeps passed
+[INFO] Rule 7: org.apache.maven.enforcer.rules.dependency.RequireUpperBoundDeps passed
+[INFO] banObsoleteDependencyOverrides skipped
+[INFO] Rule 8: io.jenkins.tools.maven.jenkins_enforcer_rules.BanObsoleteDependencyOverrides passed
 [INFO] 
-[INFO] --- enforcer:3.6.2:enforce (no-snapshots-in-release) @ integrations ---
+[INFO] --- enforcer:3.6.3:enforce (no-snapshots-in-release) @ integrations ---
 [INFO] Rule 0: org.apache.maven.enforcer.rules.dependency.RequireReleaseDeps passed
 [INFO] 
 [INFO] --- localizer:1.31:generate (default) @ integrations ---
 [INFO] 
-[INFO] --- enforcer:3.6.2:enforce (check-junit-imports) @ integrations ---
+[INFO] --- enforcer:3.6.3:enforce (check-junit-imports) @ integrations ---
 [INFO] Skipping Rule Enforcement.
 [INFO] 
-[INFO] --- enforcer:3.6.2:enforce (check-commons-lang-imports) @ integrations ---
+[INFO] --- enforcer:3.6.3:enforce (check-commons-lang-imports) @ integrations ---
 [INFO] Skipping Rule Enforcement.
 [INFO] 
-[INFO] --- resources:3.4.0:resources (default-resources) @ integrations ---
+[INFO] --- enforcer:3.6.3:enforce (check-deprecated-stapler-imports) @ integrations ---
+[INFO] Skipping Rule Enforcement.
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ integrations ---
 [INFO] Copying 67 resources from ../demos to target/classes
 [INFO] Copying 1 resource from .. to target/classes
 [INFO] 
-[INFO] --- flatten:1.7.3:flatten (flatten) @ integrations ---
+[INFO] --- flatten:1.8.0:flatten (flatten) @ integrations ---
 [INFO] Generating flattened POM of project io.jenkins.configuration-as-code:integrations:jar:999999-SNAPSHOT...
 [INFO] 
-[INFO] --- compiler:3.15.0:compile (default-compile) @ integrations ---
+[INFO] --- compiler:3.16.0:compile (default-compile) @ integrations ---
 [INFO] Nothing to compile - all classes are up to date.
 [INFO] 
 [INFO] --- bridge-method-injector:1.32:process (default) @ integrations ---
@@ -407,63 +425,63 @@ WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
 [INFO]     [mkdir] Created dir: /tmp/plugin-builds/configuration-as-code/integrations/target/tmp
 [INFO] Executed tasks
 [INFO] 
-[INFO] --- resources:3.4.0:testResources (default-testResources) @ integrations ---
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ integrations ---
 [INFO] Not copying test resources
 [INFO] 
-[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ integrations ---
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ integrations ---
 [INFO] Not compiling test sources
 [INFO] 
-[INFO] --- hpi:3.1802.v14f4709445a_b_:resolve-test-dependencies (prepare-test-plugins) @ integrations ---
+[INFO] --- hpi:3.1841.va_2f3e25d3a_5f:resolve-test-dependencies (prepare-test-plugins) @ integrations ---
 [INFO] 
-[INFO] --- surefire:3.5.4:test (default-test) @ integrations ---
+[INFO] --- surefire:3.6.1:test (default-test) @ integrations ---
 [INFO] Tests are skipped.
 [INFO] 
-[INFO] --- hpi:3.1802.v14f4709445a_b_:test-runtime (test-runtime) @ integrations ---
+[INFO] --- hpi:3.1841.va_2f3e25d3a_5f:test-runtime (test-runtime) @ integrations ---
 [INFO] Tests are skipped.
 [INFO] 
-[INFO] --- license:203.vffb_768f15d51:process (default) @ integrations ---
+[INFO] --- license:210.v568d0b_a_2b_e44:process (default) @ integrations ---
 [INFO] Generated /tmp/plugin-builds/configuration-as-code/integrations/target/integrations/WEB-INF/licenses.xml
 [INFO] 
-[INFO] --- jar:3.5.0:jar (default-jar) @ integrations ---
+[INFO] --- jar:3.5.1:jar (default-jar) @ integrations ---
 [INFO] Building jar: /tmp/plugin-builds/configuration-as-code/integrations/target/integrations.jar
 [INFO] 
-[INFO] --- jar:3.5.0:test-jar (maybe-test-jar) @ integrations ---
+[INFO] --- jar:3.5.1:test-jar (maybe-test-jar) @ integrations ---
 [INFO] Skipping packaging of the test-jar
 [INFO] 
-[INFO] >>> spotbugs:4.9.8.2:check (spotbugs) > :spotbugs @ integrations >>>
+[INFO] >>> spotbugs:4.10.5.0:check (spotbugs) > :spotbugs @ integrations >>>
 [INFO] 
-[INFO] --- spotbugs:4.9.8.2:spotbugs (spotbugs) @ integrations ---
-[INFO] No files found to run spotbugs; check compile phase has been run.
-[INFO] Skipping com.github.spotbugs:spotbugs-maven-plugin:4.9.8.2:spotbugs report goal
+[INFO] --- spotbugs:4.10.5.0:spotbugs (spotbugs) @ integrations ---
+[WARNING] No files found to generate report on. Check if compile phase has been run.
+[INFO] Skipping com.github.spotbugs:spotbugs-maven-plugin:4.10.5.0:spotbugs report goal
 [INFO] 
-[INFO] <<< spotbugs:4.9.8.2:check (spotbugs) < :spotbugs @ integrations <<<
+[INFO] <<< spotbugs:4.10.5.0:check (spotbugs) < :spotbugs @ integrations <<<
 [INFO] 
 [INFO] 
-[INFO] --- spotbugs:4.9.8.2:check (spotbugs) @ integrations ---
+[INFO] --- spotbugs:4.10.5.0:check (spotbugs) @ integrations ---
 [INFO] 
-[INFO] --- spotless:3.2.1:check (default) @ integrations ---
+[INFO] --- spotless:3.10.4:check (default) @ integrations ---
 [INFO] Index file does not exist. Fallback to an empty index
 [INFO] Spotless.Java is keeping 70 files clean - 0 needs changes to be clean, 70 were already clean, 0 were skipped because caching determined they were already clean
-[INFO] Sorting file /tmp/pom10625532121316729259.xml
+[INFO] Sorting file /tmp/pom904624736493194033.xml
 [INFO] Pom file is already sorted, exiting
 [INFO] Spotless.Pom is keeping 1 files clean - 0 needs changes to be clean, 1 were already clean, 0 were skipped because caching determined they were already clean
 [INFO] 
 [INFO] --- checkstyle:3.6.0:check (default) @ integrations ---
 [INFO] You have 0 Checkstyle violations.
 [INFO] 
-[INFO] --- install:3.1.4:install (default-install) @ integrations ---
+[INFO] --- install:3.2.0:install (default-install) @ integrations ---
 [INFO] Installing /tmp/plugin-builds/configuration-as-code/integrations/target/integrations-999999-SNAPSHOT.pom to /home/runner/.m2/repository/io/jenkins/configuration-as-code/integrations/999999-SNAPSHOT/integrations-999999-SNAPSHOT.pom
 [INFO] Installing /tmp/plugin-builds/configuration-as-code/integrations/target/integrations.jar to /home/runner/.m2/repository/io/jenkins/configuration-as-code/integrations/999999-SNAPSHOT/integrations-999999-SNAPSHOT.jar
 [INFO] ------------------------------------------------------------------------
 [INFO] Reactor Summary for Configuration as Code Parent 999999-SNAPSHOT:
 [INFO] 
-[INFO] Configuration as Code Parent ....................... SUCCESS [ 13.525 s]
+[INFO] Configuration as Code Parent ....................... SUCCESS [ 19.099 s]
 [INFO] Configuration as Code Plugin ....................... SUCCESS [01:28 min]
-[INFO] Configuration as Code Test harness ................. SUCCESS [ 15.381 s]
-[INFO] Configuration as Code Integration tests ............ SUCCESS [01:22 min]
+[INFO] Configuration as Code Test harness ................. SUCCESS [ 13.830 s]
+[INFO] Configuration as Code Integration tests ............ SUCCESS [02:34 min]
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  03:22 min
-[INFO] Finished at: 2026-12-08T01:26:41Z
+[INFO] Total time:  04:39 min
+[INFO] Finished at: 2026-12-15T01:32:39Z
 [INFO] ------------------------------------------------------------------------
