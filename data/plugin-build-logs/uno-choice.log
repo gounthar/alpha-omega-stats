@@ -4,10 +4,10 @@
 [WARNING] The POM for org.jenkins-ci.tools:maven-hpi-plugin:jar:3.1841.va_2f3e25d3a_5f is missing, no dependency information available
 [INFO] Artifact org.jenkins-ci.tools:maven-hpi-plugin:jar:3.1841.va_2f3e25d3a_5f is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [incrementals (https://repo.jenkins-ci.org/incrementals/, default, releases), central (https://repo.maven.apache.org/maven2, default, releases)]
 [INFO] Artifact org.jenkins-ci.tools:maven-hpi-plugin:jar:3.1841.va_2f3e25d3a_5f is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [incrementals (https://repo.jenkins-ci.org/incrementals/, default, releases), central (https://repo.maven.apache.org/maven2, default, releases)]
-[WARNING] Failed to build parent project for org.biouno:uno-choice:hpi:2.8.12-SNAPSHOT
+[WARNING] Failed to build parent project for org.biouno:uno-choice:hpi:2.8.13-SNAPSHOT
 [INFO] 
 [INFO] -----------------------< org.biouno:uno-choice >------------------------
-[INFO] Building Active Choices Plug-in 2.8.12-SNAPSHOT
+[INFO] Building Active Choices Plug-in 2.8.13-SNAPSHOT
 [INFO]   from pom.xml
 [INFO] --------------------------------[ hpi ]---------------------------------
 [INFO] 
@@ -60,7 +60,7 @@
 [ERROR] warning Workspaces can only be enabled in private projects.
 [ERROR] warning Workspaces can only be enabled in private projects.
 [INFO] [4/4] Building fresh packages...
-[INFO] Done in 15.60s.
+[INFO] Done in 36.53s.
 [INFO] 
 [INFO] --- localizer:1.31:generate (default) @ uno-choice ---
 [INFO] 
@@ -70,15 +70,15 @@
 [INFO] $ yarn build
 [INFO] $ yarn prod
 [INFO] $ webpack --config webpack.config.js --mode=production
-[INFO] asset UnoChoice.js 22.9 KiB [emitted] [minimized] (name: UnoChoice) 1 related asset
-[INFO] asset Util.js 1.94 KiB [emitted] [minimized] (name: Util) 1 related asset
-[INFO] orphan modules 6.75 KiB [orphan] 1 module
+[INFO] asset UnoChoice.js 26.3 KiB [emitted] [minimized] (name: UnoChoice) 1 related asset
+[INFO] asset Util.js 40 bytes [emitted] [minimized] (name: Util)
+[INFO] orphan modules 7.98 KiB [orphan] 1 module
 [INFO] runtime modules 400 bytes 1 module
-[INFO] cacheable modules 65.6 KiB
-[INFO]   ./src/main/js/UnoChoice.es6 + 1 modules 59.9 KiB [built] [code generated]
-[INFO]   ./src/main/js/Util.ts 5.74 KiB [built] [code generated]
-[INFO] webpack 5.113.0 compiled successfully in 7007 ms
-[INFO] Done in 9.01s.
+[INFO] cacheable modules 69.6 KiB
+[INFO]   ./src/main/js/UnoChoice.es6 + 1 modules 62.3 KiB [built] [code generated]
+[INFO]   ./src/main/js/Util.ts 7.31 KiB [built] [code generated]
+[INFO] webpack 5.113.0 compiled successfully in 5648 ms
+[INFO] Done in 8.21s.
 [INFO] 
 [INFO] --- enforcer:3.6.3:enforce (check-junit-imports) @ uno-choice ---
 [INFO] Rule 0: org.apache.maven.plugins.enforcer.RestrictImports passed
@@ -93,7 +93,7 @@
 [INFO] Copying 27 resources from src/main/resources to target/classes
 [INFO] 
 [INFO] --- flatten:1.8.0:flatten (flatten) @ uno-choice ---
-[INFO] Generating flattened POM of project org.biouno:uno-choice:hpi:2.8.12-SNAPSHOT...
+[INFO] Generating flattened POM of project org.biouno:uno-choice:hpi:2.8.13-SNAPSHOT...
 [INFO] 
 [INFO] --- compiler:3.16.0:compile (default-compile) @ uno-choice ---
 [INFO] Recompiling the module because of changed source code.
@@ -112,7 +112,7 @@
 [INFO] /tmp/plugin-builds/uno-choice/src/main/java/org/biouno/unochoice/DynamicReferenceParameter.java:[108,12] Generating org/biouno/unochoice/DynamicReferenceParameter.stapler
 [INFO] /tmp/plugin-builds/uno-choice/src/main/java/org/biouno/unochoice/model/GroovyScript.java:[94,12] Generating org/biouno/unochoice/model/GroovyScript.stapler
 [INFO] /tmp/plugin-builds/uno-choice/src/main/java/org/biouno/unochoice/model/ScriptlerScript.java:[92,12] Generating org/biouno/unochoice/model/ScriptlerScript.stapler
-[INFO] /tmp/plugin-builds/uno-choice/src/main/java/org/biouno/unochoice/DynamicReferenceParameter.java:[171,31] Generating org/biouno/unochoice/DynamicReferenceParameter/DescriptorImpl/doCheckRequired.stapler
+[INFO] /tmp/plugin-builds/uno-choice/src/main/java/org/biouno/unochoice/DynamicReferenceParameter.java:[178,31] Generating org/biouno/unochoice/DynamicReferenceParameter/DescriptorImpl/doCheckRequired.stapler
 [WARNING] unknown enum constant javax.annotation.meta.When.UNKNOWN
   reason: class file for javax.annotation.meta.When not found
 [WARNING] unknown enum constant javax.annotation.meta.When.ALWAYS
@@ -159,102 +159,107 @@
 [INFO] $ jest --colors
 [ERROR]  PASS  src/test/js/Util.test.ts
 [ERROR]   makeRadio
-[ERROR]     ✓ When only value and name are provided, a valid checkbox is built (10 ms)
-[ERROR]     ✓ When checked is specified, it is set (2 ms)
-[ERROR]     ✓ When disabled is specified, it is set (3 ms)
+[ERROR]     ✓ When only value and name are provided, a valid checkbox is built (31 ms)
+[ERROR]     ✓ When checked is specified, it is set (13 ms)
+[ERROR]     ✓ When disabled is specified, it is set (8 ms)
 [ERROR]   makeCheckbox
-[ERROR]     ✓ When only value is provided, a valid checkbox is built (12 ms)
+[ERROR]     ✓ When only value is provided, a valid checkbox is built (25 ms)
 [ERROR]     ✓ When checked is specified, it is set (2 ms)
-[ERROR]     ✓ When disabled is specified, it is set (1 ms)
+[ERROR]     ✓ When disabled is specified, it is set (7 ms)
 [ERROR]   makeHidden
-[ERROR]     ✓ a valid hidden input is produced (3 ms)
+[ERROR]     ✓ a valid hidden input is produced (1 ms)
 [ERROR]   makeTd
-[ERROR]     ✓ when no elements are provided, a valid td is produced (2 ms)
+[ERROR]     ✓ when no elements are provided, a valid td is produced (1 ms)
 [ERROR]     ✓ when 1 element is provided, a valid td is produced (2 ms)
 [ERROR]     ✓ when 2 elements are provided, a valid td is produced (2 ms)
 [ERROR]   makeTr
-[ERROR]     ✓ creates a valid tr with undefined id (3 ms)
-[ERROR]     ✓ creates a valid tr with valid id (3 ms)
+[ERROR]     ✓ creates a valid tr with undefined id (8 ms)
+[ERROR]     ✓ creates a valid tr with valid id (1 ms)
 [ERROR]   makeLabel
-[ERROR]     ✓ creates a valid label with title (5 ms)
+[ERROR]     ✓ creates a valid label with title (13 ms)
 [ERROR]     ✓ creates a valid label without title (1 ms)
 [ERROR]   getSelectValues
-[ERROR]     ✓ returns empty array when no option is selected (19 ms)
-[ERROR]     ✓ returns singleton array when one option is selected (4 ms)
+[ERROR]     ✓ returns empty array when no option is selected (65 ms)
+[ERROR]     ✓ returns singleton array when one option is selected (18 ms)
 [ERROR]     ✓ returns all selected options when multiple are selected (3 ms)
 [ERROR]   getElementValue
 [ERROR]     When HTML Select is passed
-[ERROR]       ✓ returns empty array when no option is selected (5 ms)
-[ERROR]       ✓ returns singleton array when one option is selected (2 ms)
+[ERROR]       ✓ returns empty array when no option is selected (12 ms)
+[ERROR]       ✓ returns singleton array when one option is selected (5 ms)
 [ERROR]       ✓ returns all selected options when multiple are selected (2 ms)
 [ERROR]     When checkbox is passed
-[ERROR]       ✓ returns empty string when no option is selected (3 ms)
-[ERROR]       ✓ returns value when checkbox is selected (2 ms)
+[ERROR]       ✓ returns empty string when no option is selected (11 ms)
+[ERROR]       ✓ returns value when checkbox is selected (8 ms)
 [ERROR]     When radio is passed
-[ERROR]       ✓ returns empty string when no option is selected (8 ms)
-[ERROR]       ✓ returns value when radio is selected (6 ms)
+[ERROR]       ✓ returns empty string when no option is selected (1 ms)
+[ERROR]       ✓ returns value when radio is selected (13 ms)
 [ERROR]     When text is passed
 [ERROR]       ✓ returns empty string no input is provided (1 ms)
-[ERROR]       ✓ returns value when text is provided (3 ms)
-[ERROR] 
-[ERROR]  PASS  src/test/js/SelectedValues.test.ts
-[ERROR]   selected values box
-[ERROR]     ✓ lists the boxes checked when the page loads (17 ms)
-[ERROR]     ✓ updates when a box is clicked (21 ms)
-[ERROR]     ✓ shows the empty text when nothing is checked (5 ms)
-[ERROR]     ✓ follows the boxes when the filter or a cascade update rebuilds them (24 ms)
-[ERROR]     ✓ shows labels from the script as text, never as HTML (6 ms)
-[ERROR]     ✓ falls back to the title when a box has no label (7 ms)
-[ERROR]     ✓ does nothing when the check boxes are not on the page (5 ms)
-[ERROR] 
-[ERROR]  PASS  src/test/js/LoadingGuard.test.ts
-[ERROR]   LoadingGuard
-[ERROR]     ✓ disables Build while an update is pending and re-enables it once done (26 ms)
-[ERROR]     ✓ stays disabled until the last of overlapping updates is done (13 ms)
-[ERROR]     ✓ a release function counts only once (17 ms)
-[ERROR]     ✓ a failure keeps Build disabled after all updates are done (8 ms)
-[ERROR]     ✓ buttons inside a parameter are left alone (4 ms)
-[ERROR]     ✓ a button disabled by someone else stays disabled (14 ms)
-[ERROR]     ✓ blocks submitting the form while busy (4 ms)
-[ERROR]     ✓ ignores updates of elements outside a form (4 ms)
-[ERROR]     ✓ dispatches the settled event once the last update is done (11 ms)
+[ERROR]       ✓ returns value when text is provided (1 ms)
 [ERROR] 
 [ERROR]  PASS  src/test/js/RequiredValidation.test.ts
 [ERROR]   required-validation
-[ERROR]     ✓ enables Build when multi-select, radio and single select all have values (303 ms)
-[ERROR]     ✓ disables Build while a required radio has no selection, enables it once checked (61 ms)
-[ERROR]     ✓ treats a multi-select with no selected options as empty (14 ms)
-[ERROR]     ✓ detects a multi-select selection that is not the first option (11 ms)
+[ERROR]     ✓ enables Build when multi-select, radio and single select all have values (194 ms)
+[ERROR]     ✓ disables Build while a required radio has no selection, enables it once checked (48 ms)
+[ERROR]     ✓ treats a multi-select with no selected options as empty (11 ms)
+[ERROR]     ✓ detects a multi-select selection that is not the first option (10 ms)
 [ERROR]     ✓ ignores checked checkboxes that are disabled (13 ms)
-[ERROR]     ✓ accepts a checked, enabled checkbox (10 ms)
-[ERROR]     ✓ keeps Build disabled when a cascade update empties a required parameter (#1014) (24 ms)
-[ERROR]     ✓ does not re-enable Build while the loading guard is busy (7 ms)
-[ERROR]     ✓ leaves Build disabled by another script after a cascade update settles (7 ms)
+[ERROR]     ✓ accepts a checked, enabled checkbox (15 ms)
+[ERROR]     ✓ keeps Build disabled when a cascade update empties a required parameter (#1014) (34 ms)
+[ERROR]     ✓ does not re-enable Build while the loading guard is busy (24 ms)
+[ERROR]     ✓ leaves Build disabled by another script after a cascade update settles (17 ms)
+[ERROR] 
+[ERROR]  PASS  src/test/js/LoadingGuard.test.ts
+[ERROR]   LoadingGuard
+[ERROR]     ✓ disables Build while an update is pending and re-enables it once done (17 ms)
+[ERROR]     ✓ stays disabled until the last of overlapping updates is done (16 ms)
+[ERROR]     ✓ a release function counts only once (7 ms)
+[ERROR]     ✓ a failure keeps Build disabled after all updates are done (9 ms)
+[ERROR]     ✓ buttons inside a parameter are left alone (8 ms)
+[ERROR]     ✓ a button disabled by someone else stays disabled (7 ms)
+[ERROR]     ✓ blocks submitting the form while busy (5 ms)
+[ERROR]     ✓ ignores updates of elements outside a form (2 ms)
+[ERROR]     ✓ dispatches the settled event once the last update is done (10 ms)
+[ERROR] 
+[ERROR]  PASS  src/test/js/SelectedValues.test.ts
+[ERROR]   selected values box
+[ERROR]     ✓ lists the boxes checked when the page loads (52 ms)
+[ERROR]     ✓ updates when a box is clicked (40 ms)
+[ERROR]     ✓ shows the empty text when nothing is checked (28 ms)
+[ERROR]     ✓ follows the boxes when the filter or a cascade update rebuilds them (68 ms)
+[ERROR]     ✓ shows labels from the script as text, never as HTML (26 ms)
+[ERROR]     ✓ falls back to the title when a box has no label (14 ms)
+[ERROR]     ✓ does nothing when the check boxes are not on the page (13 ms)
 [ERROR] 
 [INFO]   console.log
 [INFO]     [Service] - renderCascadeChoiceParameter - Could not find element by name, perhaps it is a DIV?
 [INFO] 
-[INFO]       at Object.log (src/main/js/UnoChoice.es6:1007:21)
+[INFO]       at Object.log (src/main/js/UnoChoice.es6:1009:21)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Service] - renderCascadeChoiceParameter - Updating cascade of parameter [Service] ...
 [INFO] 
-[INFO]       at Object.log (src/main/js/UnoChoice.es6:1061:21)
+[INFO]       at Object.log (src/main/js/UnoChoice.es6:1063:21)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Version] - renderCascadeChoiceParameter - Could not find element by name, perhaps it is a DIV?
 [INFO] 
-[INFO]       at Object.log (src/main/js/UnoChoice.es6:1007:21)
+[INFO]       at Object.log (src/main/js/UnoChoice.es6:1009:21)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Version] - renderCascadeChoiceParameter - Updating cascade of parameter [Version] ...
 [INFO] 
-[INFO]       at Object.log (src/main/js/UnoChoice.es6:1061:21)
+[INFO]       at Object.log (src/main/js/UnoChoice.es6:1063:21)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Service] - CascadeParameter#update - Values retrieved from Referenced Parameters: Environment=a
 [INFO] 
-[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:193:17)
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Calling Java server code to update HTML elements...
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Util] - getElementValue - select values cannot be found for this parameter
@@ -264,72 +269,72 @@
 [INFO]   console.log
 [INFO]     [Version] - CascadeParameter#update - Values retrieved from Referenced Parameters: Service=
 [INFO] 
-[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:193:17)
-[INFO] 
-[INFO]   console.log
-[INFO]     [Service] - CascadeParameter#update - Calling Java server code to update HTML elements...
-[INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:215:17)
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Version] - CascadeParameter#update - Calling Java server code to update HTML elements...
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:215:17)
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Service] - CascadeParameter#update - Values returned from server: a-svc1,a-svc2,a-svc1,a-svc2
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:218:21)
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Service] - CascadeParameter#update - Updating Version from Service
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:376:33)
-[INFO] 
-[INFO]   console.log
-[INFO]     [Version] - CascadeParameter#update - Values retrieved from Referenced Parameters: Service=a-svc1
-[INFO] 
-[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:193:17)
+[INFO]       at log (src/main/js/UnoChoice.es6:371:33)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Version] - CascadeParameter#update - Values returned from server: -v1,-v1
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:218:21)
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Values retrieved from Referenced Parameters: Service=a-svc1
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Version] - CascadeParameter#update - Calling Java server code to update HTML elements...
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:215:17)
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Version] - CascadeParameter#update - Values returned from server: a-svc1-v1,a-svc1-v1
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:218:21)
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Service] - renderCascadeChoiceParameter - Could not find element by name, perhaps it is a DIV?
 [INFO] 
-[INFO]       at Object.log (src/main/js/UnoChoice.es6:1007:21)
+[INFO]       at Object.log (src/main/js/UnoChoice.es6:1009:21)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Service] - renderCascadeChoiceParameter - Updating cascade of parameter [Service] ...
 [INFO] 
-[INFO]       at Object.log (src/main/js/UnoChoice.es6:1061:21)
+[INFO]       at Object.log (src/main/js/UnoChoice.es6:1063:21)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Version] - renderCascadeChoiceParameter - Could not find element by name, perhaps it is a DIV?
 [INFO] 
-[INFO]       at Object.log (src/main/js/UnoChoice.es6:1007:21)
+[INFO]       at Object.log (src/main/js/UnoChoice.es6:1009:21)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Version] - renderCascadeChoiceParameter - Updating cascade of parameter [Version] ...
 [INFO] 
-[INFO]       at Object.log (src/main/js/UnoChoice.es6:1061:21)
+[INFO]       at Object.log (src/main/js/UnoChoice.es6:1063:21)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Service] - CascadeParameter#update - Values retrieved from Referenced Parameters: Environment=a
 [INFO] 
-[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:193:17)
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Calling Java server code to update HTML elements...
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Util] - getElementValue - select values cannot be found for this parameter
@@ -339,112 +344,112 @@
 [INFO]   console.log
 [INFO]     [Version] - CascadeParameter#update - Values retrieved from Referenced Parameters: Service=
 [INFO] 
-[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:193:17)
-[INFO] 
-[INFO]   console.log
-[INFO]     [Service] - CascadeParameter#update - Calling Java server code to update HTML elements...
-[INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:215:17)
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Version] - CascadeParameter#update - Calling Java server code to update HTML elements...
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:215:17)
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Service] - CascadeParameter#update - Values returned from server: a-svc1,a-svc2,a-svc1,a-svc2
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:218:21)
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Service] - CascadeParameter#update - Updating Version from Service
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:376:33)
-[INFO] 
-[INFO]   console.log
-[INFO]     [Version] - CascadeParameter#update - Values retrieved from Referenced Parameters: Service=a-svc1
-[INFO] 
-[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:193:17)
+[INFO]       at log (src/main/js/UnoChoice.es6:371:33)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Version] - CascadeParameter#update - Values returned from server: -v1,-v1
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:218:21)
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Values retrieved from Referenced Parameters: Service=a-svc1
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Version] - CascadeParameter#update - Calling Java server code to update HTML elements...
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:215:17)
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Version] - CascadeParameter#update - Values returned from server: a-svc1-v1,a-svc1-v1
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:218:21)
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Environment] - ReferencedParameter#constructor - Cascading changes from parameter Environment...
 [INFO] 
-[INFO]       at HTMLDivElement.log (src/main/js/UnoChoice.es6:436:25)
+[INFO]       at HTMLDivElement.log (src/main/js/UnoChoice.es6:431:25)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Service] - CascadeParameter#update - Values retrieved from Referenced Parameters: Environment=b
 [INFO] 
-[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:193:17)
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Service] - CascadeParameter#update - Calling Java server code to update HTML elements...
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:215:17)
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Service] - CascadeParameter#update - Values returned from server: b-svc1,b-svc2,b-svc1,b-svc2
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:218:21)
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Service] - CascadeParameter#update - Updating Version from Service
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:376:33)
+[INFO]       at log (src/main/js/UnoChoice.es6:371:33)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Version] - CascadeParameter#update - Values retrieved from Referenced Parameters: Service=b-svc1
 [INFO] 
-[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:193:17)
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Version] - CascadeParameter#update - Calling Java server code to update HTML elements...
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:215:17)
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Version] - CascadeParameter#update - Values returned from server: b-svc1-v1,b-svc1-v1
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:218:21)
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Service] - renderCascadeChoiceParameter - Could not find element by name, perhaps it is a DIV?
 [INFO] 
-[INFO]       at Object.log (src/main/js/UnoChoice.es6:1007:21)
+[INFO]       at Object.log (src/main/js/UnoChoice.es6:1009:21)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Service] - renderCascadeChoiceParameter - Updating cascade of parameter [Service] ...
 [INFO] 
-[INFO]       at Object.log (src/main/js/UnoChoice.es6:1061:21)
+[INFO]       at Object.log (src/main/js/UnoChoice.es6:1063:21)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Version] - renderCascadeChoiceParameter - Could not find element by name, perhaps it is a DIV?
 [INFO] 
-[INFO]       at Object.log (src/main/js/UnoChoice.es6:1007:21)
+[INFO]       at Object.log (src/main/js/UnoChoice.es6:1009:21)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Version] - renderCascadeChoiceParameter - Updating cascade of parameter [Version] ...
 [INFO] 
-[INFO]       at Object.log (src/main/js/UnoChoice.es6:1061:21)
+[INFO]       at Object.log (src/main/js/UnoChoice.es6:1063:21)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Service] - CascadeParameter#update - Values retrieved from Referenced Parameters: Environment=a
 [INFO] 
-[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:193:17)
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Calling Java server code to update HTML elements...
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Util] - getElementValue - select values cannot be found for this parameter
@@ -454,72 +459,72 @@
 [INFO]   console.log
 [INFO]     [Version] - CascadeParameter#update - Values retrieved from Referenced Parameters: Service=
 [INFO] 
-[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:193:17)
-[INFO] 
-[INFO]   console.log
-[INFO]     [Service] - CascadeParameter#update - Calling Java server code to update HTML elements...
-[INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:215:17)
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Version] - CascadeParameter#update - Calling Java server code to update HTML elements...
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:215:17)
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Service] - CascadeParameter#update - Values returned from server: a-svc1,a-svc2,a-svc1,a-svc2
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:218:21)
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Service] - CascadeParameter#update - Updating Version from Service
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:376:33)
-[INFO] 
-[INFO]   console.log
-[INFO]     [Version] - CascadeParameter#update - Values retrieved from Referenced Parameters: Service=a-svc1
-[INFO] 
-[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:193:17)
+[INFO]       at log (src/main/js/UnoChoice.es6:371:33)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Version] - CascadeParameter#update - Values returned from server: -v1,-v1
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:218:21)
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Values retrieved from Referenced Parameters: Service=a-svc1
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Version] - CascadeParameter#update - Calling Java server code to update HTML elements...
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:215:17)
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Version] - CascadeParameter#update - Values returned from server: a-svc1-v1,a-svc1-v1
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:218:21)
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Service] - renderCascadeChoiceParameter - Could not find element by name, perhaps it is a DIV?
 [INFO] 
-[INFO]       at Object.log (src/main/js/UnoChoice.es6:1007:21)
+[INFO]       at Object.log (src/main/js/UnoChoice.es6:1009:21)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Service] - renderCascadeChoiceParameter - Updating cascade of parameter [Service] ...
 [INFO] 
-[INFO]       at Object.log (src/main/js/UnoChoice.es6:1061:21)
+[INFO]       at Object.log (src/main/js/UnoChoice.es6:1063:21)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Version] - renderCascadeChoiceParameter - Could not find element by name, perhaps it is a DIV?
 [INFO] 
-[INFO]       at Object.log (src/main/js/UnoChoice.es6:1007:21)
+[INFO]       at Object.log (src/main/js/UnoChoice.es6:1009:21)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Version] - renderCascadeChoiceParameter - Updating cascade of parameter [Version] ...
 [INFO] 
-[INFO]       at Object.log (src/main/js/UnoChoice.es6:1061:21)
+[INFO]       at Object.log (src/main/js/UnoChoice.es6:1063:21)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Service] - CascadeParameter#update - Values retrieved from Referenced Parameters: Environment=a
 [INFO] 
-[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:193:17)
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Calling Java server code to update HTML elements...
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Util] - getElementValue - select values cannot be found for this parameter
@@ -529,110 +534,545 @@
 [INFO]   console.log
 [INFO]     [Version] - CascadeParameter#update - Values retrieved from Referenced Parameters: Service=
 [INFO] 
-[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:193:17)
-[INFO] 
-[INFO]   console.log
-[INFO]     [Service] - CascadeParameter#update - Calling Java server code to update HTML elements...
-[INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:215:17)
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Version] - CascadeParameter#update - Calling Java server code to update HTML elements...
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:215:17)
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Service] - CascadeParameter#update - Values returned from server: a-svc1,a-svc2,a-svc1,a-svc2
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:218:21)
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Service] - CascadeParameter#update - Updating Version from Service
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:376:33)
-[INFO] 
-[INFO]   console.log
-[INFO]     [Version] - CascadeParameter#update - Values retrieved from Referenced Parameters: Service=a-svc1
-[INFO] 
-[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:193:17)
+[INFO]       at log (src/main/js/UnoChoice.es6:371:33)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Version] - CascadeParameter#update - Values returned from server: -v1,-v1
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:218:21)
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Values retrieved from Referenced Parameters: Service=a-svc1
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Version] - CascadeParameter#update - Calling Java server code to update HTML elements...
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:215:17)
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Version] - CascadeParameter#update - Values returned from server: a-svc1-v1,a-svc1-v1
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:218:21)
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Environment] - ReferencedParameter#constructor - Cascading changes from parameter Environment...
 [INFO] 
-[INFO]       at HTMLDivElement.log (src/main/js/UnoChoice.es6:436:25)
+[INFO]       at HTMLDivElement.log (src/main/js/UnoChoice.es6:431:25)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Service] - CascadeParameter#update - Values retrieved from Referenced Parameters: Environment=b
 [INFO] 
-[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:193:17)
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Service] - CascadeParameter#update - Calling Java server code to update HTML elements...
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:215:17)
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Service] - CascadeParameter#update - Values returned from server: b-svc1,b-svc2,b-svc1,b-svc2
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:218:21)
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Service] - CascadeParameter#update - Updating Version from Service
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:376:33)
+[INFO]       at log (src/main/js/UnoChoice.es6:371:33)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Version] - CascadeParameter#update - Values retrieved from Referenced Parameters: Service=b-svc1
 [INFO] 
-[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:193:17)
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
 [INFO] 
 [INFO]   console.log
 [INFO]     [Version] - CascadeParameter#update - Calling Java server code to update HTML elements...
 [INFO] 
-[INFO]       at log (src/main/js/UnoChoice.es6:215:17)
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
 [INFO] 
 [INFO]   console.error
 [INFO]     makeStaplerProxy2 - getChoicesForUI failed HTTP 500 Server Error
 [INFO] 
-[INFO]       933 |                     if (guard) guard.fail();
-[INFO]       934 |                     done();
-[INFO]     > 935 |                     console.error(`makeStaplerProxy2 - ${methodName} failed`, error);
+[INFO]       935 |                     if (guard) guard.fail();
+[INFO]       936 |                     done();
+[INFO]     > 937 |                     console.error(`makeStaplerProxy2 - ${methodName} failed`, error);
 [INFO]           |                             ^
-[INFO]       936 |                 };
-[INFO]       937 |                 await fetch(url + methodName, {
-[INFO]       938 |                     method: 'POST',
+[INFO]       938 |                 };
+[INFO]       939 |                 await fetch(url + methodName, {
+[INFO]       940 |                     method: 'POST',
 [INFO] 
-[INFO]       at error (src/main/js/UnoChoice.es6:935:29)
-[INFO]       at failed (src/main/js/UnoChoice.es6:969:25)
+[INFO]       at error (src/main/js/UnoChoice.es6:937:29)
+[INFO]       at failed (src/main/js/UnoChoice.es6:971:25)
 [INFO] 
-[ERROR]  PASS  src/test/js/UnoChoice.test.ts (5.853 s)
+[INFO]   console.log
+[INFO]     [Service] - renderCascadeChoiceParameter - Could not find element by name, perhaps it is a DIV?
+[INFO] 
+[INFO]       at Object.log (src/main/js/UnoChoice.es6:1009:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - renderCascadeChoiceParameter - Updating cascade of parameter [Service] ...
+[INFO] 
+[INFO]       at Object.log (src/main/js/UnoChoice.es6:1063:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - renderCascadeChoiceParameter - Could not find element by name, perhaps it is a DIV?
+[INFO] 
+[INFO]       at Object.log (src/main/js/UnoChoice.es6:1009:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - renderCascadeChoiceParameter - Updating cascade of parameter [Version] ...
+[INFO] 
+[INFO]       at Object.log (src/main/js/UnoChoice.es6:1063:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Values retrieved from Referenced Parameters: Environment=a
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Calling Java server code to update HTML elements...
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Util] - getElementValue - select values cannot be found for this parameter
+[INFO] 
+[INFO]       at Util.log [as getElementValue] (src/main/js/Util.ts:137:25)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Values retrieved from Referenced Parameters: Service=
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Calling Java server code to update HTML elements...
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Values returned from server: -v1,-v1
+[INFO] 
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Values returned from server: a-svc1,a-svc2,a-svc1,a-svc2
+[INFO] 
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Updating Version from Service
+[INFO] 
+[INFO]       at log (src/main/js/UnoChoice.es6:371:33)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Values retrieved from Referenced Parameters: Service=a-svc1
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Calling Java server code to update HTML elements...
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Values returned from server: a-svc1-v1,a-svc1-v1
+[INFO] 
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Environment] - ReferencedParameter#constructor - Cascading changes from parameter Environment...
+[INFO] 
+[INFO]       at HTMLDivElement.log (src/main/js/UnoChoice.es6:431:25)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Values retrieved from Referenced Parameters: Environment=b
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Calling Java server code to update HTML elements...
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Environment] - ReferencedParameter#constructor - Cascading changes from parameter Environment...
+[INFO] 
+[INFO]       at HTMLDivElement.log (src/main/js/UnoChoice.es6:431:25)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Values returned from server: b-svc1,b-svc2,b-svc1,b-svc2
+[INFO] 
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Updating Version from Service
+[INFO] 
+[INFO]       at log (src/main/js/UnoChoice.es6:371:33)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Values retrieved from Referenced Parameters: Service=b-svc1
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Calling Java server code to update HTML elements...
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Values retrieved from Referenced Parameters: Environment=a
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Calling Java server code to update HTML elements...
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Values returned from server: a-svc1,a-svc2,a-svc1,a-svc2
+[INFO] 
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Updating Version from Service
+[INFO] 
+[INFO]       at log (src/main/js/UnoChoice.es6:371:33)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Values returned from server: b-svc1-v1,b-svc1-v1
+[INFO] 
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Values retrieved from Referenced Parameters: Service=a-svc1
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Calling Java server code to update HTML elements...
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Values returned from server: a-svc1-v1,a-svc1-v1
+[INFO] 
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - renderCascadeChoiceParameter - Could not find element by name, perhaps it is a DIV?
+[INFO] 
+[INFO]       at Object.log (src/main/js/UnoChoice.es6:1009:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - renderCascadeChoiceParameter - Updating cascade of parameter [Service] ...
+[INFO] 
+[INFO]       at Object.log (src/main/js/UnoChoice.es6:1063:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - renderCascadeChoiceParameter - Could not find element by name, perhaps it is a DIV?
+[INFO] 
+[INFO]       at Object.log (src/main/js/UnoChoice.es6:1009:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - renderCascadeChoiceParameter - Updating cascade of parameter [Version] ...
+[INFO] 
+[INFO]       at Object.log (src/main/js/UnoChoice.es6:1063:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Values retrieved from Referenced Parameters: Environment=a
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Calling Java server code to update HTML elements...
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Util] - getElementValue - select values cannot be found for this parameter
+[INFO] 
+[INFO]       at Util.log [as getElementValue] (src/main/js/Util.ts:137:25)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Values retrieved from Referenced Parameters: Service=
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Calling Java server code to update HTML elements...
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Values returned from server: a-svc1,a-svc2,a-svc1,a-svc2
+[INFO] 
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Updating Version from Service
+[INFO] 
+[INFO]       at log (src/main/js/UnoChoice.es6:371:33)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Values returned from server: -v1,-v1
+[INFO] 
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Values retrieved from Referenced Parameters: Service=a-svc1
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Calling Java server code to update HTML elements...
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Values returned from server: a-svc1-v1,a-svc1-v1
+[INFO] 
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Environment] - ReferencedParameter#constructor - Cascading changes from parameter Environment...
+[INFO] 
+[INFO]       at HTMLDivElement.log (src/main/js/UnoChoice.es6:431:25)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Values retrieved from Referenced Parameters: Environment=b
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Calling Java server code to update HTML elements...
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Environment] - ReferencedParameter#constructor - Cascading changes from parameter Environment...
+[INFO] 
+[INFO]       at HTMLDivElement.log (src/main/js/UnoChoice.es6:431:25)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Environment] - ReferencedParameter#constructor - Cascading changes from parameter Environment...
+[INFO] 
+[INFO]       at HTMLDivElement.log (src/main/js/UnoChoice.es6:431:25)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Environment] - ReferencedParameter#constructor - Cascading changes from parameter Environment...
+[INFO] 
+[INFO]       at HTMLDivElement.log (src/main/js/UnoChoice.es6:431:25)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Values returned from server: b-svc1,b-svc2,b-svc1,b-svc2
+[INFO] 
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Updating Version from Service
+[INFO] 
+[INFO]       at log (src/main/js/UnoChoice.es6:371:33)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Values retrieved from Referenced Parameters: Service=b-svc1
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Calling Java server code to update HTML elements...
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Values retrieved from Referenced Parameters: Environment=a
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Calling Java server code to update HTML elements...
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Values returned from server: b-svc1-v1,b-svc1-v1
+[INFO] 
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Values returned from server: a-svc1,a-svc2,a-svc1,a-svc2
+[INFO] 
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Updating Version from Service
+[INFO] 
+[INFO]       at log (src/main/js/UnoChoice.es6:371:33)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Values retrieved from Referenced Parameters: Service=a-svc1
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Calling Java server code to update HTML elements...
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Values returned from server: a-svc1-v1,a-svc1-v1
+[INFO] 
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - renderCascadeChoiceParameter - Could not find element by name, perhaps it is a DIV?
+[INFO] 
+[INFO]       at Object.log (src/main/js/UnoChoice.es6:1009:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - renderCascadeChoiceParameter - Updating cascade of parameter [Service] ...
+[INFO] 
+[INFO]       at Object.log (src/main/js/UnoChoice.es6:1063:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - renderCascadeChoiceParameter - Could not find element by name, perhaps it is a DIV?
+[INFO] 
+[INFO]       at Object.log (src/main/js/UnoChoice.es6:1009:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - renderCascadeChoiceParameter - Updating cascade of parameter [Version] ...
+[INFO] 
+[INFO]       at Object.log (src/main/js/UnoChoice.es6:1063:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Values retrieved from Referenced Parameters: Environment=a
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Calling Java server code to update HTML elements...
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Util] - getElementValue - select values cannot be found for this parameter
+[INFO] 
+[INFO]       at Util.log [as getElementValue] (src/main/js/Util.ts:137:25)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Values retrieved from Referenced Parameters: Service=
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Calling Java server code to update HTML elements...
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Values returned from server: -v1,-v1
+[INFO] 
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Values returned from server: a-svc1,a-svc2,a-svc1,a-svc2
+[INFO] 
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Updating Version from Service
+[INFO] 
+[INFO]       at log (src/main/js/UnoChoice.es6:371:33)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Values retrieved from Referenced Parameters: Service=a-svc1
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Calling Java server code to update HTML elements...
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Values returned from server: a-svc1-v1,a-svc1-v1
+[INFO] 
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Environment] - ReferencedParameter#constructor - Cascading changes from parameter Environment...
+[INFO] 
+[INFO]       at HTMLDivElement.log (src/main/js/UnoChoice.es6:431:25)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Values retrieved from Referenced Parameters: Environment=b
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Calling Java server code to update HTML elements...
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Values returned from server: b-svc1,b-svc2,b-svc1,b-svc2
+[INFO] 
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Service] - CascadeParameter#update - Updating Version from Service
+[INFO] 
+[INFO]       at log (src/main/js/UnoChoice.es6:371:33)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Values retrieved from Referenced Parameters: Service=b-svc1
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:191:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Calling Java server code to update HTML elements...
+[INFO] 
+[INFO]       at CascadeParameter.log (src/main/js/UnoChoice.es6:210:17)
+[INFO] 
+[INFO]   console.log
+[INFO]     [Version] - CascadeParameter#update - Values returned from server: b-svc1-v1,b-svc1-v1
+[INFO] 
+[INFO]       at log (src/main/js/UnoChoice.es6:213:21)
+[INFO] 
+[ERROR]  PASS  src/test/js/UnoChoice.test.ts (9.007 s)
 [ERROR]   Build button while cascading parameters update (JENKINS-73556)
-[ERROR]     ✓ is disabled as soon as the initial updates are scheduled, until the whole cascade has rendered (824 ms)
-[ERROR]     ✓ is disabled while a change cascades through dependent parameters (829 ms)
-[ERROR]     ✓ blocks form submission while updating (477 ms)
-[ERROR]     ✓ stays disabled with a reload message when an update fails (798 ms)
+[ERROR]     ✓ is disabled as soon as the initial updates are scheduled, until the whole cascade has rendered (782 ms)
+[ERROR]     ✓ is disabled while a change cascades through dependent parameters (759 ms)
+[ERROR]     ✓ blocks form submission while updating (449 ms)
+[ERROR]     ✓ stays disabled with a reload message when an update fails (688 ms)
+[ERROR]   A referenced parameter that changes again while its dependents are updating
+[ERROR]     ✓ leaves the choices of the last value when the script is slower for the earlier value (1249 ms)
+[ERROR]     ✓ evaluates a parameter once more, not once per change, for changes made while it is updating (920 ms)
+[ERROR]   The values of the referenced parameters
+[ERROR]     ✓ travel with the call that evaluates them, and are never stored on the server (588 ms)
 [ERROR] 
 [ERROR] Test Suites: 5 passed, 5 total
-[ERROR] Tests:       55 passed, 55 total
+[ERROR] Tests:       58 passed, 58 total
 [ERROR] Snapshots:   0 total
-[ERROR] Time:        8.751 s
+[ERROR] Time:        10.778 s
 [ERROR] Ran all test suites.
-[INFO] Done in 10.77s.
+[INFO] Done in 12.42s.
 [INFO] 
 [INFO] --- license:210.v568d0b_a_2b_e44:process (default) @ uno-choice ---
 [INFO] Generated /tmp/plugin-builds/uno-choice/target/uno-choice/WEB-INF/licenses.xml
@@ -669,12 +1109,12 @@
 [INFO] Spotless check skipped
 [INFO] 
 [INFO] --- install:3.2.0:install (default-install) @ uno-choice ---
-[INFO] Installing /tmp/plugin-builds/uno-choice/target/uno-choice-2.8.12-SNAPSHOT.pom to /home/runner/.m2/repository/org/biouno/uno-choice/2.8.12-SNAPSHOT/uno-choice-2.8.12-SNAPSHOT.pom
-[INFO] Installing /tmp/plugin-builds/uno-choice/target/uno-choice.hpi to /home/runner/.m2/repository/org/biouno/uno-choice/2.8.12-SNAPSHOT/uno-choice-2.8.12-SNAPSHOT.hpi
-[INFO] Installing /tmp/plugin-builds/uno-choice/target/uno-choice.jar to /home/runner/.m2/repository/org/biouno/uno-choice/2.8.12-SNAPSHOT/uno-choice-2.8.12-SNAPSHOT.jar
+[INFO] Installing /tmp/plugin-builds/uno-choice/target/uno-choice-2.8.13-SNAPSHOT.pom to /home/runner/.m2/repository/org/biouno/uno-choice/2.8.13-SNAPSHOT/uno-choice-2.8.13-SNAPSHOT.pom
+[INFO] Installing /tmp/plugin-builds/uno-choice/target/uno-choice.hpi to /home/runner/.m2/repository/org/biouno/uno-choice/2.8.13-SNAPSHOT/uno-choice-2.8.13-SNAPSHOT.hpi
+[INFO] Installing /tmp/plugin-builds/uno-choice/target/uno-choice.jar to /home/runner/.m2/repository/org/biouno/uno-choice/2.8.13-SNAPSHOT/uno-choice-2.8.13-SNAPSHOT.jar
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  02:01 min
-[INFO] Finished at: 2026-12-22T01:14:50Z
+[INFO] Total time:  01:56 min
+[INFO] Finished at: 2026-12-29T01:13:10Z
 [INFO] ------------------------------------------------------------------------
