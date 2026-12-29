@@ -4,17 +4,20 @@
 [WARNING] The POM for org.jenkins-ci.tools:maven-hpi-plugin:jar:3.1841.va_2f3e25d3a_5f is missing, no dependency information available
 [INFO] Artifact org.jenkins-ci.tools:maven-hpi-plugin:jar:3.1841.va_2f3e25d3a_5f is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [incrementals (https://repo.jenkins-ci.org/incrementals/, default, releases), central (https://repo.maven.apache.org/maven2, default, releases)]
 [INFO] Artifact org.jenkins-ci.tools:maven-hpi-plugin:jar:3.1841.va_2f3e25d3a_5f is present in the local repository, but cached from a remote repository ID that is unavailable in current build context, verifying that is downloadable from [incrementals (https://repo.jenkins-ci.org/incrementals/, default, releases), central (https://repo.maven.apache.org/maven2, default, releases)]
-[WARNING] Failed to build parent project for org.jenkins-ci.plugins:build-timeout:hpi:1.42-SNAPSHOT
+[WARNING] Failed to build parent project for org.jenkins-ci.plugins:build-timeout:hpi:999999-SNAPSHOT
 [INFO] 
 [INFO] ----------------< org.jenkins-ci.plugins:build-timeout >----------------
-[INFO] Building Build Timeout 1.42-SNAPSHOT
+[INFO] Building Build Timeout 999999-SNAPSHOT
 [INFO]   from pom.xml
 [INFO] --------------------------------[ hpi ]---------------------------------
 [INFO] 
 [INFO] --- clean:3.5.0:clean (default-clean) @ build-timeout ---
 [INFO] 
 [INFO] --- hpi:3.1841.va_2f3e25d3a_5f:validate (default-validate) @ build-timeout ---
-[INFO] Created marker file /tmp/plugin-builds/build-timeout/target/java-level/17
+[INFO] Created marker file /tmp/plugin-builds/build-timeout/target/java-level/21
+[INFO] Setting maven.compiler.release to 21
+[INFO] Setting maven.compiler.testRelease to 21
+[WARNING] Skipping enforceBytecodeVersion; will run on next invocation.
 [INFO] 
 [INFO] --- hpi:3.1841.va_2f3e25d3a_5f:validate-hpi (default-validate-hpi) @ build-timeout ---
 [INFO] 
@@ -23,13 +26,11 @@
 [INFO] Rule 1: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
 [INFO] Rule 2: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
 [INFO] Rule 3: org.apache.maven.enforcer.rules.RequirePluginVersions passed
-[INFO] Rule 4: org.codehaus.mojo.extraenforcer.dependencies.EnforceBytecodeVersion passed
+[INFO] Rule 4: org.apache.maven.enforcer.rules.dependency.BannedDependencies passed
 [INFO] Rule 5: org.apache.maven.enforcer.rules.dependency.BannedDependencies passed
-[INFO] Rule 6: org.apache.maven.enforcer.rules.dependency.BannedDependencies passed
-[INFO] Ignoring requireUpperBoundDeps in org.ow2.asm:asm
-[INFO] Rule 7: org.apache.maven.enforcer.rules.dependency.RequireUpperBoundDeps passed
+[INFO] Rule 6: org.apache.maven.enforcer.rules.dependency.RequireUpperBoundDeps passed
 [INFO] banObsoleteDependencyOverrides skipped
-[INFO] Rule 8: io.jenkins.tools.maven.jenkins_enforcer_rules.BanObsoleteDependencyOverrides passed
+[INFO] Rule 7: io.jenkins.tools.maven.jenkins_enforcer_rules.BanObsoleteDependencyOverrides passed
 [INFO] 
 [INFO] --- enforcer:3.6.3:enforce (no-snapshots-in-release) @ build-timeout ---
 [INFO] Rule 0: org.apache.maven.enforcer.rules.dependency.RequireReleaseDeps passed
@@ -49,12 +50,12 @@
 [INFO] Copying 104 resources from src/main/resources to target/classes
 [INFO] 
 [INFO] --- flatten:1.8.0:flatten (flatten) @ build-timeout ---
-[INFO] Generating flattened POM of project org.jenkins-ci.plugins:build-timeout:hpi:1.42-SNAPSHOT...
+[INFO] Generating flattened POM of project org.jenkins-ci.plugins:build-timeout:hpi:999999-SNAPSHOT...
 [INFO] 
 [INFO] --- compiler:3.16.0:compile (default-compile) @ build-timeout ---
 [WARNING]  Parameter 'forceJavacCompilerUse' (user property 'maven.compiler.forceJavacCompilerUse') is deprecated: Use forceLegacyJavacApi instead
 [INFO] Recompiling the module because of changed source code.
-[INFO] Compiling 29 source files with javac [debug deprecation parameters release 17] to target/classes
+[INFO] Compiling 29 source files with javac [debug deprecation parameters release 21] to target/classes
 [WARNING] unknown enum constant When.ALWAYS
 [WARNING]   reason: class file for javax.annotation.meta.When not found
 Note: hudson.plugins.build_timeout.BuildStepWithTimeout.DescriptorImpl indexed under hudson.Extension
@@ -85,7 +86,7 @@ Note: hudson.plugins.build_timeout.operations.WriteDescriptionOperation.Descript
 [WARNING] /tmp/plugin-builds/build-timeout/src/main/java/hudson/plugins/build_timeout/operations/BuildStepOperation.java:[106,12] Note: Generating hudson/plugins/build_timeout/operations/BuildStepOperation.stapler
 [WARNING] /tmp/plugin-builds/build-timeout/src/main/java/hudson/plugins/build_timeout/operations/FailOperation.java:[45,12] Note: Generating hudson/plugins/build_timeout/operations/FailOperation.stapler
 [WARNING] /tmp/plugin-builds/build-timeout/src/main/java/hudson/plugins/build_timeout/operations/WriteDescriptionOperation.java:[55,12] Note: Generating hudson/plugins/build_timeout/operations/WriteDescriptionOperation.stapler
-[WARNING] /tmp/plugin-builds/build-timeout/src/main/java/hudson/plugins/build_timeout/impl/DeadlineTimeOutStrategy.java:[130,31] Note: Generating hudson/plugins/build_timeout/impl/DeadlineTimeOutStrategy/DescriptorImpl/doCheckDeadlineTime.stapler
+[WARNING] /tmp/plugin-builds/build-timeout/src/main/java/hudson/plugins/build_timeout/impl/DeadlineTimeOutStrategy.java:[129,31] Note: Generating hudson/plugins/build_timeout/impl/DeadlineTimeOutStrategy/DescriptorImpl/doCheckDeadlineTime.stapler
 [WARNING] unknown enum constant When.ALWAYS
 [WARNING]   reason: class file for javax.annotation.meta.When not found
 warning: unknown enum constant When.ALWAYS
@@ -173,12 +174,12 @@ warning: unknown enum constant When.ALWAYS
 [INFO] Spotless check skipped
 [INFO] 
 [INFO] --- install:3.2.0:install (default-install) @ build-timeout ---
-[INFO] Installing /tmp/plugin-builds/build-timeout/target/build-timeout-1.42-SNAPSHOT.pom to /home/runner/.m2/repository/org/jenkins-ci/plugins/build-timeout/1.42-SNAPSHOT/build-timeout-1.42-SNAPSHOT.pom
-[INFO] Installing /tmp/plugin-builds/build-timeout/target/build-timeout.hpi to /home/runner/.m2/repository/org/jenkins-ci/plugins/build-timeout/1.42-SNAPSHOT/build-timeout-1.42-SNAPSHOT.hpi
-[INFO] Installing /tmp/plugin-builds/build-timeout/target/build-timeout.jar to /home/runner/.m2/repository/org/jenkins-ci/plugins/build-timeout/1.42-SNAPSHOT/build-timeout-1.42-SNAPSHOT.jar
+[INFO] Installing /tmp/plugin-builds/build-timeout/target/build-timeout-999999-SNAPSHOT.pom to /home/runner/.m2/repository/org/jenkins-ci/plugins/build-timeout/999999-SNAPSHOT/build-timeout-999999-SNAPSHOT.pom
+[INFO] Installing /tmp/plugin-builds/build-timeout/target/build-timeout.hpi to /home/runner/.m2/repository/org/jenkins-ci/plugins/build-timeout/999999-SNAPSHOT/build-timeout-999999-SNAPSHOT.hpi
+[INFO] Installing /tmp/plugin-builds/build-timeout/target/build-timeout.jar to /home/runner/.m2/repository/org/jenkins-ci/plugins/build-timeout/999999-SNAPSHOT/build-timeout-999999-SNAPSHOT.jar
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  01:04 min
-[INFO] Finished at: 2026-12-22T00:46:07Z
+[INFO] Total time:  51.152 s
+[INFO] Finished at: 2026-12-29T00:46:33Z
 [INFO] ------------------------------------------------------------------------

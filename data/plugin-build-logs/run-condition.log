@@ -48,14 +48,14 @@
 [INFO] Skipping Rule Enforcement.
 [INFO] 
 [INFO] --- resources:3.5.0:resources (default-resources) @ run-condition ---
-[INFO] Copying 84 resources from src/main/resources to target/classes
+[INFO] Copying 92 resources from src/main/resources to target/classes
 [INFO] 
 [INFO] --- flatten:1.8.0:flatten (flatten) @ run-condition ---
 [INFO] Generating flattened POM of project org.jenkins-ci.plugins:run-condition:hpi:999999-SNAPSHOT...
 [INFO] 
 [INFO] --- compiler:3.16.0:compile (default-compile) @ run-condition ---
 [INFO] Recompiling the module because of changed source code.
-[INFO] Compiling 30 source files with javac [debug parameters release 21] to target/classes
+[INFO] Compiling 33 source files with javac [debug parameters release 21] to target/classes
 [INFO] org.jenkins_ci.plugins.run_condition.BuildStepRunner.Fail.FailDescriptor indexed under hudson.Extension
 [INFO] org.jenkins_ci.plugins.run_condition.BuildStepRunner.Unstable.UnstableDescriptor indexed under hudson.Extension
 [INFO] org.jenkins_ci.plugins.run_condition.BuildStepRunner.RunUnstable.RunUnstableDescriptor indexed under hudson.Extension
@@ -79,6 +79,7 @@
 [INFO] org.jenkins_ci.plugins.run_condition.core.FilesMatchCondition.FilesMatchConditionDescriptor indexed under hudson.Extension
 [INFO] org.jenkins_ci.plugins.run_condition.core.NeverRun.NeverRunDescriptor indexed under hudson.Extension
 [INFO] org.jenkins_ci.plugins.run_condition.core.NodeCondition.NodeConditionDescriptor indexed under hudson.Extension
+[INFO] org.jenkins_ci.plugins.run_condition.core.NodeLabelCondition.NodeLabelConditionDescriptor indexed under hudson.Extension
 [INFO] org.jenkins_ci.plugins.run_condition.core.NumericalComparisonCondition.NumericalComparisonConditionDescriptor indexed under hudson.Extension
 [INFO] org.jenkins_ci.plugins.run_condition.core.NumericalComparisonCondition.LessThan.LessThanDescriptor indexed under hudson.Extension
 [INFO] org.jenkins_ci.plugins.run_condition.core.NumericalComparisonCondition.GreaterThan.GreaterThanDescriptor indexed under hudson.Extension
@@ -86,6 +87,8 @@
 [INFO] org.jenkins_ci.plugins.run_condition.core.NumericalComparisonCondition.NotEqualTo.NotEqualToDescriptor indexed under hudson.Extension
 [INFO] org.jenkins_ci.plugins.run_condition.core.NumericalComparisonCondition.LessThanOrEqualTo.LessThanOrEqualToDescriptor indexed under hudson.Extension
 [INFO] org.jenkins_ci.plugins.run_condition.core.NumericalComparisonCondition.GreaterThanOrEqualTo.GreaterThanOrEqualToDescriptor indexed under hudson.Extension
+[INFO] org.jenkins_ci.plugins.run_condition.core.OtherJobStatusCondition.DescriptorImpl indexed under hudson.Extension
+[INFO] org.jenkins_ci.plugins.run_condition.core.PreviousBuildStatusCondition.DescriptorImpl indexed under hudson.Extension
 [INFO] org.jenkins_ci.plugins.run_condition.core.StatusCondition.StatusConditionDescriptor indexed under hudson.Extension
 [INFO] org.jenkins_ci.plugins.run_condition.core.StringsMatchCondition.StringsMatchDescriptor indexed under hudson.Extension
 [INFO] org.jenkins_ci.plugins.run_condition.core.TimeCondition.TimeConditionDescriptor indexed under hudson.Extension
@@ -94,11 +97,11 @@
 [INFO] org.jenkins_ci.plugins.run_condition.logic.ConditionContainer.ConditionContainerDescriptor indexed under hudson.Extension
 [INFO] org.jenkins_ci.plugins.run_condition.logic.Not.NotDescriptor indexed under hudson.Extension
 [INFO] org.jenkins_ci.plugins.run_condition.logic.Or.OrDescriptor indexed under hudson.Extension
-[INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/BuildStepRunner.java:[142,38] Generating org/jenkins_ci/plugins/run_condition/BuildStepRunner/Fail.stapler
-[INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/BuildStepRunner.java:[171,38] Generating org/jenkins_ci/plugins/run_condition/BuildStepRunner/Unstable.stapler
-[INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/BuildStepRunner.java:[199,38] Generating org/jenkins_ci/plugins/run_condition/BuildStepRunner/RunUnstable.stapler
-[INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/BuildStepRunner.java:[227,38] Generating org/jenkins_ci/plugins/run_condition/BuildStepRunner/Run.stapler
-[INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/BuildStepRunner.java:[254,38] Generating org/jenkins_ci/plugins/run_condition/BuildStepRunner/DontRun.stapler
+[INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/BuildStepRunner.java:[153,38] Generating org/jenkins_ci/plugins/run_condition/BuildStepRunner/Fail.stapler
+[INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/BuildStepRunner.java:[182,38] Generating org/jenkins_ci/plugins/run_condition/BuildStepRunner/Unstable.stapler
+[INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/BuildStepRunner.java:[210,38] Generating org/jenkins_ci/plugins/run_condition/BuildStepRunner/RunUnstable.stapler
+[INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/BuildStepRunner.java:[238,38] Generating org/jenkins_ci/plugins/run_condition/BuildStepRunner/Run.stapler
+[INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/BuildStepRunner.java:[265,38] Generating org/jenkins_ci/plugins/run_condition/BuildStepRunner/DontRun.stapler
 [INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/common/BaseDirectory.java:[46,38] Generating org/jenkins_ci/plugins/run_condition/common/BaseDirectory/Workspace.stapler
 [INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/common/BaseDirectory.java:[64,38] Generating org/jenkins_ci/plugins/run_condition/common/BaseDirectory/ArtifactsDir.stapler
 [INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/common/BaseDirectory.java:[82,38] Generating org/jenkins_ci/plugins/run_condition/common/BaseDirectory/JenkinsHome.stapler
@@ -106,7 +109,7 @@
 [INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/contributed/ShellCondition.java:[45,12] Generating org/jenkins_ci/plugins/run_condition/contributed/ShellCondition.stapler
 [INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/AlwaysRun.java:[37,12] Generating org/jenkins_ci/plugins/run_condition/core/AlwaysRun.stapler
 [INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/BooleanCondition.java:[46,12] Generating org/jenkins_ci/plugins/run_condition/core/BooleanCondition.stapler
-[INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/CauseCondition.java:[169,12] Generating org/jenkins_ci/plugins/run_condition/core/CauseCondition.stapler
+[INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/CauseCondition.java:[175,12] Generating org/jenkins_ci/plugins/run_condition/core/CauseCondition.stapler
 [INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/DayCondition.java:[110,38] Generating org/jenkins_ci/plugins/run_condition/core/DayCondition/Weekday.stapler
 [INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/DayCondition.java:[125,38] Generating org/jenkins_ci/plugins/run_condition/core/DayCondition/Weekend.stapler
 [INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/DayCondition.java:[145,16] Generating org/jenkins_ci/plugins/run_condition/core/DayCondition/SelectDays.stapler
@@ -117,6 +120,7 @@
 [INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/FilesMatchCondition.java:[48,12] Generating org/jenkins_ci/plugins/run_condition/core/FilesMatchCondition.stapler
 [INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/NeverRun.java:[37,12] Generating org/jenkins_ci/plugins/run_condition/core/NeverRun.stapler
 [INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/NodeCondition.java:[52,12] Generating org/jenkins_ci/plugins/run_condition/core/NodeCondition.stapler
+[INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/NodeLabelCondition.java:[51,12] Generating org/jenkins_ci/plugins/run_condition/core/NodeLabelCondition.stapler
 [INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/NumericalComparisonCondition.java:[109,38] Generating org/jenkins_ci/plugins/run_condition/core/NumericalComparisonCondition/LessThan.stapler
 [INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/NumericalComparisonCondition.java:[123,38] Generating org/jenkins_ci/plugins/run_condition/core/NumericalComparisonCondition/GreaterThan.stapler
 [INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/NumericalComparisonCondition.java:[137,38] Generating org/jenkins_ci/plugins/run_condition/core/NumericalComparisonCondition/EqualTo.stapler
@@ -124,6 +128,8 @@
 [INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/NumericalComparisonCondition.java:[165,38] Generating org/jenkins_ci/plugins/run_condition/core/NumericalComparisonCondition/LessThanOrEqualTo.stapler
 [INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/NumericalComparisonCondition.java:[179,38] Generating org/jenkins_ci/plugins/run_condition/core/NumericalComparisonCondition/GreaterThanOrEqualTo.stapler
 [INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/NumericalComparisonCondition.java:[49,12] Generating org/jenkins_ci/plugins/run_condition/core/NumericalComparisonCondition.stapler
+[INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/OtherJobStatusCondition.java:[24,12] Generating org/jenkins_ci/plugins/run_condition/core/OtherJobStatusCondition.stapler
+[INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/PreviousBuildStatusCondition.java:[45,12] Generating org/jenkins_ci/plugins/run_condition/core/PreviousBuildStatusCondition.stapler
 [INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/StatusCondition.java:[55,12] Generating org/jenkins_ci/plugins/run_condition/core/StatusCondition.stapler
 [INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/StringsMatchCondition.java:[42,12] Generating org/jenkins_ci/plugins/run_condition/core/StringsMatchCondition.stapler
 [INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/TimeCondition.java:[52,12] Generating org/jenkins_ci/plugins/run_condition/core/TimeCondition.stapler
@@ -132,14 +138,15 @@
 [INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/logic/ConditionContainer.java:[43,12] Generating org/jenkins_ci/plugins/run_condition/logic/ConditionContainer.stapler
 [INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/logic/Not.java:[42,12] Generating org/jenkins_ci/plugins/run_condition/logic/Not.stapler
 [INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/logic/Or.java:[41,12] Generating org/jenkins_ci/plugins/run_condition/logic/Or.stapler
-[INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/NumericalComparisonCondition.java:[89,31] Generating org/jenkins_ci/plugins/run_condition/core/NumericalComparisonCondition/NumericalComparisonConditionDescriptor/doCheckLhs.stapler
-[INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/TimeCondition.java:[147,31] Generating org/jenkins_ci/plugins/run_condition/core/TimeCondition/TimeConditionDescriptor/doCheckLatest.stapler
-[INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/NumericalComparisonCondition.java:[93,31] Generating org/jenkins_ci/plugins/run_condition/core/NumericalComparisonCondition/NumericalComparisonConditionDescriptor/doCheckRhs.stapler
 [INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/FileExistsCondition.java:[80,31] Generating org/jenkins_ci/plugins/run_condition/core/FileExistsCondition/FileExistsConditionDescriptor/doCheckFile.stapler
-[INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/TimeCondition.java:[144,31] Generating org/jenkins_ci/plugins/run_condition/core/TimeCondition/TimeConditionDescriptor/doCheckEarliest.stapler
 [INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/StatusCondition.java:[90,31] Generating org/jenkins_ci/plugins/run_condition/core/StatusCondition/StatusConditionDescriptor/doCheckBestResult.stapler
-[INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/StatusCondition.java:[96,31] Generating org/jenkins_ci/plugins/run_condition/core/StatusCondition/StatusConditionDescriptor/doCheckWorstResult.stapler
 [INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/BooleanCondition.java:[72,31] Generating org/jenkins_ci/plugins/run_condition/core/BooleanCondition/BooleanConditionDescriptor/doCheckToken.stapler
+[INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/NodeLabelCondition.java:[87,31] Generating org/jenkins_ci/plugins/run_condition/core/NodeLabelCondition/NodeLabelConditionDescriptor/doCheckLabelExpression.stapler
+[INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/TimeCondition.java:[133,31] Generating org/jenkins_ci/plugins/run_condition/core/TimeCondition/TimeConditionDescriptor/doCheckEarliest.stapler
+[INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/NumericalComparisonCondition.java:[89,31] Generating org/jenkins_ci/plugins/run_condition/core/NumericalComparisonCondition/NumericalComparisonConditionDescriptor/doCheckLhs.stapler
+[INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/TimeCondition.java:[136,31] Generating org/jenkins_ci/plugins/run_condition/core/TimeCondition/TimeConditionDescriptor/doCheckLatest.stapler
+[INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/StatusCondition.java:[96,31] Generating org/jenkins_ci/plugins/run_condition/core/StatusCondition/StatusConditionDescriptor/doCheckWorstResult.stapler
+[INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/core/NumericalComparisonCondition.java:[93,31] Generating org/jenkins_ci/plugins/run_condition/core/NumericalComparisonCondition/NumericalComparisonConditionDescriptor/doCheckRhs.stapler
 [INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/BuildStepRunner.java: Some input files use or override a deprecated API.
 [INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/BuildStepRunner.java: Recompile with -Xlint:deprecation for details.
 [INFO] /tmp/plugin-builds/run-condition/src/main/java/org/jenkins_ci/plugins/run_condition/common/BaseDirectory.java: Some input files use unchecked or unsafe operations.
@@ -214,6 +221,6 @@
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  37.323 s
-[INFO] Finished at: 2026-12-22T01:06:40Z
+[INFO] Total time:  31.368 s
+[INFO] Finished at: 2026-12-29T01:05:14Z
 [INFO] ------------------------------------------------------------------------

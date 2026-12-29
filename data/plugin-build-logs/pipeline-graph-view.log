@@ -36,12 +36,12 @@
 [INFO] Rule 0: org.apache.maven.enforcer.rules.dependency.RequireReleaseDeps passed
 [INFO] 
 [INFO] --- frontend:2.0.2:install-node-and-npm (install node and npm) @ pipeline-graph-view ---
-[INFO] Installing node version v26.13.1
-[INFO] Downloading https://repo.jenkins-ci.org/nodejs-dist/v26.13.1/node-v26.13.1-linux-x64.tar.gz to /home/runner/.m2/repository/com/github/eirslett/node/26.13.1/node-26.13.1-linux-x64.tar.gz
+[INFO] Installing node version v26.15.1
+[INFO] Downloading https://repo.jenkins-ci.org/nodejs-dist/v26.15.1/node-v26.15.1-linux-x64.tar.gz to /home/runner/.m2/repository/com/github/eirslett/node/26.15.1/node-26.15.1-linux-x64.tar.gz
 [INFO] No proxies configured
 [INFO] No proxy was configured, downloading directly
-[INFO] Unpacking /home/runner/.m2/repository/com/github/eirslett/node/26.13.1/node-26.13.1-linux-x64.tar.gz into /tmp/plugin-builds/pipeline-graph-view/node/tmp
-[INFO] Copying node binary from /tmp/plugin-builds/pipeline-graph-view/node/tmp/node-v26.13.1-linux-x64/bin/node to /tmp/plugin-builds/pipeline-graph-view/node/node
+[INFO] Unpacking /home/runner/.m2/repository/com/github/eirslett/node/26.15.1/node-26.15.1-linux-x64.tar.gz into /tmp/plugin-builds/pipeline-graph-view/node/tmp
+[INFO] Copying node binary from /tmp/plugin-builds/pipeline-graph-view/node/tmp/node-v26.15.1-linux-x64/bin/node to /tmp/plugin-builds/pipeline-graph-view/node/node
 [INFO] Installed node locally.
 [INFO] Installing npm version 12.2.3
 [INFO] Downloading https://repo.jenkins-ci.org/npm-dist/npm-12.2.3.tgz to /home/runner/.m2/repository/com/github/eirslett/npm/12.2.3/npm-12.2.3.tar.gz
@@ -53,10 +53,15 @@
 [INFO] --- frontend:2.0.2:npm (npm install) @ pipeline-graph-view ---
 [INFO] Running 'npm ci' in /tmp/plugin-builds/pipeline-graph-view
 [INFO] 
-[INFO] added 494 packages, and audited 495 packages in 2m
+[INFO] added 494 packages, and audited 495 packages in 3m
 [INFO] 
 [INFO] 194 packages are looking for funding
 [INFO]   run `npm fund` for details
+[ERROR] npm warn install-scripts 2 packages had install scripts blocked because they are not covered by allowScripts:
+[ERROR] npm warn install-scripts   @parcel/watcher@2.5.1 (install: node scripts/build-from-source.js)
+[ERROR] npm warn install-scripts   esbuild@0.28.2 (postinstall: node install.js)
+[ERROR] npm warn install-scripts
+[ERROR] npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
 [INFO] 
 [INFO] 22 vulnerabilities (1 low, 11 moderate, 9 high, 1 critical)
 [INFO] 
@@ -64,11 +69,6 @@
 [INFO]   npm audit fix
 [INFO] 
 [INFO] Run `npm audit` for details.
-[ERROR] npm warn install-scripts 2 packages had install scripts blocked because they are not covered by allowScripts:
-[ERROR] npm warn install-scripts   @parcel/watcher@2.5.1 (install: node scripts/build-from-source.js)
-[ERROR] npm warn install-scripts   esbuild@0.28.2 (postinstall: node install.js)
-[ERROR] npm warn install-scripts
-[ERROR] npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
 [INFO] 
 [INFO] --- localizer:1.31:generate (default) @ pipeline-graph-view ---
 [INFO] 
@@ -84,23 +84,23 @@
 [INFO] rendering chunks...
 [INFO] computing gzip size...
 [INFO] src/main/webapp/js/bundles/assets/startPollingRunsStatus-D7d00ZWM.js    0.37 kB │ gzip:   0.30 kB │ map:     2.37 kB
-[INFO] src/main/webapp/js/bundles/assets/dropdown-portal-Cg-VDqj2.js           0.56 kB │ gzip:   0.39 kB │ map:     2.14 kB
-[INFO] src/main/webapp/js/bundles/assets/tree-api-BXZyyi6i.js                  0.97 kB │ gzip:   0.56 kB │ map:     4.92 kB
-[INFO] src/main/webapp/js/bundles/assets/dropdown-DYmgOAOy.js                  1.53 kB │ gzip:   0.67 kB │ map:     5.40 kB
-[INFO] src/main/webapp/js/bundles/assets/utils-CkPNmtMn.js                     2.47 kB │ gzip:   1.16 kB │ map:    13.04 kB
+[INFO] src/main/webapp/js/bundles/assets/dropdown-portal-DJjub-Af.js           0.83 kB │ gzip:   0.52 kB │ map:     3.07 kB
+[INFO] src/main/webapp/js/bundles/assets/tree-api-B7kquh7s.js                  0.97 kB │ gzip:   0.57 kB │ map:     4.92 kB
+[INFO] src/main/webapp/js/bundles/assets/dropdown-CTF5TPmS.js                  1.53 kB │ gzip:   0.67 kB │ map:     5.40 kB
+[INFO] src/main/webapp/js/bundles/assets/utils-D9W5HcDJ.js                     2.47 kB │ gzip:   1.17 kB │ map:    13.04 kB
 [INFO] src/main/webapp/js/bundles/pipeline-graph-view-bundle.js                3.12 kB │ gzip:   1.30 kB │ map:    10.44 kB
-[INFO] src/main/webapp/js/bundles/assets/use-input-tooltip-DQJv7COj.js         6.50 kB │ gzip:   2.74 kB │ map:    28.92 kB
-[INFO] src/main/webapp/js/bundles/multi-pipeline-graph-view-bundle.js         10.67 kB │ gzip:   3.27 kB │ map:    19.21 kB
-[INFO] src/main/webapp/js/bundles/run-snippet-bundle.js                       10.89 kB │ gzip:   3.52 kB │ map:    30.04 kB
+[INFO] src/main/webapp/js/bundles/assets/use-input-tooltip-BRdZq70N.js         6.68 kB │ gzip:   2.79 kB │ map:    29.81 kB
+[INFO] src/main/webapp/js/bundles/multi-pipeline-graph-view-bundle.js         10.42 kB │ gzip:   3.19 kB │ map:    18.29 kB
+[INFO] src/main/webapp/js/bundles/run-snippet-bundle.js                       10.89 kB │ gzip:   3.53 kB │ map:    30.04 kB
 [INFO] src/main/webapp/js/bundles/assets/linkify-js-Bp2iazh5.js               17.31 kB │ gzip:   9.83 kB │ map:    91.51 kB
-[INFO] src/main/webapp/js/bundles/assets/console-log-card-Ce-x8LLd.js         25.67 kB │ gzip:   7.29 kB │ map:    43.24 kB
-[INFO] src/main/webapp/js/bundles/stage-durations-bundle.js                   26.43 kB │ gzip:   7.90 kB │ map:    75.81 kB
-[INFO] src/main/webapp/js/bundles/pipeline-console-view-bundle.js             58.43 kB │ gzip:  15.98 kB │ map:   163.64 kB
-[INFO] src/main/webapp/js/bundles/assets/ConsoleLogStream-CqMKH-qx.js         60.45 kB │ gzip:  20.17 kB │ map:   242.72 kB
-[INFO] src/main/webapp/js/bundles/assets/useCollapsedStages-CzoW1BlQ.js       80.64 kB │ gzip:  25.19 kB │ map:   403.84 kB
-[INFO] src/main/webapp/js/bundles/assets/stage-merge-6hOeRFjo.js             341.81 kB │ gzip: 109.02 kB │ map: 1,594.34 kB
+[INFO] src/main/webapp/js/bundles/assets/console-log-card-D93YV0_g.js         25.67 kB │ gzip:   7.29 kB │ map:    43.24 kB
+[INFO] src/main/webapp/js/bundles/stage-durations-bundle.js                   26.43 kB │ gzip:   7.91 kB │ map:    75.81 kB
+[INFO] src/main/webapp/js/bundles/pipeline-console-view-bundle.js             59.83 kB │ gzip:  16.36 kB │ map:   168.01 kB
+[INFO] src/main/webapp/js/bundles/assets/ConsoleLogStream-DGVsHsYM.js         62.87 kB │ gzip:  21.13 kB │ map:   254.29 kB
+[INFO] src/main/webapp/js/bundles/assets/useCollapsedStages-_YLumLUY.js       80.64 kB │ gzip:  25.19 kB │ map:   403.84 kB
+[INFO] src/main/webapp/js/bundles/assets/stage-merge-DMjGKVDl.js             352.62 kB │ gzip: 112.72 kB │ map: 1,648.83 kB
 [INFO] 
-[INFO] ✓ built in 1.83s
+[INFO] ✓ built in 986ms
 [INFO] 
 [INFO] --- enforcer:3.6.3:enforce (check-junit-imports) @ pipeline-graph-view ---
 [INFO] Rule 0: org.apache.maven.plugins.enforcer.RestrictImports passed
@@ -112,20 +112,21 @@
 [INFO] Skipping Rule Enforcement.
 [INFO] 
 [INFO] --- resources:3.5.0:resources (default-resources) @ pipeline-graph-view ---
-[INFO] Copying 55 resources from src/main/resources to target/classes
+[INFO] Copying 58 resources from src/main/resources to target/classes
 [INFO] 
 [INFO] --- flatten:1.8.0:flatten (flatten) @ pipeline-graph-view ---
 [INFO] Generating flattened POM of project io.jenkins.plugins:pipeline-graph-view:hpi:999999-SNAPSHOT...
 [INFO] 
 [INFO] --- compiler:3.16.0:compile (default-compile) @ pipeline-graph-view ---
 [INFO] Recompiling the module because of changed source code.
-[INFO] Compiling 66 source files with javac [debug parameters release 21] to target/classes
+[INFO] Compiling 67 source files with javac [debug parameters release 21] to target/classes
 [WARNING] unknown enum constant javax.annotation.meta.When.MAYBE
   reason: class file for javax.annotation.meta.When not found
 [WARNING] unknown enum constant javax.annotation.meta.When.ALWAYS
 [WARNING] unknown enum constant javax.annotation.meta.When.UNKNOWN
 [INFO] io.jenkins.plugins.pipelinegraphview.PipelineGraphDisplayURLProvider indexed under hudson.Extension
 [INFO] io.jenkins.plugins.pipelinegraphview.PipelineGraphViewConfiguration indexed under hudson.Extension
+[INFO] io.jenkins.plugins.pipelinegraphview.PipelineGraphViewUserProperty.DescriptorImpl indexed under hudson.Extension
 [INFO] io.jenkins.plugins.pipelinegraphview.PipelineStagesEntryDecorator indexed under hudson.Extension
 [INFO] io.jenkins.plugins.pipelinegraphview.consoleview.PipelineConsoleViewActionFactory indexed under hudson.Extension
 [INFO] io.jenkins.plugins.pipelinegraphview.consoleview.PipelineConsoleViewUrlProvider.DescriptorImpl indexed under hudson.Extension
@@ -140,6 +141,7 @@
 [INFO] io.jenkins.plugins.pipelinegraphview.multipipelinegraphview.StageDurationsActionFactory indexed under hudson.Extension
 [INFO] io.jenkins.plugins.pipelinegraphview.steps.HideFromViewStep.DescriptorImpl indexed under hudson.Extension
 [INFO] io.jenkins.plugins.pipelinegraphview.utils.PipelineGraphViewCache indexed under hudson.Extension
+[INFO] /tmp/plugin-builds/pipeline-graph-view/src/main/java/io/jenkins/plugins/pipelinegraphview/PipelineGraphViewUserProperty.java:[25,12] Generating io/jenkins/plugins/pipelinegraphview/PipelineGraphViewUserProperty.stapler
 [INFO] /tmp/plugin-builds/pipeline-graph-view/src/main/java/io/jenkins/plugins/pipelinegraphview/consoleview/PipelineConsoleViewUrlProvider.java:[14,12] Generating io/jenkins/plugins/pipelinegraphview/consoleview/PipelineConsoleViewUrlProvider.stapler
 [INFO] /tmp/plugin-builds/pipeline-graph-view/src/main/java/io/jenkins/plugins/pipelinegraphview/steps/HideFromViewStep.java:[32,12] Generating io/jenkins/plugins/pipelinegraphview/steps/HideFromViewStep.stapler
 [WARNING] unknown enum constant javax.annotation.meta.When.MAYBE
@@ -240,8 +242,23 @@ Chrome Headless Shell 159.0.8154.6 (playwright chromium-headless-shell v1255) do
 [INFO] 
 [INFO]  RUN  v5.1.1 /tmp/plugin-builds/pipeline-graph-view/src/main/frontend
 [INFO] 
-[INFO]  ✓ pipeline-console-view/pipeline-console/main/parseConsoleSections.spec.ts (44 tests) 73ms
-[INFO]  ✓ pipeline-graph-view/pipeline-graph/main/NestedPipelineGraphLayout.spec.ts (26 tests) 201ms
+[INFO]  ✓ pipeline-console-view/pipeline-console/main/parseConsoleSections.spec.ts (44 tests) 84ms
+[INFO]  ✓ pipeline-graph-view/pipeline-graph/main/NestedPipelineGraphLayout.spec.ts (26 tests) 154ms
+[ERROR] stderr | run-snippet/components/run-snippet.spec.tsx > RunSnippet pending input > submits each pending input of a stage's parallel branches
+[ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
+[ERROR] 
+[ERROR] stderr | stage-durations/stage-durations.spec.tsx > StageDurationsView > lists a row per stage with the builds oldest to newest
+[ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
+[ERROR] 
+[ERROR] stderr | run-snippet/components/run-snippet.spec.tsx > RunSnippet pending input > in a matrix > offers the input of every configuration of a stage hidden in a collapsed marker
+[ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
+[ERROR] 
+[ERROR] stderr | run-snippet/components/run-snippet.spec.tsx > RunSnippet current stage > shows the running stage's name and how long it has been running
+[ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
+[ERROR] 
+[INFO]  ✓ run-snippet/components/run-snippet.spec.tsx (11 tests) 1250ms
+[INFO]    ✓ RunSnippet pending input (6)
+[INFO]      ✓ submits each pending input of a stage's parallel branches 575ms
 [ERROR] stderr | pipeline-console-view/pipeline-console/main/hooks/use-steps-poller.spec.ts > when tailing is resumed in a stage > keeps tailing the next running stage once it finishes
 [ERROR] An update to TestComponent inside a test was not wrapped in act(...).
 [ERROR] 
@@ -308,12 +325,6 @@ Chrome Headless Shell 159.0.8154.6 (playwright chromium-headless-shell v1255) do
 [ERROR] 
 [ERROR] This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
 [ERROR] 
-[ERROR] stderr | stage-durations/stage-durations.spec.tsx > StageDurationsView > lists a row per stage with the builds oldest to newest
-[ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
-[ERROR] 
-[ERROR] stderr | run-snippet/components/run-snippet.spec.tsx > RunSnippet pending input > submits each pending input of a stage's parallel branches
-[ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
-[ERROR] 
 [ERROR] stderr | pipeline-console-view/pipeline-console/main/hooks/use-steps-poller.spec.ts > when tailing is resumed in a stage > follows on when the log finishes after the last status poll
 [ERROR] An update to TestComponent inside a test was not wrapped in act(...).
 [ERROR] 
@@ -380,30 +391,111 @@ Chrome Headless Shell 159.0.8154.6 (playwright chromium-headless-shell v1255) do
 [ERROR] 
 [ERROR] This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
 [ERROR] 
-[INFO]  ✓ pipeline-console-view/pipeline-console/main/hooks/use-steps-poller.spec.ts (37 tests) 3547ms
-[INFO]    ✓ when tailing is resumed in a stage (6)
-[INFO]      ✓ follows on when the log finishes after the last status poll 365ms
-[ERROR] stderr | run-snippet/components/run-snippet.spec.tsx > RunSnippet pending input > in a matrix > offers the input of every configuration of a stage hidden in a collapsed marker
-[ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
+[ERROR] stderr | pipeline-console-view/pipeline-console/main/hooks/use-steps-poller.spec.ts > when tailing is resumed in a stage > follows on from a stage whose last step fails when failed steps are not expanded
+[ERROR] An update to TestComponent inside a test was not wrapped in act(...).
 [ERROR] 
-[ERROR] stderr | run-snippet/components/run-snippet.spec.tsx > RunSnippet current stage > shows the running stage's name and how long it has been running
-[ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
+[ERROR] When testing, code that causes React state updates should be wrapped into act(...):
 [ERROR] 
-[INFO]  ✓ run-snippet/components/run-snippet.spec.tsx (11 tests) 2027ms
-[INFO]    ✓ RunSnippet pending input (6)
-[INFO]      ✓ submits each pending input of a stage's parallel branches 969ms
-[INFO]  ✓ stage-durations/stage-durations.spec.tsx (30 tests) 4316ms
+[ERROR] act(() => {
+[ERROR]   /* fire events that update state */
+[ERROR] });
+[ERROR] /* assert on the output */
+[ERROR] 
+[ERROR] This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+[ERROR] An update to TestComponent inside a test was not wrapped in act(...).
+[ERROR] 
+[ERROR] When testing, code that causes React state updates should be wrapped into act(...):
+[ERROR] 
+[ERROR] act(() => {
+[ERROR]   /* fire events that update state */
+[ERROR] });
+[ERROR] /* assert on the output */
+[ERROR] 
+[ERROR] This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+[ERROR] 
+[INFO]  ✓ stage-durations/stage-durations.spec.tsx (30 tests) 2142ms
 [INFO]    ✓ StageDurationsView (10)
-[INFO]      ✓ lists a row per stage with the builds oldest to newest 837ms
-[INFO]    ✓ StageDurationsView with earlier builds loaded (1)
-[INFO]      ✓ still points out a change that started before the builds shown 387ms
-[INFO]    ✓ StageDurationsView narrowed to changes (1)
-[INFO]      ✓ can be widened again when nothing changed 361ms
-[INFO]  ✓ stage-durations/utils.spec.ts (47 tests) 73ms
+[INFO]      ✓ lists a row per stage with the builds oldest to newest 422ms
+[ERROR] stderr | pipeline-console-view/pipeline-console/main/hooks/use-steps-poller.spec.ts > when tailing is resumed in a stage > waits for the log of an open step that fails before following on when failed steps are not expanded
+[ERROR] An update to TestComponent inside a test was not wrapped in act(...).
+[ERROR] 
+[ERROR] When testing, code that causes React state updates should be wrapped into act(...):
+[ERROR] 
+[ERROR] act(() => {
+[ERROR]   /* fire events that update state */
+[ERROR] });
+[ERROR] /* assert on the output */
+[ERROR] 
+[ERROR] This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+[ERROR] An update to TestComponent inside a test was not wrapped in act(...).
+[ERROR] 
+[ERROR] When testing, code that causes React state updates should be wrapped into act(...):
+[ERROR] 
+[ERROR] act(() => {
+[ERROR]   /* fire events that update state */
+[ERROR] });
+[ERROR] /* assert on the output */
+[ERROR] 
+[ERROR] This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+[ERROR] 
+[ERROR] stderr | pipeline-console-view/pipeline-console/main/hooks/use-steps-poller.spec.ts > when tailing is resumed in a stage > waits for the log of an open step that fails before following on when failed steps are not expanded
+[ERROR] An update to TestComponent inside a test was not wrapped in act(...).
+[ERROR] 
+[ERROR] When testing, code that causes React state updates should be wrapped into act(...):
+[ERROR] 
+[ERROR] act(() => {
+[ERROR]   /* fire events that update state */
+[ERROR] });
+[ERROR] /* assert on the output */
+[ERROR] 
+[ERROR] This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+[ERROR] 
+[ERROR] (node:22580) TimeoutNegativeWarning: -104.10303500000009 is a negative number.
+[ERROR] Timeout duration was set to 1.
+[ERROR] (Use `node --trace-warnings ...` to show where the warning was created)
+[ERROR] stderr | pipeline-console-view/pipeline-console/main/hooks/use-steps-poller.spec.ts > when tailing is resumed in a stage > follows on from a failed step collapsed before its log is loaded when failed steps are not expanded
+[ERROR] An update to TestComponent inside a test was not wrapped in act(...).
+[ERROR] 
+[ERROR] When testing, code that causes React state updates should be wrapped into act(...):
+[ERROR] 
+[ERROR] act(() => {
+[ERROR]   /* fire events that update state */
+[ERROR] });
+[ERROR] /* assert on the output */
+[ERROR] 
+[ERROR] This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+[ERROR] An update to TestComponent inside a test was not wrapped in act(...).
+[ERROR] 
+[ERROR] When testing, code that causes React state updates should be wrapped into act(...):
+[ERROR] 
+[ERROR] act(() => {
+[ERROR]   /* fire events that update state */
+[ERROR] });
+[ERROR] /* assert on the output */
+[ERROR] 
+[ERROR] This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+[ERROR] 
+[ERROR] stderr | pipeline-console-view/pipeline-console/main/hooks/use-steps-poller.spec.ts > when tailing is resumed in a stage > follows on from a failed step collapsed before its log is loaded when failed steps are not expanded
+[ERROR] An update to TestComponent inside a test was not wrapped in act(...).
+[ERROR] 
+[ERROR] When testing, code that causes React state updates should be wrapped into act(...):
+[ERROR] 
+[ERROR] act(() => {
+[ERROR]   /* fire events that update state */
+[ERROR] });
+[ERROR] /* assert on the output */
+[ERROR] 
+[ERROR] This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+[ERROR] 
+[INFO]  ✓ stage-durations/utils.spec.ts (47 tests) 27ms
+[INFO]  ✓ pipeline-console-view/pipeline-console/main/hooks/use-steps-poller.spec.ts (52 tests) 5030ms
+[INFO]    ✓ when tailing is resumed in a stage (10)
+[INFO]      ✓ follows on when the log finishes after the last status poll 360ms
 [ERROR] stderr | pipeline-graph-view/pipeline-graph/main/support/nodes.spec.tsx > Counter node with 50+ parallel stages > counter node tooltip rendering > renders counter node showing stage count
 [ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
 [ERROR] 
-[ERROR] stderr | pipeline-console-view/pipeline-console/main/DataTreeView.spec.tsx > DataTreeView > scrolls the sidebar to centre a selected stage that starts out of view
+[ERROR] stderr | pipeline-console-view/pipeline-console/main/PipelineConsole.spec.tsx > PipelineConsole — queued placeholder fallback > renders StageDetails + NoStageStepsFallback when only stage is a queued placeholder
+[ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
 [ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
 [ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
 [ERROR] 
@@ -415,23 +507,16 @@ Chrome Headless Shell 159.0.8154.6 (playwright chromium-headless-shell v1255) do
 [ERROR]   let props = {style: ..., className: ..., children: ...};
 [ERROR]   <div key={someKey} {...props} />
 [ERROR] 
-[INFO]  ✓ pipeline-graph-view/pipeline-graph/main/support/nodes.spec.tsx (13 tests) 2575ms
+[INFO]  ✓ pipeline-console-view/pipeline-console/main/PipelineConsole.spec.tsx (5 tests) 613ms
+[INFO]  ✓ pipeline-graph-view/pipeline-graph/main/support/nodes.spec.tsx (13 tests) 1298ms
 [INFO]    ✓ Counter node with 50+ parallel stages (3)
 [INFO]      ✓ counter node tooltip rendering (3)
-[INFO]        ✓ renders counter node showing stage count 473ms
-[INFO]        ✓ renders tooltip with all 55 stages as links 520ms
-[INFO]        ✓ renders tooltip with 100 stages without dropping any 431ms
-[INFO]  ✓ pipeline-console-view/pipeline-console/main/DataTreeView.spec.tsx (12 tests) 6928ms
-[INFO]    ✓ DataTreeView (12)
-[INFO]      ✓ scrolls the sidebar to centre a selected stage that starts out of view 1361ms
-[INFO]      ✓ expands parents and scrolls to a selected nested stage 1059ms
-[INFO]      ✓ scrolls when the selection changes to a stage out of view 612ms
-[INFO]      ✓ does not scroll when the selected stage is already visible 668ms
-[INFO]      ✓ scrolls to a selected stage hidden under the search bar 475ms
-[INFO]      ✓ shows the selected stage again once a search is cleared 806ms
-[INFO]      ✓ shows the selected stage below a group that a search expands 814ms
-[INFO]      ✓ waits until the sidebar has room before showing the selected stage 302ms
-[INFO]  ✓ common/utils/timings.spec.tsx (13 tests) 451ms
+[INFO]        ✓ renders tooltip with all 55 stages as links 377ms
+[INFO]  ✓ common/utils/timings.spec.tsx (13 tests) 227ms
+[ERROR] stderr | pipeline-console-view/pipeline-console/main/DataTreeView.spec.tsx > DataTreeView > scrolls the sidebar to centre a selected stage that starts out of view
+[ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
+[ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
+[ERROR] 
 [ERROR] stderr | pipeline-graph-view/pipeline-graph/main/support/labels.spec.tsx > BigLabel > shows name and total duration in tooltip for parallel stage label
 [ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
 [ERROR] 
@@ -445,31 +530,29 @@ Chrome Headless Shell 159.0.8154.6 (playwright chromium-headless-shell v1255) do
 [ERROR] 
 [ERROR] 👷‍ This is a development-only message. It will be removed in production.
 [ERROR] 
-[INFO]  ✓ pipeline-graph-view/pipeline-graph/main/support/labels.spec.tsx (14 tests) 1022ms
+[INFO]  ✓ pipeline-graph-view/pipeline-graph/main/support/labels.spec.tsx (14 tests) 940ms
 [INFO]    ✓ BigLabel (6)
-[INFO]      ✓ shows name and total duration in tooltip for parallel stage label 832ms
-[INFO]  ✓ pipeline-console-view/pipeline-console/main/ConsoleSection.spec.tsx (15 tests) 1180ms
-[INFO]  ❯ pipeline-graph-view/app.spec.tsx (10 tests | 2 failed) 14146ms
-[INFO]    ❯ RunStages console fallback (6)
-[INFO]      × shows only the tail of a large log for an aborted run, with a button to show more 5380ms
-[INFO]      × doubles the fetched log when the truncation notice is clicked 5853ms
-[INFO]      ✓ fetches from the start byte of a line permalink so the linked line matches 47ms
-[INFO]      ✓ fetches from the start byte of a permalink with a legacy line hash 14ms
-[INFO]      ✓ ignores the start byte without a log line hash 2726ms
-[INFO]      ✓ shows a short log in full without the truncation link 36ms
-[INFO]    ✓ RunStages next to a console (4)
-[INFO]      ✓ says there are no stages for a finished run with no stages 44ms
-[INFO]      ✓ says there are no stages for a finished run with only the placeholder stage 22ms
-[INFO]      ✓ says there are no stages yet while the run is in progress 10ms
-[INFO]      ✓ shows no notice before the stages have loaded 6ms
-[INFO]  ✓ pipeline-graph-view/pipeline-graph/main/support/defaultTransform.spec.ts (16 tests) 45ms
-[ERROR] stderr | pipeline-console-view/pipeline-console/main/PipelineConsole.spec.tsx > PipelineConsole — queued placeholder fallback > renders StageDetails + NoStageStepsFallback when only stage is a queued placeholder
-[ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
-[ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
-[ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
-[ERROR] 
-[INFO]  ✓ pipeline-graph-view/pipeline-graph/main/support/useCollapsedStages.spec.ts (9 tests) 27ms
-[INFO]  ✓ pipeline-console-view/pipeline-console/main/PipelineConsole.spec.tsx (3 tests) 607ms
+[INFO]      ✓ shows name and total duration in tooltip for parallel stage label 686ms
+[INFO]  ✓ pipeline-console-view/pipeline-console/main/DataTreeView.spec.tsx (12 tests) 4321ms
+[INFO]    ✓ DataTreeView (12)
+[INFO]      ✓ scrolls the sidebar to centre a selected stage that starts out of view 625ms
+[INFO]      ✓ expands parents and scrolls to a selected nested stage 680ms
+[INFO]      ✓ scrolls when the selection changes to a stage out of view 415ms
+[INFO]      ✓ does not scroll when the selected stage is already visible 325ms
+[INFO]      ✓ scrolls to a selected stage hidden under the search bar 370ms
+[INFO]      ✓ centres within the on-screen part of a sidebar that extends below the fold 384ms
+[INFO]      ✓ centres within the whole sidebar when hardly any of it is on screen 305ms
+[INFO]      ✓ shows the selected stage again once a search is cleared 352ms
+[INFO]      ✓ shows the selected stage below a group that a search expands 438ms
+[INFO]      ✓ does not scroll the page itself 312ms
+[INFO]  ✓ pipeline-graph-view/app.spec.tsx (10 tests) 9165ms
+[INFO]    ✓ RunStages console fallback (6)
+[INFO]      ✓ shows only the tail of a large log for an aborted run, with a button to show more 2717ms
+[INFO]      ✓ doubles the fetched log when the truncation notice is clicked 4483ms
+[INFO]      ✓ ignores the start byte without a log line hash 1846ms
+[INFO]  ✓ pipeline-console-view/pipeline-console/main/ConsoleSection.spec.tsx (15 tests) 708ms
+[INFO]  ✓ pipeline-graph-view/pipeline-graph/main/support/defaultTransform.spec.ts (16 tests) 48ms
+[INFO]  ✓ pipeline-graph-view/pipeline-graph/main/support/useCollapsedStages.spec.ts (9 tests) 16ms
 [ERROR] stderr | common/tree-api.spec.ts > useRunPoller > should ignore fetch error for previous
 [ERROR] Fetch previous run Error: foo
 [ERROR]     at /tmp/plugin-builds/pipeline-graph-view/src/main/frontend/common/tree-api.spec.ts:110:19
@@ -490,127 +573,76 @@ Chrome Headless Shell 159.0.8154.6 (playwright chromium-headless-shell v1255) do
 [ERROR]     at commitHookPassiveMountEffects (/tmp/plugin-builds/pipeline-graph-view/node_modules/react-dom/cjs/react-dom-client.development.js:13835:11)
 [ERROR]     at commitPassiveMountOnFiber (/tmp/plugin-builds/pipeline-graph-view/node_modules/react-dom/cjs/react-dom-client.development.js:16906:13)
 [ERROR] 
-[INFO]  ✓ run-snippet/components/utils.spec.ts (10 tests) 227ms
-[INFO]  ✓ common/tree-api.spec.ts (6 tests) 834ms
-[INFO]    ✓ useRunPoller (6)
-[INFO]      ✓ should merge stages when not complete 337ms
-[INFO]  ✓ common/components/status-icon.spec.tsx (16 tests) 872ms
-[INFO]    ✓ StatusIcon (16)
-[INFO]      ✓ queued state (2)
-[INFO]        ✓ renders with the accent color class 702ms
-[INFO]  ✓ common/utils/refresh-stages-from-steps.spec.ts (6 tests) 7ms
+[INFO]  ✓ run-snippet/components/utils.spec.ts (10 tests) 172ms
+[INFO]  ✓ common/tree-api.spec.ts (6 tests) 772ms
+[INFO]  ✓ common/components/status-icon.spec.tsx (16 tests) 325ms
+[INFO]  ✓ common/utils/refresh-stages-from-steps.spec.ts (6 tests) 27ms
 [ERROR] stderr | pipeline-console-view/pipeline-console/main/stage-details.spec.tsx > StageDetails > renders stage name and status color class
 [ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
 [ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
 [ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
 [ERROR] 
-[INFO]  ✓ pipeline-console-view/pipeline-console/main/stage-details.spec.tsx (11 tests) 1013ms
-[INFO]    ✓ StageDetails (11)
-[INFO]      ✓ renders stage name and status color class 570ms
-[INFO]  ✓ pipeline-console-view/pipeline-console/main/ConsoleLine.spec.tsx (7 tests) 540ms
-[INFO]    ✓ ConsoleLine (7)
-[INFO]      ✓ removes unsafe html from ANSI-styled console content 342ms
-[INFO]  ✓ pipeline-console-view/pipeline-console/main/CopyStepLogButton.spec.tsx (5 tests) 820ms
-[INFO]    ✓ CopyStepLogButton (5)
-[INFO]      ✓ with writeText only (2)
-[INFO]        ✓ copies the full step log without escape sequences 633ms
-[INFO]  ✓ pipeline-console-view/pipeline-console/main/classifyConsoleLines.spec.ts (33 tests) 45ms
-[INFO]  ✓ pipeline-console-view/pipeline-console/main/split-view.spec.tsx (5 tests) 559ms
-[INFO]    ✓ SplitView (5)
-[INFO]      ✓ keeps the main panel's state and focus when hiding the side panel 301ms
-[INFO]  ✓ pipeline-console-view/pipeline-console/main/ConsoleLogStream.spec.tsx (7 tests) 592ms
-[INFO]  ✓ pipeline-graph-view/pipeline-graph/main/support/wheelScroll.spec.ts (11 tests) 35ms
-[INFO]  ✓ common/utils/stage-merge.spec.ts (5 tests) 24ms
-[INFO]  ✓ common/components/input-step-controls.spec.tsx (6 tests) 884ms
-[INFO]    ✓ InputStepControls (6)
-[INFO]      ✓ only offers abort to a user who can't proceed 564ms
-[INFO]  ✓ pipeline-console-view/pipeline-console/main/Ansi.spec.tsx (11 tests) 12ms
+[INFO]  ✓ pipeline-console-view/pipeline-console/main/stage-details.spec.tsx (11 tests) 709ms
+[INFO]  ✓ pipeline-console-view/pipeline-console/main/ConsoleLine.spec.tsx (7 tests) 171ms
+[INFO]  ✓ pipeline-console-view/pipeline-console/main/CopyStepLogButton.spec.tsx (5 tests) 472ms
+[INFO]  ✓ pipeline-console-view/pipeline-console/main/classifyConsoleLines.spec.ts (33 tests) 35ms
+[INFO]  ✓ pipeline-console-view/pipeline-console/main/ConsoleLogStream.spec.tsx (7 tests) 494ms
+[INFO]  ✓ common/user/user-preferences-provider.spec.tsx (7 tests) 347ms
+[INFO]  ✓ pipeline-console-view/pipeline-console/main/split-view.spec.tsx (5 tests) 288ms
+[INFO]  ✓ common/utils/stage-merge.spec.ts (5 tests) 16ms
+[INFO]  ✓ pipeline-graph-view/pipeline-graph/main/support/wheelScroll.spec.ts (11 tests) 8ms
 [ERROR] stderr | pipeline-console-view/pipeline-console/main/ConsoleLogCard.spec.tsx > ConsoleLogCard > renders step header only when not expanded
 [ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
 [ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
 [ERROR] 
-[INFO]  ✓ pipeline-console-view/pipeline-console/main/ConsoleLogCard.spec.tsx (5 tests) 896ms
-[INFO]    ✓ ConsoleLogCard (5)
-[INFO]      ✓ renders step header only when not expanded 307ms
-[INFO]      ✓ renders a copy button alongside the plain text link 412ms
-[INFO]  ✓ multi-pipeline-graph-view/multi-pipeline-graph/main/SingleRun.spec.tsx (2 tests) 158ms
-[INFO]  ✓ common/user/user-permissions-provider.spec.tsx (5 tests) 163ms
-[INFO]  ✓ pipeline-console-view/pipeline-console/main/components/stages-customization.spec.tsx (5 tests) 272ms
-[INFO]  ✓ common/i18n/message-format.spec.ts (10 tests) 81ms
+[INFO]  ✓ common/components/input-step-controls.spec.tsx (6 tests) 493ms
+[INFO]  ✓ pipeline-console-view/pipeline-console/main/ConsoleLogCard.spec.tsx (5 tests) 477ms
+[INFO]  ✓ pipeline-console-view/pipeline-console/main/Ansi.spec.tsx (11 tests) 7ms
+[INFO]  ✓ multi-pipeline-graph-view/multi-pipeline-graph/main/SingleRun.spec.tsx (2 tests) 48ms
+[INFO]  ✓ common/user/user-permissions-provider.spec.tsx (5 tests) 101ms
+[INFO]  ✓ pipeline-console-view/pipeline-console/main/components/stages-customization.spec.tsx (5 tests) 80ms
+[INFO]  ✓ common/i18n/message-format.spec.ts (10 tests) 25ms
 [ERROR] stderr | multi-pipeline-graph-view/multi-pipeline-graph/main/settings-button.spec.tsx > SettingsButton > should render settings button in portal
 [ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
 [ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
 [ERROR] 
 [INFO]  ✓ common/i18n/messages.spec.ts (4 tests) 15ms
-[INFO]  ✓ pipeline-console-view/pipeline-console/main/hooks/use-sticky-fit.spec.ts (7 tests) 20ms
-[INFO]  ✓ multi-pipeline-graph-view/multi-pipeline-graph/main/settings-button.spec.tsx (3 tests) 1051ms
-[INFO]    ✓ SettingsButton (3)
-[INFO]      ✓ should toggle dropdown when clicking settings button 581ms
+[INFO]  ✓ multi-pipeline-graph-view/multi-pipeline-graph/main/settings-button.spec.tsx (3 tests) 337ms
+[INFO]  ✓ pipeline-console-view/pipeline-console/main/hooks/use-sticky-fit.spec.ts (7 tests) 6ms
 [ERROR] stderr | pipeline-console-view/pipeline-console/main/StageView.spec.tsx > StageView > renders StageDetails and StageSteps with provided props
 [ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
 [ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
 [ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
 [ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
 [ERROR] 
-[INFO]  ✓ pipeline-console-view/pipeline-console/main/StageView.spec.tsx (1 test) 549ms
-[INFO]    ✓ StageView (1)
-[INFO]      ✓ renders StageDetails and StageSteps with provided props 539ms
 [ERROR] stderr | pipeline-console-view/pipeline-console/main/stages-toggle.spec.tsx > StagesToggle > hides the stages when the graph and stages are shown
 [ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
 [ERROR] 
-[INFO]  ✓ pipeline-console-view/pipeline-console/main/stages-toggle.spec.tsx (4 tests) 587ms
+[INFO]  ✓ pipeline-console-view/pipeline-console/main/stages-toggle.spec.tsx (4 tests) 440ms
 [INFO]    ✓ StagesToggle (4)
-[INFO]      ✓ hides the stages when the graph and stages are shown 511ms
-[INFO]  ✓ pipeline-console-view/pipeline-console/main/steps/InputStep.spec.tsx (1 test) 586ms
-[INFO]    ✓ InputStep (1)
-[INFO]      ✓ shows the cancel action for a parameterized input 580ms
-[INFO]  ✓ common/components/input-approvers.spec.tsx (4 tests) 225ms
+[INFO]      ✓ hides the stages when the graph and stages are shown 395ms
+[INFO]  ✓ pipeline-console-view/pipeline-console/main/steps/InputStep.spec.tsx (1 test) 222ms
+[INFO]  ✓ pipeline-console-view/pipeline-console/main/StageView.spec.tsx (1 test) 661ms
+[INFO]    ✓ StageView (1)
+[INFO]      ✓ renders StageDetails and StageSteps with provided props 651ms
+[INFO]  ✓ common/RestClient.spec.ts (2 tests) 54ms
+[INFO]  ✓ common/components/input-approvers.spec.tsx (4 tests) 146ms
 [ERROR] stderr | multi-pipeline-graph-view/multi-pipeline-graph/main/overflow-dropdown.spec.tsx > OverflowDropdown > should render dropdown button
 [ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
 [ERROR] Accessing element.ref was removed in React 19. ref is now a regular prop. It will be removed from the JSX Element type in a future release.
 [ERROR] 
-[INFO]  ✓ multi-pipeline-graph-view/multi-pipeline-graph/main/overflow-dropdown.spec.tsx (3 tests) 1033ms
+[INFO]  ✓ multi-pipeline-graph-view/multi-pipeline-graph/main/overflow-dropdown.spec.tsx (3 tests) 609ms
 [INFO]    ✓ OverflowDropdown (3)
-[INFO]      ✓ should show all checkboxes when opened 627ms
-[INFO]  ✓ common/RestClient.spec.ts (2 tests) 90ms
-[INFO]  ✓ stage-durations/sparkline.spec.tsx (3 tests) 117ms
-[INFO]  ✓ pipeline-graph-view/pipeline-graph/main/support/convertLabelToTooltip.spec.tsx (2 tests) 23ms
-[ERROR] 
-[ERROR] ⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
-[ERROR] 
-[ERROR]  FAIL  pipeline-graph-view/app.spec.tsx > RunStages console fallback > shows only the tail of a large log for an aborted run, with a button to show more
-[ERROR] TestTimeoutError: Test timed out in 5000ms.
-[ERROR] If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
-[ERROR]  ❯ pipeline-graph-view/app.spec.tsx:90:3
-[ERROR]      88|
-[ERROR]      89| describe("RunStages console fallback", () => {
-[ERROR]      90|   it("shows only the tail of a large log for an aborted run, with a bu…
-[ERROR]        |   ^
-[ERROR]      91|     await act(async () => {
-[ERROR]      92|       render(
-[ERROR] 
-[ERROR] ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
-[ERROR] 
-[ERROR]  FAIL  pipeline-graph-view/app.spec.tsx > RunStages console fallback > doubles the fetched log when the truncation notice is clicked
-[ERROR] TestTimeoutError: Test timed out in 5000ms.
-[ERROR] If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
-[ERROR]  ❯ pipeline-graph-view/app.spec.tsx:122:3
-[ERROR]     120|   });
-[ERROR]     121|
-[ERROR]     122|   it("doubles the fetched log when the truncation notice is clicked", …
-[ERROR]        |   ^
-[ERROR]     123|     await act(async () => {
-[ERROR]     124|       render(
-[ERROR] 
-[ERROR] ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
-[ERROR] 
+[INFO]      ✓ should show all checkboxes when opened 346ms
+[INFO]  ✓ pipeline-graph-view/pipeline-graph/main/support/convertLabelToTooltip.spec.tsx (2 tests) 14ms
+[INFO]  ✓ stage-durations/sparkline.spec.tsx (3 tests) 95ms
 [INFO] 
-[INFO]  Test Files  1 failed | 44 passed (45)
-[INFO]       Tests  2 failed | 498 passed (500)
-[INFO]    Start at  00:58:24
-[INFO]    Duration  60.91s (environment 56%, tests 31%, setup 6%, import 3%, transform 3%, worker 1%)
+[INFO]  Test Files  46 passed (46)
+[INFO]       Tests  524 passed (524)
+[INFO]    Start at  00:58:08
+[INFO]    Duration  36.84s (environment 50%, tests 34%, setup 6%, transform 5%, import 4%)
 [INFO] 
-[INFO] Environment  jsdom was created 45 times · 91.21s total, 56% of tracked time
+[INFO] Environment  jsdom was created 46 times · 49.46s total, 50% of tracked time
 [INFO]              create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
 [INFO]              learn more: https://vitest.dev/guide/improving-performance#test-environments
 [INFO] 
@@ -653,8 +685,8 @@ WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.diffplug.spotless.java.ModuleHelper (file:/home/runner/.m2/repository/com/diffplug/spotless/spotless-lib/4.10.4/spotless-lib-4.10.4.jar)
 WARNING: Please consider reporting this to the maintainers of class com.diffplug.spotless.java.ModuleHelper
 WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
-[INFO] Spotless.Java is keeping 121 files clean - 0 needs changes to be clean, 121 were already clean, 0 were skipped because caching determined they were already clean
-[INFO] Sorting file /tmp/pom11130250184913582590.xml
+[INFO] Spotless.Java is keeping 123 files clean - 0 needs changes to be clean, 123 were already clean, 0 were skipped because caching determined they were already clean
+[INFO] Sorting file /tmp/pom12375033043701475122.xml
 [INFO] Pom file is already sorted, exiting
 [INFO] Spotless.Pom is keeping 1 files clean - 0 needs changes to be clean, 1 were already clean, 0 were skipped because caching determined they were already clean
 [INFO] 
@@ -665,6 +697,6 @@ WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  05:57 min
-[INFO] Finished at: 2026-12-22T01:00:13Z
+[INFO] Total time:  05:36 min
+[INFO] Finished at: 2026-12-29T00:59:32Z
 [INFO] ------------------------------------------------------------------------
