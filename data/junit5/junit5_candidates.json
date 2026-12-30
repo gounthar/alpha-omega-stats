@@ -182,16 +182,6 @@
     },
     {
       "title": "Migrate tests to JUnit5",
-      "url": "https://github.com/jenkinsci/ssh-credentials-plugin/pull/257",
-      "repository": "jenkinsci/ssh-credentials-plugin",
-      "state": "OPEN",
-      "author": "strangelookingnerd",
-      "labels": null,
-      "body": "This PR aims to migrate all tests to JUnit5. Changes include:\n\nMigrate annotations and imports\nMigrate assertions\nRemove public visibility for test classes and methods\nMinor clean up\n\nBasicSSHUserPrivateKeyFIPSTest was not migrated due to its usage of RealJenkinsRule.\nI am well aware that this is a quite large changeset however I hope that there is still interest in this PR and it will be reviewed.\nIf there are any questions, please do not hesitate to ping me.\n\n Make sure you are requesting to pull a topic/feature/bugfix branch (right side) and not your master branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests - that demonstrates feature works or fixes the issue",
-      "createdAt": "2025-06-26T08:17:04Z"
-    },
-    {
-      "title": "Migrate tests to JUnit5",
       "url": "https://github.com/jenkinsci/github-api-plugin/pull/278",
       "repository": "jenkinsci/github-api-plugin",
       "state": "OPEN",
@@ -199,6 +189,16 @@
       "labels": null,
       "body": "This PR aims to migrate all tests to JUnit5. Changes include:\n\nMigrate annotations and imports\nMigrate assertions\nRemove public visibility for test classes and methods\nMinor clean up\n\nI am well aware that this is a quite large changeset however I hope that there is still interest in this PR and it will be reviewed.\nIf there are any questions, please do not hesitate to ping me.\n\n Make sure you are requesting to pull a topic/feature/bugfix branch (right side) and not your master branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests - that demonstrates feature works or fixes the issue",
       "createdAt": "2025-04-03T12:19:45Z"
+    },
+    {
+      "title": "Migrate tests to JUnit5",
+      "url": "https://github.com/jenkinsci/ssh-credentials-plugin/pull/257",
+      "repository": "jenkinsci/ssh-credentials-plugin",
+      "state": "OPEN",
+      "author": "strangelookingnerd",
+      "labels": null,
+      "body": "This PR aims to migrate all tests to JUnit5. Changes include:\n\nMigrate annotations and imports\nMigrate assertions\nRemove public visibility for test classes and methods\nMinor clean up\n\nBasicSSHUserPrivateKeyFIPSTest was not migrated due to its usage of RealJenkinsRule.\nI am well aware that this is a quite large changeset however I hope that there is still interest in this PR and it will be reviewed.\nIf there are any questions, please do not hesitate to ping me.\n\n Make sure you are requesting to pull a topic/feature/bugfix branch (right side) and not your master branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests - that demonstrates feature works or fixes the issue",
+      "createdAt": "2025-06-26T08:17:04Z"
     },
     {
       "title": "Migrate tests to JUnit5",
@@ -211,16 +211,6 @@
       "createdAt": "2025-04-16T08:26:49Z"
     },
     {
-      "title": "JUnit5 JenkinsRule supports timeout",
-      "url": "https://github.com/jenkinsci/jenkins-test-harness/pull/979",
-      "repository": "jenkinsci/jenkins-test-harness",
-      "state": "OPEN",
-      "author": "strangelookingnerd",
-      "labels": null,
-      "body": "Trying to fix #977.\nDraft for now, implementation is very rough.\nTesting done\nAutomated testing will be an issue as it is tricky to make tests pass that have failed with a timeout 😄\nSubmitter checklist\n\n Make sure you are opening from a topic/feature/bugfix branch (right side) and not your main branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub or Jira\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests that demonstrate the feature works or the issue is fixed",
-      "createdAt": "2025-06-05T13:13:59Z"
-    },
-    {
       "title": "Upgrade tests to JUnit5",
       "url": "https://github.com/jenkinsci/scm-api-plugin/pull/279",
       "repository": "jenkinsci/scm-api-plugin",
@@ -231,6 +221,16 @@
       ],
       "body": "Upgrades all tests to run with JUnit5. Notable changes besides the obvious:\n\nDataPoint based Theory tests now use ParameterizedTest with a MethodSource or EnumSource as appropriate.\nRules AbstractSampleRepoRule and AbstractSampleDVCSRepoRule were not upgraded as they are used by other plugin. Consequently I left the dependency to JUnit4 in pom.xml be. If desired I can look into upgrading them, too.\n\nTesting done\nRan mvn clean verify before and after changes. While all are successful, the overall number of reported tests increased from 124 to 135 due to the way ParameterizedTest work.\nSubmitter checklist\n\n Make sure you are opening from a topic/feature/bugfix branch (right side) and not your main branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub or Jira\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests - that demonstrates feature works or fixes the issue",
       "createdAt": "2024-09-18T09:58:02Z"
+    },
+    {
+      "title": "JUnit5 JenkinsRule supports timeout",
+      "url": "https://github.com/jenkinsci/jenkins-test-harness/pull/979",
+      "repository": "jenkinsci/jenkins-test-harness",
+      "state": "OPEN",
+      "author": "strangelookingnerd",
+      "labels": null,
+      "body": "Trying to fix #977.\nDraft for now, implementation is very rough.\nTesting done\nAutomated testing will be an issue as it is tricky to make tests pass that have failed with a timeout 😄\nSubmitter checklist\n\n Make sure you are opening from a topic/feature/bugfix branch (right side) and not your main branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub or Jira\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests that demonstrate the feature works or the issue is fixed",
+      "createdAt": "2025-06-05T13:13:59Z"
     },
     {
       "title": "Migrate tests to JUnit5",
@@ -2565,18 +2565,6 @@
       "createdAt": "2025-03-10T12:53:13Z"
     },
     {
-      "title": "Add WithLocalData for Junit5 based tests",
-      "url": "https://github.com/jenkinsci/jenkins-test-harness/pull/960",
-      "repository": "jenkinsci/jenkins-test-harness",
-      "state": "MERGED",
-      "author": "slide",
-      "labels": [
-        "enhancement"
-      ],
-      "body": "Adds a WithLocalData annotation that will be checked for in WithJenkins tests to allow a custom JENKINS_HOME to be used with preset data. This is similar to the LocalData recipe that can be used for JUnit4 tests.\nTesting done\nAdded unit tests similar to the tests for LocalData which use the value and zips for the JENKINS_HOME content.\nSubmitter checklist\n\n Make sure you are opening from a topic/feature/bugfix branch (right side) and not your main branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub or Jira\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests - that demonstrates feature works or fixes the issue",
-      "createdAt": "2025-04-25T17:40:56Z"
-    },
-    {
       "title": "Migrate tests to JUnit5",
       "url": "https://github.com/jenkinsci/postgresql-api-plugin/pull/90",
       "repository": "jenkinsci/postgresql-api-plugin",
@@ -2587,6 +2575,18 @@
       ],
       "body": "This PR aims to migrate all tests to JUnit5. Changes include:\n\nMigrate annotations and imports\nMigrate assertions\nRemove public visibility for test classes and methods\nMinor clean up\n\nI am well aware that this is a quite large changeset however I hope that there is still interest in this PR and it will be reviewed.\nIf there are any questions, please do not hesitate to ping me.\n\n Make sure you are requesting to pull a topic/feature/bugfix branch (right side) and not your master branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests - that demonstrates feature works or fixes the issue",
       "createdAt": "2025-04-14T07:58:07Z"
+    },
+    {
+      "title": "Add WithLocalData for Junit5 based tests",
+      "url": "https://github.com/jenkinsci/jenkins-test-harness/pull/960",
+      "repository": "jenkinsci/jenkins-test-harness",
+      "state": "MERGED",
+      "author": "slide",
+      "labels": [
+        "enhancement"
+      ],
+      "body": "Adds a WithLocalData annotation that will be checked for in WithJenkins tests to allow a custom JENKINS_HOME to be used with preset data. This is similar to the LocalData recipe that can be used for JUnit4 tests.\nTesting done\nAdded unit tests similar to the tests for LocalData which use the value and zips for the JENKINS_HOME content.\nSubmitter checklist\n\n Make sure you are opening from a topic/feature/bugfix branch (right side) and not your main branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub or Jira\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests - that demonstrates feature works or fixes the issue",
+      "createdAt": "2025-04-25T17:40:56Z"
     },
     {
       "title": "Migrate tests to JUnit5",
@@ -2909,18 +2909,6 @@
     },
     {
       "title": "Migrate tests to JUnit5",
-      "url": "https://github.com/jenkinsci/ivy-plugin/pull/132",
-      "repository": "jenkinsci/ivy-plugin",
-      "state": "MERGED",
-      "author": "strangelookingnerd",
-      "labels": [
-        "test"
-      ],
-      "body": "This PR aims to migrate all tests to JUnit5. Changes include:\n\nMigrate annotations and imports\nMigrate assertions\nRemove public visibility for test classes and methods\nMinor clean up\n\nI am well aware that this is a quite large changeset however I hope that there is still interest in this PR and it will be reviewed.\nIf there are any questions, please do not hesitate to ping me.\n\n Make sure you are requesting to pull a topic/feature/bugfix branch (right side) and not your master branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests - that demonstrates feature works or fixes the issue",
-      "createdAt": "2025-03-21T08:38:58Z"
-    },
-    {
-      "title": "Migrate tests to JUnit5",
       "url": "https://github.com/jenkinsci/build-history-manager-plugin/pull/176",
       "repository": "jenkinsci/build-history-manager-plugin",
       "state": "MERGED",
@@ -2940,6 +2928,18 @@
       ],
       "body": "This PR aims to migrate all tests to JUnit5. Changes include:\n\nMigrate annotations and imports\nMigrate assertions\nRemove public visibility for test classes and methods\nMinor clean up\n\nI am well aware that this is a quite large changeset however I hope that there is still interest in this PR and it will be reviewed.\nIf there are any questions, please do not hesitate to ping me.\n\n Make sure you are requesting to pull a topic/feature/bugfix branch (right side) and not your master branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests - that demonstrates feature works or fixes the issue",
       "createdAt": "2025-03-24T11:20:46Z"
+    },
+    {
+      "title": "Migrate tests to JUnit5",
+      "url": "https://github.com/jenkinsci/ivy-plugin/pull/132",
+      "repository": "jenkinsci/ivy-plugin",
+      "state": "MERGED",
+      "author": "strangelookingnerd",
+      "labels": [
+        "test"
+      ],
+      "body": "This PR aims to migrate all tests to JUnit5. Changes include:\n\nMigrate annotations and imports\nMigrate assertions\nRemove public visibility for test classes and methods\nMinor clean up\n\nI am well aware that this is a quite large changeset however I hope that there is still interest in this PR and it will be reviewed.\nIf there are any questions, please do not hesitate to ping me.\n\n Make sure you are requesting to pull a topic/feature/bugfix branch (right side) and not your master branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests - that demonstrates feature works or fixes the issue",
+      "createdAt": "2025-03-21T08:38:58Z"
     },
     {
       "title": "Migrate tests to JUnit5",
@@ -3015,18 +3015,6 @@
     },
     {
       "title": "Migrate tests to JUnit5",
-      "url": "https://github.com/jenkinsci/database-h2-plugin/pull/122",
-      "repository": "jenkinsci/database-h2-plugin",
-      "state": "MERGED",
-      "author": "strangelookingnerd",
-      "labels": [
-        "test"
-      ],
-      "body": "This PR aims to migrate all tests to JUnit5. Changes include:\n\nMigrate annotations and imports\nMigrate assertions\nRemove public visibility for test classes and methods\nMinor clean up\n\nI am well aware that this is a quite large changeset however I hope that there is still interest in this PR and it will be reviewed.\nIf there are any questions, please do not hesitate to ping me.\n\n Make sure you are requesting to pull a topic/feature/bugfix branch (right side) and not your master branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests - that demonstrates feature works or fixes the issue",
-      "createdAt": "2025-03-20T14:05:32Z"
-    },
-    {
-      "title": "Migrate tests to JUnit5",
       "url": "https://github.com/jenkinsci/lockable-resources-plugin/pull/761",
       "repository": "jenkinsci/lockable-resources-plugin",
       "state": "MERGED",
@@ -3036,6 +3024,18 @@
       ],
       "body": "This PR aims to migrate all tests to JUnit5. Changes include:\n\nMigrate annotations and imports\nMigrate assertions\nRemove public visibility for test classes and methods\nMinor clean up\n\nThere is one exception where a migration was not possible as the tests rely on Rule implementations that have not (yet) been migrated to JUnit5:\n\nLockStepWithRestartTest using JenkinsSessionRule (in combination with SemaphoreStep -\u003e see jenkinsci/jenkins-test-harness#936)\n\nI am well aware that this is a quite large changeset however I hope that there is still interest in this PR and it will be reviewed.\nIf there are any questions, please do not hesitate to ping me.\n\n Make sure you are requesting to pull a topic/feature/bugfix branch (right side) and not your master branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests - that demonstrates feature works or fixes the issue",
       "createdAt": "2025-03-20T11:14:02Z"
+    },
+    {
+      "title": "Migrate tests to JUnit5",
+      "url": "https://github.com/jenkinsci/database-h2-plugin/pull/122",
+      "repository": "jenkinsci/database-h2-plugin",
+      "state": "MERGED",
+      "author": "strangelookingnerd",
+      "labels": [
+        "test"
+      ],
+      "body": "This PR aims to migrate all tests to JUnit5. Changes include:\n\nMigrate annotations and imports\nMigrate assertions\nRemove public visibility for test classes and methods\nMinor clean up\n\nI am well aware that this is a quite large changeset however I hope that there is still interest in this PR and it will be reviewed.\nIf there are any questions, please do not hesitate to ping me.\n\n Make sure you are requesting to pull a topic/feature/bugfix branch (right side) and not your master branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests - that demonstrates feature works or fixes the issue",
+      "createdAt": "2025-03-20T14:05:32Z"
     },
     {
       "title": "Migrate tests to JUnit5",
@@ -3389,16 +3389,6 @@
     },
     {
       "title": "Migrate tests to JUnit5",
-      "url": "https://github.com/jenkinsci/email-ext-plugin/pull/591",
-      "repository": "jenkinsci/email-ext-plugin",
-      "state": "MERGED",
-      "author": "strangelookingnerd",
-      "labels": null,
-      "body": "This PR aims to migrate all tests to JUnit5. Changes include:\n\nMigrate annotations and imports\nMigrate assertions\nRemove public visibility for test classes and methods\nMinor clean up\n\nI am well aware that this is a quite large changeset however I hope that there is still interest in this PR and it will be reviewed.\nIf there are any questions, please do not hesitate to ping me.\n\n Make sure you are requesting to pull a topic/feature/bugfix branch (right side) and not your master branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests - that demonstrates feature works or fixes the issue",
-      "createdAt": "2025-03-11T09:43:57Z"
-    },
-    {
-      "title": "Migrate tests to JUnit5",
       "url": "https://github.com/jenkinsci/gitlab-kubernetes-credentials-plugin/pull/222",
       "repository": "jenkinsci/gitlab-kubernetes-credentials-plugin",
       "state": "MERGED",
@@ -3408,6 +3398,16 @@
       ],
       "body": "This PR aims to migrate all tests to JUnit5. Changes include:\n\nMigrate annotations and imports\nMigrate assertions\nRemove public visibility for test classes and methods\nMinor clean up\n\nI am well aware that this is a quite large changeset however I hope that there is still interest in this PR and it will be reviewed.\nIf there are any questions, please do not hesitate to ping me.\n\n Make sure you are requesting to pull a topic/feature/bugfix branch (right side) and not your master branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests - that demonstrates feature works or fixes the issue",
       "createdAt": "2025-03-10T13:05:03Z"
+    },
+    {
+      "title": "Migrate tests to JUnit5",
+      "url": "https://github.com/jenkinsci/email-ext-plugin/pull/591",
+      "repository": "jenkinsci/email-ext-plugin",
+      "state": "MERGED",
+      "author": "strangelookingnerd",
+      "labels": null,
+      "body": "This PR aims to migrate all tests to JUnit5. Changes include:\n\nMigrate annotations and imports\nMigrate assertions\nRemove public visibility for test classes and methods\nMinor clean up\n\nI am well aware that this is a quite large changeset however I hope that there is still interest in this PR and it will be reviewed.\nIf there are any questions, please do not hesitate to ping me.\n\n Make sure you are requesting to pull a topic/feature/bugfix branch (right side) and not your master branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests - that demonstrates feature works or fixes the issue",
+      "createdAt": "2025-03-11T09:43:57Z"
     },
     {
       "title": "Migrate tests to JUnit5",
@@ -4105,6 +4105,16 @@
       "createdAt": "2025-04-03T13:18:10Z"
     },
     {
+      "title": "refactor(tests): Migrate tests to JUnit 5",
+      "url": "https://github.com/jenkinsci/stackrox-container-image-scanner-plugin/pull/4",
+      "repository": "jenkinsci/stackrox-container-image-scanner-plugin",
+      "state": "OPEN",
+      "author": "gounthar",
+      "labels": null,
+      "body": "Hello stackrox-container-image-scanner developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipe to modernize the plugin:\n\n    Migrate to JUnit 5\n    io.jenkins.tools.pluginmodernizer.MigrateToJUnit5\n    Migrate tests to JUnit5.\n\nThis PR aims to migrate all tests to JUnit 5. Changes include:\nNote: Some changes listed below may not apply if the plugin does not use certain features (e.g., Hamcrest assertions or TemporaryFolder).\n\nMigrating annotations and imports\nMigrating assertions\nRemoving public visibility for test classes and methods\nAdding Jenkins-specific annotations where applicable\nUpdating @Test annotations to JUnit 5\nConverting @Before/@After to @BeforeEach/@AfterEach\nReplacing @Ignore with @Disabled\nMigrating TemporaryFolder to @TempDir\nConverting Assert.* to Assertions.*\nRefactoring assertThrows to handle exceptions on the last statement\nReplacing ExpectedException with assertThrows\nSimplifying assertTrue with instanceof to assertInstanceOf\nRemoving try-catch blocks with Assertions.assertDoesNotThrow\nMigrating Assert.assertThat to Hamcrest MatcherAssert.assertThat\nAdding static imports for MatcherAssert.assertThat\nAdding static imports for Assertions.* methods\nAdding missing @BeforeEach/@AfterEach annotations\nMinor clean-up\n\nI am well aware that this is quite a large changeset; however, I hope that there is still interest in this PR and that it will be reviewed. If there are any questions, please do not hesitate to ping me.",
+      "createdAt": "2025-04-03T18:12:24Z"
+    },
+    {
       "title": "Update dependency io.jenkins.plugins:gitlab-branch-source to v762",
       "url": "https://github.com/jenkinsci/bom/pull/8174",
       "repository": "jenkinsci/bom",
@@ -4115,16 +4125,6 @@
       ],
       "body": "ImportantMend-hosted Renovate will be moving to a proxy for Maven Central in early 2027.\nLearn more about why we're making the change, and the dates we're currently targeting in the announcement thread.\n\n\nThis PR contains the following updates:\n\n\n\nPackage\nChange\nAge\nConfidence\n\n\n\n\nio.jenkins.plugins:gitlab-branch-source\n760.vf93fce1021f4 → 762.v04d4f33b_b_e69\n\n\n\n\n\n\nWarningSome dependencies could not be looked up. Check the Dependency Dashboard for more information.\n\n\nRelease Notes\n\njenkinsci/gitlab-branch-source-plugin (io.jenkins.plugins:gitlab-branch-source)\nv762.v04d4f33b_b_e69\nCompare Source\n\n🐛 Bug fixes\n\nRoute merge request build statuses to GitLab MR pipelines (#​789) @​theKBro, @​jetersen\n\n👻 Maintenance\n\nMigrate tests to JUnit5 (#​474) @​strangelookingnerd, @​jetersen\n\n\n\nConfiguration\n📅 Schedule: (UTC)\n\nBranch creation\n\nBetween 12:00 AM and 03:59 AM (* 0-3 * * *)\n\n\nAutomerge\n\nAt any time (no schedule defined)\n\n\n\n🚦 Automerge: Enabled.\n♻ Rebasing: Whenever PR becomes conflicted, or you tick the rebase/retry checkbox.\n🔕 Ignore: Close this PR and you won't be reminded about this update again.\n\n\n If you want to rebase/retry this PR, check this box\n\n\nThis PR was generated by Mend Renovate. View the repository job log.",
       "createdAt": "2026-12-28T22:31:47Z"
-    },
-    {
-      "title": "refactor(tests): Migrate tests to JUnit 5",
-      "url": "https://github.com/jenkinsci/stackrox-container-image-scanner-plugin/pull/4",
-      "repository": "jenkinsci/stackrox-container-image-scanner-plugin",
-      "state": "OPEN",
-      "author": "gounthar",
-      "labels": null,
-      "body": "Hello stackrox-container-image-scanner developers! 👋\nThis is an automated pull request created by the Jenkins Plugin Modernizer tool. The tool has applied the following recipe to modernize the plugin:\n\n    Migrate to JUnit 5\n    io.jenkins.tools.pluginmodernizer.MigrateToJUnit5\n    Migrate tests to JUnit5.\n\nThis PR aims to migrate all tests to JUnit 5. Changes include:\nNote: Some changes listed below may not apply if the plugin does not use certain features (e.g., Hamcrest assertions or TemporaryFolder).\n\nMigrating annotations and imports\nMigrating assertions\nRemoving public visibility for test classes and methods\nAdding Jenkins-specific annotations where applicable\nUpdating @Test annotations to JUnit 5\nConverting @Before/@After to @BeforeEach/@AfterEach\nReplacing @Ignore with @Disabled\nMigrating TemporaryFolder to @TempDir\nConverting Assert.* to Assertions.*\nRefactoring assertThrows to handle exceptions on the last statement\nReplacing ExpectedException with assertThrows\nSimplifying assertTrue with instanceof to assertInstanceOf\nRemoving try-catch blocks with Assertions.assertDoesNotThrow\nMigrating Assert.assertThat to Hamcrest MatcherAssert.assertThat\nAdding static imports for MatcherAssert.assertThat\nAdding static imports for Assertions.* methods\nAdding missing @BeforeEach/@AfterEach annotations\nMinor clean-up\n\nI am well aware that this is quite a large changeset; however, I hope that there is still interest in this PR and that it will be reviewed. If there are any questions, please do not hesitate to ping me.",
-      "createdAt": "2025-04-03T18:12:24Z"
     },
     {
       "title": "Update dependency com.squareup.okhttp3:mockwebserver to v5",
@@ -4249,6 +4249,19 @@
       "createdAt": "2026-11-29T03:41:18Z"
     },
     {
+      "title": "build(deps): bump org.jenkins-ci.plugins:jackson2-api from 2.19.0-404.vb_b_0fd2fea_e10 to 2.20.0-420.v8a_08b_d57ca_05",
+      "url": "https://github.com/jenkinsci/tekton-client-plugin/pull/483",
+      "repository": "jenkinsci/tekton-client-plugin",
+      "state": "OPEN",
+      "author": "dependabot",
+      "labels": [
+        "dependencies",
+        "java"
+      ],
+      "body": "Bumps org.jenkins-ci.plugins:jackson2-api from 2.19.0-404.vb_b_0fd2fea_e10 to 2.20.0-420.v8a_08b_d57ca_05.\n\nRelease notes\nSourced from org.jenkins-ci.plugins:jackson2-api's releases.\n\n2.20.0-420.v8a_08b_d57ca_05\n\n🚀 New features and improvements\n\nPackage jackson-module-jakarta-xmlbind-annotations (#312) @​basil\n\n👻 Maintenance\n\nMigrate tests to JUnit5 (#309) @​strangelookingnerd\n\n📦 Dependency updates\n\nBump io.jenkins.tools.incrementals:git-changelist-maven-extension from 1.10 to 1.13 (#313) @dependabot[bot]\n\n2.20.0-411.v6ef8fdee4fe9\n\n👷 Changes for plugin developers\n\nBump com.fasterxml.jackson:jackson-bom from 2.19.2 to 2.20.0 (#311) @dependabot[bot]\n\n📦 Dependency updates\n\nBump com.fasterxml.jackson:jackson-bom from 2.19.2 to 2.20.0 (#311) @dependabot[bot]\nBump org.jenkins-ci.plugins:plugin from 5.19 to 5.24 (#310) @dependabot[bot]\nBump org.jenkins-ci.plugins:plugin from 5.18 to 5.19 (#308) @dependabot[bot]\n\n2.19.2-408.v18248a_324cfe\n\n👷 Changes for plugin developers\n\nBump com.fasterxml.jackson:jackson-bom from 2.18.3 to 2.19.2 (#306) @dependabot[bot]\n\n✍ Other changes\n\nRevert \"Bump com.fasterxml.jackson:jackson-bom from 2.18.3 to 2.19.0\" (#293) @​basil\n\n📦 Dependency updates\n\nBump com.fasterxml.jackson:jackson-bom from 2.18.3 to 2.19.2 (#306) @dependabot[bot]\nBump io.jenkins.tools.incrementals:git-changelist-maven-extension from 1.8 to 1.10 (#303) @dependabot[bot]\nBump org.jenkins-ci.plugins:plugin from 5.17 to 5.18 (#301) @dependabot[bot]\n\n\n\n\nCommits\n\nSee full diff in compare view\n\n\n\n\nYou can trigger a rebase of this PR by commenting @dependabot rebase.\n\n\nDependabot commands and options\n\nYou can trigger Dependabot actions by commenting on this PR:\n\n@dependabot rebase will rebase this PR\n@dependabot recreate will recreate this PR, overwriting any edits that have been made to it\n@dependabot merge will merge this PR after your CI passes on it\n@dependabot squash and merge will squash and merge this PR after your CI passes on it\n@dependabot cancel merge will cancel a previously requested merge and block automerging\n@dependabot reopen will reopen this PR if it is closed\n@dependabot close will close this PR and stop Dependabot recreating it. You can achieve the same result by closing it manually\n@dependabot show \u003cdependency name\u003e ignore conditions will show all of the ignore conditions of the specified dependency\n@dependabot ignore this major version will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)\n@dependabot ignore this minor version will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)\n@dependabot ignore this dependency will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)\n\n\n\nNote\nAutomatic rebases have been disabled on this pull request as it has been open for over 30 days.",
+      "createdAt": "2025-10-06T19:04:27Z"
+    },
+    {
       "title": "Update dependency org.jenkins-ci.plugins:ant to v536",
       "url": "https://github.com/jenkinsci/jenkins/pull/27928",
       "repository": "jenkinsci/jenkins",
@@ -4263,17 +4276,17 @@
       "createdAt": "2026-11-29T00:33:24Z"
     },
     {
-      "title": "build(deps): bump org.jenkins-ci.plugins:jackson2-api from 2.19.0-404.vb_b_0fd2fea_e10 to 2.20.0-420.v8a_08b_d57ca_05",
-      "url": "https://github.com/jenkinsci/tekton-client-plugin/pull/483",
-      "repository": "jenkinsci/tekton-client-plugin",
+      "title": "[dependabot] Bump org.jenkins-ci.plugins:credentials from 1087.1089.v2f1b_9a_b_040e4 to 1447.v4cb_b_539b_5321",
+      "url": "https://github.com/jenkinsci/horreum-plugin/pull/93",
+      "repository": "jenkinsci/horreum-plugin",
       "state": "OPEN",
       "author": "dependabot",
       "labels": [
         "dependencies",
         "java"
       ],
-      "body": "Bumps org.jenkins-ci.plugins:jackson2-api from 2.19.0-404.vb_b_0fd2fea_e10 to 2.20.0-420.v8a_08b_d57ca_05.\n\nRelease notes\nSourced from org.jenkins-ci.plugins:jackson2-api's releases.\n\n2.20.0-420.v8a_08b_d57ca_05\n\n🚀 New features and improvements\n\nPackage jackson-module-jakarta-xmlbind-annotations (#312) @​basil\n\n👻 Maintenance\n\nMigrate tests to JUnit5 (#309) @​strangelookingnerd\n\n📦 Dependency updates\n\nBump io.jenkins.tools.incrementals:git-changelist-maven-extension from 1.10 to 1.13 (#313) @dependabot[bot]\n\n2.20.0-411.v6ef8fdee4fe9\n\n👷 Changes for plugin developers\n\nBump com.fasterxml.jackson:jackson-bom from 2.19.2 to 2.20.0 (#311) @dependabot[bot]\n\n📦 Dependency updates\n\nBump com.fasterxml.jackson:jackson-bom from 2.19.2 to 2.20.0 (#311) @dependabot[bot]\nBump org.jenkins-ci.plugins:plugin from 5.19 to 5.24 (#310) @dependabot[bot]\nBump org.jenkins-ci.plugins:plugin from 5.18 to 5.19 (#308) @dependabot[bot]\n\n2.19.2-408.v18248a_324cfe\n\n👷 Changes for plugin developers\n\nBump com.fasterxml.jackson:jackson-bom from 2.18.3 to 2.19.2 (#306) @dependabot[bot]\n\n✍ Other changes\n\nRevert \"Bump com.fasterxml.jackson:jackson-bom from 2.18.3 to 2.19.0\" (#293) @​basil\n\n📦 Dependency updates\n\nBump com.fasterxml.jackson:jackson-bom from 2.18.3 to 2.19.2 (#306) @dependabot[bot]\nBump io.jenkins.tools.incrementals:git-changelist-maven-extension from 1.8 to 1.10 (#303) @dependabot[bot]\nBump org.jenkins-ci.plugins:plugin from 5.17 to 5.18 (#301) @dependabot[bot]\n\n\n\n\nCommits\n\nSee full diff in compare view\n\n\n\n\nYou can trigger a rebase of this PR by commenting @dependabot rebase.\n\n\nDependabot commands and options\n\nYou can trigger Dependabot actions by commenting on this PR:\n\n@dependabot rebase will rebase this PR\n@dependabot recreate will recreate this PR, overwriting any edits that have been made to it\n@dependabot merge will merge this PR after your CI passes on it\n@dependabot squash and merge will squash and merge this PR after your CI passes on it\n@dependabot cancel merge will cancel a previously requested merge and block automerging\n@dependabot reopen will reopen this PR if it is closed\n@dependabot close will close this PR and stop Dependabot recreating it. You can achieve the same result by closing it manually\n@dependabot show \u003cdependency name\u003e ignore conditions will show all of the ignore conditions of the specified dependency\n@dependabot ignore this major version will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)\n@dependabot ignore this minor version will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)\n@dependabot ignore this dependency will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)\n\n\n\nNote\nAutomatic rebases have been disabled on this pull request as it has been open for over 30 days.",
-      "createdAt": "2025-10-06T19:04:27Z"
+      "body": "Bumps org.jenkins-ci.plugins:credentials from 1087.1089.v2f1b_9a_b_040e4 to 1447.v4cb_b_539b_5321.\n\nRelease notes\nSourced from org.jenkins-ci.plugins:credentials's releases.\n\n1447.v4cb_b_539b_5321\n\n🐛 Bug fixes\n\nJENKINS-19413 - Use CredentialsDescriptor.findContextInPath rather than directly StaplerRequest2.findAncestorObject (#651) @​jglick\n\n🚦 Tests\n\nMigrate tests to JUnit5 (#600) @​strangelookingnerd\n\n1442.v292d4234d1b_f\n\n🚀 New features and improvements\n\nRefine Credentials page (#637) @​janfaracik\nimprove dialog to add credentials (#602) @​mawinter69\nInline Add button (#640) @​janfaracik\n\n🐛 Bug fixes\n\nFix missing url for credentials used by agents (#647) @​mawinter69\n\n📝 Documentation updates\n\nUpdate user.adoc - Example of adding a 'secret text' credential and correction of a misspelling. (#561) @​kovacstim\nAddress javadoc warnings: no {@inheritDoc} for Constructors and Classes (#642) @​jimklimov\n\n👻 Maintenance\n\nRemove action.jelly (#627) @​janfaracik\nConsistently use Commons Text library plugin (#644) @​basil\n\n📦 Dependency updates\n\nBump org.xmlunit:xmlunit-matchers from 2.10.0 to 2.10.3 (#630) @dependabot[bot]\nBump io.jenkins.tools.incrementals:git-changelist-maven-extension from 1.8 to 1.13 (#649) @dependabot[bot]\nBump org.jenkins-ci.plugins:plugin from 5.19 to 5.26 (#650) @dependabot[bot]\nBump org.jenkins-ci.plugins:plugin from 5.9 to 5.19 (#643) @dependabot[bot]\n\n1419.v2337d1ceceef\n\n👻 Maintenance\n\nMigrate from Commons Lang 2 to Commons Lang 3 (#641) @​basil\n\n1417.vd854994a_f6b_e\n\n🚀 New features and improvements\n\nWarn about blank usernames (#639) @​jglick\n\n\n\n... (truncated)\n\n\nCommits\n\nSee full diff in compare view\n\n\n\n\nYou can trigger a rebase of this PR by commenting @dependabot rebase.\n\n\nDependabot commands and options\n\nYou can trigger Dependabot actions by commenting on this PR:\n\n@dependabot rebase will rebase this PR\n@dependabot recreate will recreate this PR, overwriting any edits that have been made to it\n@dependabot merge will merge this PR after your CI passes on it\n@dependabot squash and merge will squash and merge this PR after your CI passes on it\n@dependabot cancel merge will cancel a previously requested merge and block automerging\n@dependabot reopen will reopen this PR if it is closed\n@dependabot close will close this PR and stop Dependabot recreating it. You can achieve the same result by closing it manually\n@dependabot show \u003cdependency name\u003e ignore conditions will show all of the ignore conditions of the specified dependency\n@dependabot ignore this major version will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)\n@dependabot ignore this minor version will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)\n@dependabot ignore this dependency will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)\n\n\n\nNote\nAutomatic rebases have been disabled on this pull request as it has been open for over 30 days.",
+      "createdAt": "2025-09-15T01:12:20Z"
     },
     {
       "title": "Update dependency org.jenkins-ci.plugins:docker-workflow to v711",
@@ -4286,19 +4299,6 @@
       ],
       "body": "This PR contains the following updates:\n\n\n\nPackage\nChange\nAge\nConfidence\n\n\n\n\norg.jenkins-ci.plugins:docker-workflow\n653.v2f2c08eff0ec → 711.v9a_769b_0e1007\n\n\n\n\n\n\nRelease Notes\n\njenkinsci/docker-workflow-plugin (org.jenkins-ci.plugins:docker-workflow)\nv711.v9a_769b_0e1007\nCompare Source\n\n🚀 New features and improvements\n\nDon't pass -u to docker run when the daemon is rootless (#​819) @​cvas22, Lionel ROUBEYRIE\nAdd Image.remove() to the docker DSL (#​806) @​cvas22, @​johnbellone\nLet Image.tag() and Image.push() use another image name (#​805) @​cvas22, @​Dohbedoh\nLet the agent pick the command that keeps an inside container alive (#​804) @​cvas22, @​alon-dotan-starkware\nAdd Container.inspect() to the docker DSL (#​802) @​cvas22, @​t794104\nAdd Image.exists() to check for a local image without pulling it (#​788) @​cvas22\nAdd Container.logs() to the docker global variable (#​787) @​cvas22\nPrint the container's logs when it does not start as expected (#​778) @​cvas22\nAdd the Docker tool home to PATH in withTool (#​780) @​cvas22\nLog the Docker host used by withDockerServer (#​781) @​cvas22\nAdd a system property to stop inside from using --volumes-from (#​779) @​cvas22\n\n🐛 Bug fixes\n\nFix tag() after the imageName parameter was added (#​823) @​cvas22\nDon't run sh on Windows containers when docker exec has no --workdir (#​807) @​cvas22, @​mcayland-ntx\nTag the registry-qualified image after pulling inside withRegistry (#​803) @​cvas22, @​mschreibjambit\nParse the full container creation timestamp, including the zone (#​800) @​cvas22, @​rufoa\nDetect the container id when Jenkins runs in Podman with cgroup v2 (#​798) @​cvas22, @​gentry205\nAsk the docker executable for --version instead of -v (#​799) @​cvas22, @​renat1sakenov\nWait briefly for an ENTRYPOINT to reach the command before warning (#​797) @​cvas22\nKeep the enclosing registry login inside a nested withDockerRegistry (#​791) @​cvas22\nDon't put the Docker Hub host in front of an image that names its own registry (#​790) @​cvas22\nUse docker image inspect when checking for a local image in inside() (#​789) @​cvas22\nFind docker on the build PATH for withDockerRegistry (#​782) @​cvas22\nUse the registry-qualified image name in Image.run() and withRun() (#​785) @​cvas22\nPass user args to docker run last so they can override the step's options (#​777) @​cvas22\nKeep DOCKER_HOST for docker exec when a step launches without it (#​783) @​cvas22\nKeep cmd from echoing commands into run() and port() output on Windows (#​784) @​cvas22\nTreat a null registry URL in withRegistry as Docker Hub (#​786) @​cvas22\nIgnore containers that are already gone when stopping or removing (#​775) @​cvas22\nDrop environment variables with an empty name from docker exec (#​776) @​cvas22\nDo not send global registry credentials to an explicitly configured registry (#​760) @​cvas22\nFix docker.inside steps that run in a directory only the container has, and use podman's --workdir (#​762) @​Andor, Andrew N Golovkov\nStop only the interrupted step's processes in Windows containers (#​774) @​enaess\nUse -t instead of the deprecated --time for docker stop (#​761) @​cvas22\n\n📝 Documentation updates\n\nRename plugin to Docker Pipeline (docker-workflow plugin) (#​796) @​cvas22\nTrim the README badges (#​795) @​cvas22\nUpdate repo (#​793) @​cvas22\nDocument what inside expects from the image (#​792) @​cvas22\n\n🚦 Tests\n\nMigrate the Declarative tests to JUnit 5 and ban JUnit 4 imports (#​794) @​cvas22\nMigrate tests to JUnit5 (#​366) @​strangelookingnerd\n\n📦 Dependency updates\n\nBump org.testcontainers:testcontainers from 1.21.3 to 2.0.5 (#​745) @​dependabot[bot]\nBump org.jenkins-ci.plugins:plugin from 6.2236.v12dd4c483242 to 6.2250.va_d01d559a_209 (#​759) @​dependabot[bot]\nBump org.jenkins-ci.plugins:plugin from 6.2221.va_045130417c9 to 6.2236.v12dd4c483242 (#​757) @​dependabot[bot]\nBump org.jenkins-ci.plugins:plugin from 6.2211.v27f680c93c53 to 6.2221.va_045130417c9 (#​754) @​dependabot[bot]\n\n\n\nConfiguration\n📅 Schedule: (UTC)\n\nBranch creation\n\nBetween 12:00 AM and 03:59 AM (* 0-3 * * *)\n\n\nAutomerge\n\nAt any time (no schedule defined)\n\n\n\n🚦 Automerge: Enabled.\n♻ Rebasing: Whenever PR becomes conflicted, or you tick the rebase/retry checkbox.\n🔕 Ignore: Close this PR and you won't be reminded about this update again.\n\n\n If you want to rebase/retry this PR, check this box\n\n\nThis PR was generated by Mend Renovate. View the repository job log.",
       "createdAt": "2026-12-21T21:46:46Z"
-    },
-    {
-      "title": "[dependabot] Bump org.jenkins-ci.plugins:credentials from 1087.1089.v2f1b_9a_b_040e4 to 1447.v4cb_b_539b_5321",
-      "url": "https://github.com/jenkinsci/horreum-plugin/pull/93",
-      "repository": "jenkinsci/horreum-plugin",
-      "state": "OPEN",
-      "author": "dependabot",
-      "labels": [
-        "dependencies",
-        "java"
-      ],
-      "body": "Bumps org.jenkins-ci.plugins:credentials from 1087.1089.v2f1b_9a_b_040e4 to 1447.v4cb_b_539b_5321.\n\nRelease notes\nSourced from org.jenkins-ci.plugins:credentials's releases.\n\n1447.v4cb_b_539b_5321\n\n🐛 Bug fixes\n\nJENKINS-19413 - Use CredentialsDescriptor.findContextInPath rather than directly StaplerRequest2.findAncestorObject (#651) @​jglick\n\n🚦 Tests\n\nMigrate tests to JUnit5 (#600) @​strangelookingnerd\n\n1442.v292d4234d1b_f\n\n🚀 New features and improvements\n\nRefine Credentials page (#637) @​janfaracik\nimprove dialog to add credentials (#602) @​mawinter69\nInline Add button (#640) @​janfaracik\n\n🐛 Bug fixes\n\nFix missing url for credentials used by agents (#647) @​mawinter69\n\n📝 Documentation updates\n\nUpdate user.adoc - Example of adding a 'secret text' credential and correction of a misspelling. (#561) @​kovacstim\nAddress javadoc warnings: no {@inheritDoc} for Constructors and Classes (#642) @​jimklimov\n\n👻 Maintenance\n\nRemove action.jelly (#627) @​janfaracik\nConsistently use Commons Text library plugin (#644) @​basil\n\n📦 Dependency updates\n\nBump org.xmlunit:xmlunit-matchers from 2.10.0 to 2.10.3 (#630) @dependabot[bot]\nBump io.jenkins.tools.incrementals:git-changelist-maven-extension from 1.8 to 1.13 (#649) @dependabot[bot]\nBump org.jenkins-ci.plugins:plugin from 5.19 to 5.26 (#650) @dependabot[bot]\nBump org.jenkins-ci.plugins:plugin from 5.9 to 5.19 (#643) @dependabot[bot]\n\n1419.v2337d1ceceef\n\n👻 Maintenance\n\nMigrate from Commons Lang 2 to Commons Lang 3 (#641) @​basil\n\n1417.vd854994a_f6b_e\n\n🚀 New features and improvements\n\nWarn about blank usernames (#639) @​jglick\n\n\n\n... (truncated)\n\n\nCommits\n\nSee full diff in compare view\n\n\n\n\nYou can trigger a rebase of this PR by commenting @dependabot rebase.\n\n\nDependabot commands and options\n\nYou can trigger Dependabot actions by commenting on this PR:\n\n@dependabot rebase will rebase this PR\n@dependabot recreate will recreate this PR, overwriting any edits that have been made to it\n@dependabot merge will merge this PR after your CI passes on it\n@dependabot squash and merge will squash and merge this PR after your CI passes on it\n@dependabot cancel merge will cancel a previously requested merge and block automerging\n@dependabot reopen will reopen this PR if it is closed\n@dependabot close will close this PR and stop Dependabot recreating it. You can achieve the same result by closing it manually\n@dependabot show \u003cdependency name\u003e ignore conditions will show all of the ignore conditions of the specified dependency\n@dependabot ignore this major version will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)\n@dependabot ignore this minor version will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)\n@dependabot ignore this dependency will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)\n\n\n\nNote\nAutomatic rebases have been disabled on this pull request as it has been open for over 30 days.",
-      "createdAt": "2025-09-15T01:12:20Z"
     },
     {
       "title": "Update dependency timestamper to v1.32",
@@ -5464,18 +5464,6 @@
       "createdAt": "2026-01-10T21:44:14Z"
     },
     {
-      "title": "Update dependency org.testcontainers:testcontainers to v2 - autoclosed",
-      "url": "https://github.com/jenkinsci/s3-jobcacher-storage-plugin/pull/54",
-      "repository": "jenkinsci/s3-jobcacher-storage-plugin",
-      "state": "CLOSED",
-      "author": "renovate",
-      "labels": [
-        "dependencies"
-      ],
-      "body": "This PR contains the following updates:\n\n\n\nPackage\nChange\nAge\nConfidence\n\n\n\n\norg.testcontainers:testcontainers (source)\n1.21.4 → 2.0.3\n\n\n\n\n\n\nRelease Notes\n\ntestcontainers/testcontainers-java (org.testcontainers:testcontainers)\nv2.0.3\nCompare Source\nWhat's Changed\n\nUpdate questdb/questdb image version to 9.2.2 (#​11347) @​eddumelendez\nFix GitHub-Action Generate PR descriptions (#​11129) @​JackPGreen\nUpdate testcontainers version to ${GITHUB_REF##*/} (#​11220) @​github-actions[bot]\nUpdate docs version to ${GITHUB_REF##*/} (#​11221) @​github-actions[bot]\n\n🐛 Bug Fixes\n\nFix compatibility with older Docker Engines by falling back to v1.32 (#​11346) @​eddumelendez\n\n📖 Documentation\n\nDead links in CircleCI reference documentation (#​10789) @​JohnWill14\n\n📦 Dependency updates\n\n7 changes\n\nCombined dependencies PR (#​11353) @​eddumelendez\nCombined dependencies PR (#​11352) @​eddumelendez\nCombined dependencies PR (#​11341) @​eddumelendez\nCombined dependencies PR (#​11334) @​eddumelendez\nCombined dependencies PR (#​11333) @​eddumelendez\nCombined dependencies PR (#​11332) @​eddumelendez\nCombined dependencies PR (#​11323) @​eddumelendez\n\n\nv2.0.2\nCompare Source\nWhat's Changed\n\nUpdate docker image version to 25.0.5 (#​11219) @​eddumelendez\nSet default docker API version to 1.44 (#​11216) @​eddumelendez\nFix ollama example (#​11217) @​eddumelendez\nUpdate testcontainers version to ${GITHUB_REF##*/} (#​11125) @​github-actions[bot]\nUpdate docs version to ${GITHUB_REF##*/} (#​11126) @​github-actions[bot]\n\n🐛 Bug Fixes\n\nOptimize ScriptSplitter from O(n*m) to O(1) when initializing database (#​11130) @​hspragg-godaddy\n\n📖 Documentation\n\nUpdate kotest-extensions-testcontainers link (#​11138) @​noojung\n\n🧹 Housekeeping\n\nAdd getBaseUrl() to NginxContainer using NGINX_DEFAULT_PORT (#​11137) @​ghusta\n\n📦 Dependency updates\n\nUpdate docker-java version to 3.7.0 (#​11218) @​eddumelendez\n\nv2.0.1\nCompare Source\nWhat's Changed\n\nFixes exclusion of testcontainers-jdbc-test from publication (#​11115) @​froque\nUpdate docs version to ${GITHUB_REF##*/} (#​11110) @​github-actions[bot]\nUpdate testcontainers version to ${GITHUB_REF##*/} (#​11111) @​github-actions[bot]\n\n🐛 Bug Fixes\n\nAdd MySQLR2DBCDatabaseContainer compatible with org.testcontainers.mysql.MySQLContainer (#​11119) @​eddumelendez\nAdd MariaDBR2DBCDatabaseContainer compatible with org.testcontainers.mariadb.MariaDBContainer (#​11117) @​eddumelendez\nAdd MSSQLR2DBCDatabaseContainer compatible with org.testcontainers.mssqlserver.MSSQLServerContainer (#​11118) @​eddumelendez\nAdd PostgreSQLR2DBCDatabaseContainer compatible with org.testcontainers.postgresql.PostgreSQLContainer (#​11120) @​eddumelendez\n\n📖 Documentation\n\nFix artifact coordinates listed in docs (#​11121) @​ox-sag\nFix doc about Testcontainers JUnit Jupiter coordinates (#​11113) @​Chessray\n\n🧹 Housekeeping\n\nRemove lombok from OracleR2DBCDatabaseContainer (#​11116) @​eddumelendez\n\nv2.0.0\nCompare Source\nTestcontainers 2.0.0\nMain changes\n\nRemoved JUnit 4 support\nUpdated transitive dependencies\nAll modules are now prefixed with testcontainers-. For example, org.testcontainers:mysql is now org.testcontainers:testcontainers-mysql\nContainer classes relocated to org.testcontainers.\u003cmodule-name\u003e package. For example, new MySQLContainer class is under org.testcontainers.mysql\n\nWhat's Changed\n\nAdd support for ComposeContainer with Spock (#​11109) @​eddumelendez\norg.testcontainers.mysql.MySQLContainer do not copy default config (#​11107) @​eddumelendez\norg.testcontainers.mariadb.MariaDBContainer do not copy default config (#​11108) @​eddumelendez\nRemove org.testcontainers.neo4j.Neo4jContainer#withEnterpriseEdition (#​11106) @​eddumelendez\nMove CassandraDatabaseDelegate and CassandraQueryWaitStrategy to org.testcontainers.cassandra (#​11105) @​eddumelendez\nSwitch to com.mysql:mysql-connector-j (#​11078) @​rajucomp\nFix missing junit4 leftovers (#​10808) @​eddumelendez\nMove Selenium tests to JUnit Jupiter (#​10804) @​eddumelendez\nMove Testcontainers tests to JUnit Jupiter (#​10803) @​eddumelendez\nMove Toxiproxy tests to JUnit Jupiter (#​10757) @​vlsi\nReplace deprecated XmlSlurper with groovy.xml.XmlSlurper (#​10801) @​eddumelendez\nUpdate spring boot version to 3.5.6 in selenium example (#​10797) @​eddumelendez\nSkip databend module in CI (#​10793) @​eddumelendez\nMove database tests to JUnit Jupiter (#​10786) @​eddumelendez\nMove missing K3s tests to JUnit Jupiter (#​10785) @​eddumelendez\nMove database-commons tests to JUnit Jupiter (#​10772) @​eddumelendez\nMove R2DBC tests to JUnit Jupiter (#​10771) @​eddumelendez\nMove JDBC tests to JUnit Jupiter (#​10770) @​eddumelendez\nMove Weaviate tests to JUnit Jupiter (#​10769) @​eddumelendez\nMove Vault tests to JUnit Jupiter (#​10768) @​eddumelendez\nMove Solace assertions to assertj (#​10765) @​eddumelendez\nMove Solace tests to JUnit Jupiter (#​10764) @​eddumelendez\nMove ScyllaDB tests to JUnit Jupiter (#​10763) @​eddumelendez\nMove RabbitMQ tests to JUnit Jupiter (#​10761) @​eddumelendez\nMove Redpanda tests to JUnit Jupiter (#​10762) @​eddumelendez\nMove Qdrant tests to JUnit Jupiter (#​10760) @​eddumelendez\nMove Pulsar tests to JUnit Jupiter (#​10759) @​eddumelendez\nMove Pinecone tests to JUnit Jupiter (#​10758) @​eddumelendez\nMove OrientDB tests to JUnit Jupiter (#​10755) @​eddumelendez\nMove OpenFGA tests to JUnit Jupiter (#​10754) @​eddumelendez\nMove Ollama tests to JUnit Jupiter (#​10753) @​eddumelendez\nMove Nginx tests to JUnit Jupiter (#​10752) @​eddumelendez\nMove Neo4j tests to JUnit Jupiter (#​10751) @​eddumelendez\nMove MongoDB tests to JUnit Jupiter (#​10750) @​eddumelendez\nMove MockServer tests to JUnit Jupiter (#​10749) @​eddumelendez\nMove MinIO tests to JUnit Jupiter (#​10748) @​eddumelendez\nMove Milvus tests to JUnit Jupiter (#​10747) @​eddumelendez\nMove LocalStack tests to JUnit Jupiter (#​10746) @​eddumelendez\nUpdate ryuk version to 0.13.0 (#​10745) @​eddumelendez\nMove LDAP tests to JUnit Jupiter (#​10744) @​eddumelendez\nMove Kafka tests to JUnit Jupiter (#​10743) @​eddumelendez\nMove K6 tests to JUnit Jupiter (#​10742) @​eddumelendez\nMove K3s tests to JUnit Jupiter (#​10741) @​eddumelendez\nMove InfluxDB tests to JUnit Jupiter (#​10738) @​eddumelendez\nMove Grafana tests to JUnit Jupiter (#​10737) @​eddumelendez\nMove GCloud tests to JUnit Jupiter (#​10736) @​eddumelendez\nMove Elasticsearch tests to JUnit Jupiter (#​10735) @​eddumelendez\nMove Couchbase tests to JUnit Jupiter (#​10734) @​eddumelendez\nMove Consul tests to JUnit Jupiter (#​10732) @​eddumelendez\nMove ChromaDB tests to JUnit Jupiter (#​10730) @​eddumelendez\nMove Cassandra tests to JUnit Jupiter (#​10728) @​eddumelendez\nMove Azure tests to JUnit Jupiter (#​10727) @​eddumelendez\nMove ActiveMQ tests to JUnit Jupiter (#​10726) @​eddumelendez\nAdd testcontainers prefix to modules (#​10591) @​eddumelendez\nUse azure-sdk-bom (#​10480) @​eddumelendez\nUpdate Weaviate to v1.29.0 (#​10066) @​antas-marcin\n[Bug]: SolaceContainer misses permissions when using non-default VPN … (#​10450) @​infoShare\nRemove dynalite module (#​10384) @​eddumelendez\nMove cucumber example to junit5 (#​10383) @​eddumelendez\nUpdate testcontainers version to 1.21.3 (#​10379) @​github-actions[bot]\nUpdate docs version to 1.21.3 (#​10380) @​github-actions[bot]\n\n⚠️ Breaking API changes\n\nAdd support for specifying Docker image in DockerComposeContainer and ComposeContainer (#​9871) @​fokion\nRemove JUnit 4 support (#​10805) @​eddumelendez\nMake Neo4jContainer generic and drop deprecated method (#​10388) @​eddumelendez\nDrop module's default constructors (#​10385) @​eddumelendez\nRemove LinkableContainer from NginxContainer (#​10386) @​eddumelendez\n\n🚀 Features \u0026 Enhancements\n\nExpose gRPC endpoint from BigQueryEmulator (#​10779) @​Eliassen-Steinar\nAdd method getHttpUrl for ClickHouseContainer (#​10526) @​sbushmelev\n\n🐛 Bug Fixes\n\nFix Kafka listeners and advertised listeners config to come out of sync (#​11068) @​ThomasKasene\nFix support to set a custom database name in Host-less JDBC urls (#​10603) @​maxhov\nMake MySQLContainer compatible with mysql:9.3.0 (#​10185) @​livk-cloud\n\n📖 Documentation\n\nFix CassandraContainer wait strategy when SSL is configured (#​9419) @​maximevw\nAdd Solr container implementation under org.testcontainers.solr (#​11104) @​eddumelendez\nAdd OrientDB container implementation under org.testcontainers.orientdb (#​11098) @​eddumelendez\nAdd Neo4J container implementation under org.testcontainers.neo4j (#​11097) @​eddumelendez\nAdd Selenium container implementation under org.testcontainers.selenium (#​11096) @​eddumelendez\nAdd MongoDB container implementation under org.testcontainers.mongodb (#​11095) @​eddumelendez\nAdd DB2 container implementation under org.testcontainers.db2 (#​11094) @​eddumelendez\nMove TiDB tests under org.testcontainers.tidb (#​11093) @​eddumelendez\nAdd Trino container implementation under org.testcontainers.trino (#​11092) @​eddumelendez\nAdd Toxiproxy container implementation under org.testcontainers.toxiproxy (#​11091) @​eddumelendez\nAdd RabbitMQ container implementation under org.testcontainers.rabbitmq (#​11090) @​eddumelendez\nAdd Pulsar container implementation under org.testcontainers.pulsar (#​11089) @​eddumelendez\nAdd PostgreSQL container implementation under org.testcontainers.postgresql (#​11088) @​eddumelendez\nAdd Nginx container implementation under org.testcontainers.nginx (#​11087) @​eddumelendez\nAdd MySQL container implementation under org.testcontainers.mysql (#​11086) @​eddumelendez\nAdd MSSQLServer container implementation under org.testcontainers.mssqlserver (#​11085) @​eddumelendez\nAdd MockServer container implementation under org.testcontainers.mockserver (#​11084) @​eddumelendez\nAdd MariaDB container implementation under org.testcontainers.mariadb (#​11083) @​eddumelendez\nAdd LocalStack container implementation under org.testcontainers.localstack (#​11082) @​eddumelendez\nAdd GCloud container implementations under org.testcontainers.gcloud (#​11081) @​eddumelendez\nAdd CockroachDB container implementation under org.testcontainers.cockroachdb (#​11080) @​eddumelendez\nRemoving doc examples of the deprecated kafka container  (#​10712) @​etrandafir93\nAdd Testcontainers JDBC URL section to modules (#​10609) @​eddumelendez\nFix JDBC docs (#​10608) @​eddumelendez\nImprove database docs (#​10607) @​eddumelendez\nFix redpanda docs link (#​10606) @​eddumelendez\nFix grafana docs (#​10605) @​eddumelendez\nMove localstack's tests to aws sdk v2 (#​10592) @​eddumelendez\n\n🧹 Housekeeping\n\nCentralize junit jupiter and assertj dependencies (#​11067) @​eddumelendez\nFix javadoc ConfluentKafkaContainer.java (#​10714) @​gusega\nRemove httpclient5 dependency from clickhouse (#​10610) @​eddumelendez\nFix parameter check in Kafka cluster examples (#​10361) @​winfriedgerlach\nImplement AutoCloseable for TestcontainersExtension$StoreAdapter (#​10529) @​linghengqian\nUse rest-assured in mockserver module (#​10523) @​eddumelendez\nRestore JibTest (#​10520) @​eddumelendez\nRemove support for docker/agents_gateway (#​10473) @​eddumelendez\n\n📦 Dependency updates\n\n46 changes\n\nCombined dependencies PR (#​11077) @​eddumelendez\nCombined dependencies PR (#​11076) @​eddumelendez\nCombined dependencies PR (#​11075) @​eddumelendez\nCombined dependencies PR (#​11071) @​eddumelendez\nCombined dependencies PR (#​11070) @​eddumelendez\nCombined dependencies PR (#​11069) @​eddumelendez\nCombined dependencies PR (#​10800) @​eddumelendez\nCombined dependencies PR (#​10798) @​eddumelendez\nCombined dependencies PR (#​10722) @​eddumelendez\nCombined dependencies PR (#​10721) @​eddumelendez\nCombined dependencies PR (#​10720) @​eddumelendez\nCombined dependencies PR (#​10717) @​eddumelendez\nCombined dependencies PR (#​10716) @​eddumelendez\nCombined dependencies PR (#​10715) @​eddumelendez\nCombined dependencies PR (#​10709) @​eddumelendez\nCombined dependencies PR (#​10602) @​eddumelendez\nUpdate clickhouse version to 0.9.1 (#​10593) @​eddumelendez\nMove localstack's tests to aws sdk v2 (#​10592) @​eddumelendez\nCombined dependencies PR (#​10589) @​eddumelendez\nCombined dependencies PR (#​10587) @​eddumelendez\nCombined dependencies PR (#​10560) @​eddumelendez\nCombined dependencies PR (#​10559) @​eddumelendez\nRemove junit-toolbox dependency (#​10522) @​eddumelendez\nCombined dependencies PR (#​10521) @​eddumelendez\nCombined dependencies PR (#​10519) @​eddumelendez\nUpdate jackson, snakeyaml and docker-java versions (#​10258) @​ZachChuba\nUpdate org.questdb:questdb version to 9.0.0 (#​10486) @​eddumelendez\nUpdate com.google.cloud:libraries-bom version to 26.63.0 (#​10485) @​eddumelendez\nCombined dependencies PR (#​10484) @​eddumelendez\nCombined dependencies PR (#​10483) @​eddumelendez\nCombined dependencies PR (#​10482) @​eddumelendez\nCombined dependencies PR (#​10481) @​eddumelendez\nCombined dependencies PR (#​10474) @​eddumelendez\nCombined dependencies PR (#​10472) @​eddumelendez\nCombined dependencies PR (#​10471) @​eddumelendez\nCombined dependencies PR (#​10469) @​eddumelendez\nCombined dependencies PR (#​10468) @​eddumelendez\nCombined dependencies PR (#​10467) @​eddumelendez\nCombined dependencies PR (#​10466) @​eddumelendez\nCombined dependencies PR (#​10464) @​eddumelendez\nCombined dependencies PR (#​10463) @​eddumelendez\nCombined dependencies PR (#​10462) @​eddumelendez\nCombined dependencies PR (#​10460) @​eddumelendez\nCombined dependencies PR (#​10459) @​eddumelendez\nCombined dependencies PR (#​10456) @​eddumelendez\nUpdate Gradle Wrapper from undefined to 8.14.3 (#​10452) @​github-actions[bot]\n\n\n\n\nConfiguration\n📅 Schedule: Branch creation - Between 12:00 AM and 03:59 AM, on day 1 of the month ( * 0-3 1 * * ) (UTC), Automerge - At any time (no schedule defined).\n🚦 Automerge: Disabled by config. Please merge this manually once you are satisfied.\n♻ Rebasing: Whenever PR becomes conflicted, or you tick the rebase/retry checkbox.\n🔕 Ignore: Close this PR and you won't be reminded about this update again.\n\n\n If you want to rebase/retry this PR, check this box\n\n\nThis PR was generated by Mend Renovate. View the repository job log.",
-      "createdAt": "2026-01-17T10:55:10Z"
-    },
-    {
       "title": "refactor(tests): Migrate tests to JUnit 5",
       "url": "https://github.com/jenkinsci/filesystem_scm-plugin/pull/30",
       "repository": "jenkinsci/filesystem_scm-plugin",
@@ -5496,6 +5484,18 @@
       ],
       "body": "Bumps org.jenkins-ci.plugins.workflow:workflow-job from 1551.v7320b_88b_d5e6 to 1558.vdc241f781575.\n\nRelease notes\nSourced from org.jenkins-ci.plugins.workflow:workflow-job's releases.\n\n1558.vdc241f781575\n\n🚀 New features and improvements\n\nUpdate sidepanel for experimental Run UI (#563) @​janfaracik\nUpdate sidepanel for experimental Job UI (#564) @​janfaracik\n\n🚦 Tests\n\nIndentation improvements for multiline literals in tests (#567) @​jglick\nMigrate tests to JUnit5 (#558) @​strangelookingnerd\n\n\n\n\nCommits\n\nSee full diff in compare view\n\n\n\n\nDependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting @dependabot rebase.\n\n\nDependabot commands and options\n\nYou can trigger Dependabot actions by commenting on this PR:\n\n@dependabot rebase will rebase this PR\n@dependabot recreate will recreate this PR, overwriting any edits that have been made to it\n@dependabot merge will merge this PR after your CI passes on it\n@dependabot squash and merge will squash and merge this PR after your CI passes on it\n@dependabot cancel merge will cancel a previously requested merge and block automerging\n@dependabot reopen will reopen this PR if it is closed\n@dependabot close will close this PR and stop Dependabot recreating it. You can achieve the same result by closing it manually\n@dependabot show \u003cdependency name\u003e ignore conditions will show all of the ignore conditions of the specified dependency\n@dependabot ignore this major version will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)\n@dependabot ignore this minor version will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)\n@dependabot ignore this dependency will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)",
       "createdAt": "2025-10-21T19:52:23Z"
+    },
+    {
+      "title": "Update dependency org.testcontainers:testcontainers to v2 - autoclosed",
+      "url": "https://github.com/jenkinsci/s3-jobcacher-storage-plugin/pull/54",
+      "repository": "jenkinsci/s3-jobcacher-storage-plugin",
+      "state": "CLOSED",
+      "author": "renovate",
+      "labels": [
+        "dependencies"
+      ],
+      "body": "This PR contains the following updates:\n\n\n\nPackage\nChange\nAge\nConfidence\n\n\n\n\norg.testcontainers:testcontainers (source)\n1.21.4 → 2.0.3\n\n\n\n\n\n\nRelease Notes\n\ntestcontainers/testcontainers-java (org.testcontainers:testcontainers)\nv2.0.3\nCompare Source\nWhat's Changed\n\nUpdate questdb/questdb image version to 9.2.2 (#​11347) @​eddumelendez\nFix GitHub-Action Generate PR descriptions (#​11129) @​JackPGreen\nUpdate testcontainers version to ${GITHUB_REF##*/} (#​11220) @​github-actions[bot]\nUpdate docs version to ${GITHUB_REF##*/} (#​11221) @​github-actions[bot]\n\n🐛 Bug Fixes\n\nFix compatibility with older Docker Engines by falling back to v1.32 (#​11346) @​eddumelendez\n\n📖 Documentation\n\nDead links in CircleCI reference documentation (#​10789) @​JohnWill14\n\n📦 Dependency updates\n\n7 changes\n\nCombined dependencies PR (#​11353) @​eddumelendez\nCombined dependencies PR (#​11352) @​eddumelendez\nCombined dependencies PR (#​11341) @​eddumelendez\nCombined dependencies PR (#​11334) @​eddumelendez\nCombined dependencies PR (#​11333) @​eddumelendez\nCombined dependencies PR (#​11332) @​eddumelendez\nCombined dependencies PR (#​11323) @​eddumelendez\n\n\nv2.0.2\nCompare Source\nWhat's Changed\n\nUpdate docker image version to 25.0.5 (#​11219) @​eddumelendez\nSet default docker API version to 1.44 (#​11216) @​eddumelendez\nFix ollama example (#​11217) @​eddumelendez\nUpdate testcontainers version to ${GITHUB_REF##*/} (#​11125) @​github-actions[bot]\nUpdate docs version to ${GITHUB_REF##*/} (#​11126) @​github-actions[bot]\n\n🐛 Bug Fixes\n\nOptimize ScriptSplitter from O(n*m) to O(1) when initializing database (#​11130) @​hspragg-godaddy\n\n📖 Documentation\n\nUpdate kotest-extensions-testcontainers link (#​11138) @​noojung\n\n🧹 Housekeeping\n\nAdd getBaseUrl() to NginxContainer using NGINX_DEFAULT_PORT (#​11137) @​ghusta\n\n📦 Dependency updates\n\nUpdate docker-java version to 3.7.0 (#​11218) @​eddumelendez\n\nv2.0.1\nCompare Source\nWhat's Changed\n\nFixes exclusion of testcontainers-jdbc-test from publication (#​11115) @​froque\nUpdate docs version to ${GITHUB_REF##*/} (#​11110) @​github-actions[bot]\nUpdate testcontainers version to ${GITHUB_REF##*/} (#​11111) @​github-actions[bot]\n\n🐛 Bug Fixes\n\nAdd MySQLR2DBCDatabaseContainer compatible with org.testcontainers.mysql.MySQLContainer (#​11119) @​eddumelendez\nAdd MariaDBR2DBCDatabaseContainer compatible with org.testcontainers.mariadb.MariaDBContainer (#​11117) @​eddumelendez\nAdd MSSQLR2DBCDatabaseContainer compatible with org.testcontainers.mssqlserver.MSSQLServerContainer (#​11118) @​eddumelendez\nAdd PostgreSQLR2DBCDatabaseContainer compatible with org.testcontainers.postgresql.PostgreSQLContainer (#​11120) @​eddumelendez\n\n📖 Documentation\n\nFix artifact coordinates listed in docs (#​11121) @​ox-sag\nFix doc about Testcontainers JUnit Jupiter coordinates (#​11113) @​Chessray\n\n🧹 Housekeeping\n\nRemove lombok from OracleR2DBCDatabaseContainer (#​11116) @​eddumelendez\n\nv2.0.0\nCompare Source\nTestcontainers 2.0.0\nMain changes\n\nRemoved JUnit 4 support\nUpdated transitive dependencies\nAll modules are now prefixed with testcontainers-. For example, org.testcontainers:mysql is now org.testcontainers:testcontainers-mysql\nContainer classes relocated to org.testcontainers.\u003cmodule-name\u003e package. For example, new MySQLContainer class is under org.testcontainers.mysql\n\nWhat's Changed\n\nAdd support for ComposeContainer with Spock (#​11109) @​eddumelendez\norg.testcontainers.mysql.MySQLContainer do not copy default config (#​11107) @​eddumelendez\norg.testcontainers.mariadb.MariaDBContainer do not copy default config (#​11108) @​eddumelendez\nRemove org.testcontainers.neo4j.Neo4jContainer#withEnterpriseEdition (#​11106) @​eddumelendez\nMove CassandraDatabaseDelegate and CassandraQueryWaitStrategy to org.testcontainers.cassandra (#​11105) @​eddumelendez\nSwitch to com.mysql:mysql-connector-j (#​11078) @​rajucomp\nFix missing junit4 leftovers (#​10808) @​eddumelendez\nMove Selenium tests to JUnit Jupiter (#​10804) @​eddumelendez\nMove Testcontainers tests to JUnit Jupiter (#​10803) @​eddumelendez\nMove Toxiproxy tests to JUnit Jupiter (#​10757) @​vlsi\nReplace deprecated XmlSlurper with groovy.xml.XmlSlurper (#​10801) @​eddumelendez\nUpdate spring boot version to 3.5.6 in selenium example (#​10797) @​eddumelendez\nSkip databend module in CI (#​10793) @​eddumelendez\nMove database tests to JUnit Jupiter (#​10786) @​eddumelendez\nMove missing K3s tests to JUnit Jupiter (#​10785) @​eddumelendez\nMove database-commons tests to JUnit Jupiter (#​10772) @​eddumelendez\nMove R2DBC tests to JUnit Jupiter (#​10771) @​eddumelendez\nMove JDBC tests to JUnit Jupiter (#​10770) @​eddumelendez\nMove Weaviate tests to JUnit Jupiter (#​10769) @​eddumelendez\nMove Vault tests to JUnit Jupiter (#​10768) @​eddumelendez\nMove Solace assertions to assertj (#​10765) @​eddumelendez\nMove Solace tests to JUnit Jupiter (#​10764) @​eddumelendez\nMove ScyllaDB tests to JUnit Jupiter (#​10763) @​eddumelendez\nMove RabbitMQ tests to JUnit Jupiter (#​10761) @​eddumelendez\nMove Redpanda tests to JUnit Jupiter (#​10762) @​eddumelendez\nMove Qdrant tests to JUnit Jupiter (#​10760) @​eddumelendez\nMove Pulsar tests to JUnit Jupiter (#​10759) @​eddumelendez\nMove Pinecone tests to JUnit Jupiter (#​10758) @​eddumelendez\nMove OrientDB tests to JUnit Jupiter (#​10755) @​eddumelendez\nMove OpenFGA tests to JUnit Jupiter (#​10754) @​eddumelendez\nMove Ollama tests to JUnit Jupiter (#​10753) @​eddumelendez\nMove Nginx tests to JUnit Jupiter (#​10752) @​eddumelendez\nMove Neo4j tests to JUnit Jupiter (#​10751) @​eddumelendez\nMove MongoDB tests to JUnit Jupiter (#​10750) @​eddumelendez\nMove MockServer tests to JUnit Jupiter (#​10749) @​eddumelendez\nMove MinIO tests to JUnit Jupiter (#​10748) @​eddumelendez\nMove Milvus tests to JUnit Jupiter (#​10747) @​eddumelendez\nMove LocalStack tests to JUnit Jupiter (#​10746) @​eddumelendez\nUpdate ryuk version to 0.13.0 (#​10745) @​eddumelendez\nMove LDAP tests to JUnit Jupiter (#​10744) @​eddumelendez\nMove Kafka tests to JUnit Jupiter (#​10743) @​eddumelendez\nMove K6 tests to JUnit Jupiter (#​10742) @​eddumelendez\nMove K3s tests to JUnit Jupiter (#​10741) @​eddumelendez\nMove InfluxDB tests to JUnit Jupiter (#​10738) @​eddumelendez\nMove Grafana tests to JUnit Jupiter (#​10737) @​eddumelendez\nMove GCloud tests to JUnit Jupiter (#​10736) @​eddumelendez\nMove Elasticsearch tests to JUnit Jupiter (#​10735) @​eddumelendez\nMove Couchbase tests to JUnit Jupiter (#​10734) @​eddumelendez\nMove Consul tests to JUnit Jupiter (#​10732) @​eddumelendez\nMove ChromaDB tests to JUnit Jupiter (#​10730) @​eddumelendez\nMove Cassandra tests to JUnit Jupiter (#​10728) @​eddumelendez\nMove Azure tests to JUnit Jupiter (#​10727) @​eddumelendez\nMove ActiveMQ tests to JUnit Jupiter (#​10726) @​eddumelendez\nAdd testcontainers prefix to modules (#​10591) @​eddumelendez\nUse azure-sdk-bom (#​10480) @​eddumelendez\nUpdate Weaviate to v1.29.0 (#​10066) @​antas-marcin\n[Bug]: SolaceContainer misses permissions when using non-default VPN … (#​10450) @​infoShare\nRemove dynalite module (#​10384) @​eddumelendez\nMove cucumber example to junit5 (#​10383) @​eddumelendez\nUpdate testcontainers version to 1.21.3 (#​10379) @​github-actions[bot]\nUpdate docs version to 1.21.3 (#​10380) @​github-actions[bot]\n\n⚠️ Breaking API changes\n\nAdd support for specifying Docker image in DockerComposeContainer and ComposeContainer (#​9871) @​fokion\nRemove JUnit 4 support (#​10805) @​eddumelendez\nMake Neo4jContainer generic and drop deprecated method (#​10388) @​eddumelendez\nDrop module's default constructors (#​10385) @​eddumelendez\nRemove LinkableContainer from NginxContainer (#​10386) @​eddumelendez\n\n🚀 Features \u0026 Enhancements\n\nExpose gRPC endpoint from BigQueryEmulator (#​10779) @​Eliassen-Steinar\nAdd method getHttpUrl for ClickHouseContainer (#​10526) @​sbushmelev\n\n🐛 Bug Fixes\n\nFix Kafka listeners and advertised listeners config to come out of sync (#​11068) @​ThomasKasene\nFix support to set a custom database name in Host-less JDBC urls (#​10603) @​maxhov\nMake MySQLContainer compatible with mysql:9.3.0 (#​10185) @​livk-cloud\n\n📖 Documentation\n\nFix CassandraContainer wait strategy when SSL is configured (#​9419) @​maximevw\nAdd Solr container implementation under org.testcontainers.solr (#​11104) @​eddumelendez\nAdd OrientDB container implementation under org.testcontainers.orientdb (#​11098) @​eddumelendez\nAdd Neo4J container implementation under org.testcontainers.neo4j (#​11097) @​eddumelendez\nAdd Selenium container implementation under org.testcontainers.selenium (#​11096) @​eddumelendez\nAdd MongoDB container implementation under org.testcontainers.mongodb (#​11095) @​eddumelendez\nAdd DB2 container implementation under org.testcontainers.db2 (#​11094) @​eddumelendez\nMove TiDB tests under org.testcontainers.tidb (#​11093) @​eddumelendez\nAdd Trino container implementation under org.testcontainers.trino (#​11092) @​eddumelendez\nAdd Toxiproxy container implementation under org.testcontainers.toxiproxy (#​11091) @​eddumelendez\nAdd RabbitMQ container implementation under org.testcontainers.rabbitmq (#​11090) @​eddumelendez\nAdd Pulsar container implementation under org.testcontainers.pulsar (#​11089) @​eddumelendez\nAdd PostgreSQL container implementation under org.testcontainers.postgresql (#​11088) @​eddumelendez\nAdd Nginx container implementation under org.testcontainers.nginx (#​11087) @​eddumelendez\nAdd MySQL container implementation under org.testcontainers.mysql (#​11086) @​eddumelendez\nAdd MSSQLServer container implementation under org.testcontainers.mssqlserver (#​11085) @​eddumelendez\nAdd MockServer container implementation under org.testcontainers.mockserver (#​11084) @​eddumelendez\nAdd MariaDB container implementation under org.testcontainers.mariadb (#​11083) @​eddumelendez\nAdd LocalStack container implementation under org.testcontainers.localstack (#​11082) @​eddumelendez\nAdd GCloud container implementations under org.testcontainers.gcloud (#​11081) @​eddumelendez\nAdd CockroachDB container implementation under org.testcontainers.cockroachdb (#​11080) @​eddumelendez\nRemoving doc examples of the deprecated kafka container  (#​10712) @​etrandafir93\nAdd Testcontainers JDBC URL section to modules (#​10609) @​eddumelendez\nFix JDBC docs (#​10608) @​eddumelendez\nImprove database docs (#​10607) @​eddumelendez\nFix redpanda docs link (#​10606) @​eddumelendez\nFix grafana docs (#​10605) @​eddumelendez\nMove localstack's tests to aws sdk v2 (#​10592) @​eddumelendez\n\n🧹 Housekeeping\n\nCentralize junit jupiter and assertj dependencies (#​11067) @​eddumelendez\nFix javadoc ConfluentKafkaContainer.java (#​10714) @​gusega\nRemove httpclient5 dependency from clickhouse (#​10610) @​eddumelendez\nFix parameter check in Kafka cluster examples (#​10361) @​winfriedgerlach\nImplement AutoCloseable for TestcontainersExtension$StoreAdapter (#​10529) @​linghengqian\nUse rest-assured in mockserver module (#​10523) @​eddumelendez\nRestore JibTest (#​10520) @​eddumelendez\nRemove support for docker/agents_gateway (#​10473) @​eddumelendez\n\n📦 Dependency updates\n\n46 changes\n\nCombined dependencies PR (#​11077) @​eddumelendez\nCombined dependencies PR (#​11076) @​eddumelendez\nCombined dependencies PR (#​11075) @​eddumelendez\nCombined dependencies PR (#​11071) @​eddumelendez\nCombined dependencies PR (#​11070) @​eddumelendez\nCombined dependencies PR (#​11069) @​eddumelendez\nCombined dependencies PR (#​10800) @​eddumelendez\nCombined dependencies PR (#​10798) @​eddumelendez\nCombined dependencies PR (#​10722) @​eddumelendez\nCombined dependencies PR (#​10721) @​eddumelendez\nCombined dependencies PR (#​10720) @​eddumelendez\nCombined dependencies PR (#​10717) @​eddumelendez\nCombined dependencies PR (#​10716) @​eddumelendez\nCombined dependencies PR (#​10715) @​eddumelendez\nCombined dependencies PR (#​10709) @​eddumelendez\nCombined dependencies PR (#​10602) @​eddumelendez\nUpdate clickhouse version to 0.9.1 (#​10593) @​eddumelendez\nMove localstack's tests to aws sdk v2 (#​10592) @​eddumelendez\nCombined dependencies PR (#​10589) @​eddumelendez\nCombined dependencies PR (#​10587) @​eddumelendez\nCombined dependencies PR (#​10560) @​eddumelendez\nCombined dependencies PR (#​10559) @​eddumelendez\nRemove junit-toolbox dependency (#​10522) @​eddumelendez\nCombined dependencies PR (#​10521) @​eddumelendez\nCombined dependencies PR (#​10519) @​eddumelendez\nUpdate jackson, snakeyaml and docker-java versions (#​10258) @​ZachChuba\nUpdate org.questdb:questdb version to 9.0.0 (#​10486) @​eddumelendez\nUpdate com.google.cloud:libraries-bom version to 26.63.0 (#​10485) @​eddumelendez\nCombined dependencies PR (#​10484) @​eddumelendez\nCombined dependencies PR (#​10483) @​eddumelendez\nCombined dependencies PR (#​10482) @​eddumelendez\nCombined dependencies PR (#​10481) @​eddumelendez\nCombined dependencies PR (#​10474) @​eddumelendez\nCombined dependencies PR (#​10472) @​eddumelendez\nCombined dependencies PR (#​10471) @​eddumelendez\nCombined dependencies PR (#​10469) @​eddumelendez\nCombined dependencies PR (#​10468) @​eddumelendez\nCombined dependencies PR (#​10467) @​eddumelendez\nCombined dependencies PR (#​10466) @​eddumelendez\nCombined dependencies PR (#​10464) @​eddumelendez\nCombined dependencies PR (#​10463) @​eddumelendez\nCombined dependencies PR (#​10462) @​eddumelendez\nCombined dependencies PR (#​10460) @​eddumelendez\nCombined dependencies PR (#​10459) @​eddumelendez\nCombined dependencies PR (#​10456) @​eddumelendez\nUpdate Gradle Wrapper from undefined to 8.14.3 (#​10452) @​github-actions[bot]\n\n\n\n\nConfiguration\n📅 Schedule: Branch creation - Between 12:00 AM and 03:59 AM, on day 1 of the month ( * 0-3 1 * * ) (UTC), Automerge - At any time (no schedule defined).\n🚦 Automerge: Disabled by config. Please merge this manually once you are satisfied.\n♻ Rebasing: Whenever PR becomes conflicted, or you tick the rebase/retry checkbox.\n🔕 Ignore: Close this PR and you won't be reminded about this update again.\n\n\n If you want to rebase/retry this PR, check this box\n\n\nThis PR was generated by Mend Renovate. View the repository job log.",
+      "createdAt": "2026-01-17T10:55:10Z"
     },
     {
       "title": "Update dependency org.jenkins-ci.plugins:jira to v3.19",
@@ -5525,6 +5525,18 @@
       "createdAt": "2025-11-13T16:18:38Z"
     },
     {
+      "title": "chore(deps): bump org.jenkins-ci.plugins:durable-task from 605.v9a_b_9040c9970 to 630.v02a_85041b_574 in /bom-weekly",
+      "url": "https://github.com/jenkinsci/bom/pull/5945",
+      "repository": "jenkinsci/bom",
+      "state": "MERGED",
+      "author": "dependabot",
+      "labels": [
+        "developer"
+      ],
+      "body": "Bumps org.jenkins-ci.plugins:durable-task from 605.v9a_b_9040c9970 to 630.v02a_85041b_574.\n\nRelease notes\nSourced from org.jenkins-ci.plugins:durable-task's releases.\n\n630.v02a_85041b_574\n\n🚀 New features and improvements\n\nUpdate dependency io.jenkins.plugins:lib-durable-task to v57 (#300) @renovate[bot]\n\n👻 Maintenance\n\nRefinements to Renovate setup (#299) @​jglick\nRemove schedule for renovate (#294) @​timja\nExperiment with Renovate automerge (#290) @​jglick\n\n🚦 Tests\n\nMigrate tests to JUnit5 (#274) @​strangelookingnerd\nBreak up BourneShellScriptTest into distinct test classes, one per “platform” (#291) @​jglick\n\n📦 Dependency updates\n\nUpdate dependency org.jenkins-ci.plugins:plugin to v5.28 (#297) @renovate[bot]\nUpdate dependency io.jenkins.tools.incrementals:git-changelist-maven-extension to v1.13 (#295) @renovate[bot]\nGive Renovate some deps it could bump (#293) @​jglick\n\n\n\n\nCommits\n\nSee full diff in compare view\n\n\n\n\nDependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting @dependabot rebase.\n\n\nDependabot commands and options\n\nYou can trigger Dependabot actions by commenting on this PR:\n\n@dependabot rebase will rebase this PR\n@dependabot recreate will recreate this PR, overwriting any edits that have been made to it\n@dependabot merge will merge this PR after your CI passes on it\n@dependabot squash and merge will squash and merge this PR after your CI passes on it\n@dependabot cancel merge will cancel a previously requested merge and block automerging\n@dependabot reopen will reopen this PR if it is closed\n@dependabot close will close this PR and stop Dependabot recreating it. You can achieve the same result by closing it manually\n@dependabot show \u003cdependency name\u003e ignore conditions will show all of the ignore conditions of the specified dependency\n@dependabot ignore this major version will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)\n@dependabot ignore this minor version will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)\n@dependabot ignore this dependency will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)",
+      "createdAt": "2025-11-03T21:54:39Z"
+    },
+    {
       "title": "Update dependency org.jenkins-ci.plugins:bouncycastle-api to v2.30.1.82-277.v70ca_0b_877184",
       "url": "https://github.com/jenkinsci/jenkins/pull/11121",
       "repository": "jenkinsci/jenkins",
@@ -5536,18 +5548,6 @@
       ],
       "body": "Coming soon: The Renovate bot (GitHub App) will be renamed to Mend. PRs from Renovate will soon appear from 'Mend'. Learn more here.\nThis PR contains the following updates:\n\n\n\nPackage\nChange\nAge\nConfidence\n\n\n\n\norg.jenkins-ci.plugins:bouncycastle-api\n2.30.1.81-264.v95c79c0e772c -\u003e 2.30.1.82-277.v70ca_0b_877184\n\n\n\n\n\n\nRelease Notes\n\njenkinsci/bouncycastle-api-plugin (org.jenkins-ci.plugins:bouncycastle-api)\nv2.30.1.82-277.v70ca_0b_877184\nCompare Source\n\n👷 Changes for plugin developers\n\nBump revision from 1.81 to 1.82 (#​194) @​dependabot[bot]\n\n✍ Other changes\n\nMigrate tests to JUnit5 (#​174) @​strangelookingnerd\n\n📦 Dependency updates\n\nBump revision from 1.81 to 1.82 (#​194) @​dependabot[bot]\nBump org.assertj:assertj-core from 3.27.3 to 3.27.6 (#​196) @​dependabot[bot]\nBump io.jenkins.tools.incrementals:git-changelist-maven-extension from 1.10 to 1.13 (#​192) @​dependabot[bot]\nBump org.jenkins-ci.plugins:plugin from 5.18 to 5.26 (#​193) @​dependabot[bot]\nBump org.assertj:assertj-core from 3.27.2 to 3.27.3 (#​169) @​dependabot[bot]\nBump org.jenkins-ci.plugins:plugin from 5.9 to 5.18 (#​184) @​dependabot[bot]\nBump io.jenkins.tools.incrementals:git-changelist-maven-extension from 1.8 to 1.10 (#​185) @​dependabot[bot]\n\n\n\nConfiguration\n📅 Schedule: Branch creation - At any time (no schedule defined), Automerge - At any time (no schedule defined).\n🚦 Automerge: Disabled by config. Please merge this manually once you are satisfied.\n♻ Rebasing: Whenever PR becomes conflicted, or you tick the rebase/retry checkbox.\n🔕 Ignore: Close this PR and you won't be reminded about these updates again.\n\n\n If you want to rebase/retry this PR, check this box\n\n\nThis PR was generated by Mend Renovate. View the repository job log.",
       "createdAt": "2025-09-27T17:38:10Z"
-    },
-    {
-      "title": "chore(deps): bump org.jenkins-ci.plugins:durable-task from 605.v9a_b_9040c9970 to 630.v02a_85041b_574 in /bom-weekly",
-      "url": "https://github.com/jenkinsci/bom/pull/5945",
-      "repository": "jenkinsci/bom",
-      "state": "MERGED",
-      "author": "dependabot",
-      "labels": [
-        "developer"
-      ],
-      "body": "Bumps org.jenkins-ci.plugins:durable-task from 605.v9a_b_9040c9970 to 630.v02a_85041b_574.\n\nRelease notes\nSourced from org.jenkins-ci.plugins:durable-task's releases.\n\n630.v02a_85041b_574\n\n🚀 New features and improvements\n\nUpdate dependency io.jenkins.plugins:lib-durable-task to v57 (#300) @renovate[bot]\n\n👻 Maintenance\n\nRefinements to Renovate setup (#299) @​jglick\nRemove schedule for renovate (#294) @​timja\nExperiment with Renovate automerge (#290) @​jglick\n\n🚦 Tests\n\nMigrate tests to JUnit5 (#274) @​strangelookingnerd\nBreak up BourneShellScriptTest into distinct test classes, one per “platform” (#291) @​jglick\n\n📦 Dependency updates\n\nUpdate dependency org.jenkins-ci.plugins:plugin to v5.28 (#297) @renovate[bot]\nUpdate dependency io.jenkins.tools.incrementals:git-changelist-maven-extension to v1.13 (#295) @renovate[bot]\nGive Renovate some deps it could bump (#293) @​jglick\n\n\n\n\nCommits\n\nSee full diff in compare view\n\n\n\n\nDependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting @dependabot rebase.\n\n\nDependabot commands and options\n\nYou can trigger Dependabot actions by commenting on this PR:\n\n@dependabot rebase will rebase this PR\n@dependabot recreate will recreate this PR, overwriting any edits that have been made to it\n@dependabot merge will merge this PR after your CI passes on it\n@dependabot squash and merge will squash and merge this PR after your CI passes on it\n@dependabot cancel merge will cancel a previously requested merge and block automerging\n@dependabot reopen will reopen this PR if it is closed\n@dependabot close will close this PR and stop Dependabot recreating it. You can achieve the same result by closing it manually\n@dependabot show \u003cdependency name\u003e ignore conditions will show all of the ignore conditions of the specified dependency\n@dependabot ignore this major version will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)\n@dependabot ignore this minor version will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)\n@dependabot ignore this dependency will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)",
-      "createdAt": "2025-11-03T21:54:39Z"
     },
     {
       "title": "chore(deps): bump org.jenkins-ci.plugins:versioncolumn from 320.v6b_b_814ca_01f7 to 400.v3c5c3004f31d in /bom-weekly",
@@ -7090,18 +7090,6 @@
       "createdAt": "2025-03-24T16:14:53Z"
     },
     {
-      "title": "[dependabot] Bump org.junit.jupiter:junit-jupiter-engine from 5.9.1 to 5.11.3",
-      "url": "https://github.com/jenkinsci/horreum-plugin/pull/39",
-      "repository": "jenkinsci/horreum-plugin",
-      "state": "CLOSED",
-      "author": "dependabot",
-      "labels": [
-        "dependencies"
-      ],
-      "body": "Bumps org.junit.jupiter:junit-jupiter-engine from 5.9.1 to 5.11.3.\n\nRelease notes\nSourced from org.junit.jupiter:junit-jupiter-engine's releases.\n\nJUnit 5.11.3 = Platform 1.11.3 + Jupiter 5.11.3 + Vintage 5.11.3\nSee Release Notes.\nFull Changelog: junit-team/junit-framework@r5.11.2...r5.11.3\nJUnit 5.11.2 = Platform 1.11.2 + Jupiter 5.11.2 + Vintage 5.11.2\nSee Release Notes.\nFull Changelog: junit-team/junit-framework@r5.11.1...r5.11.2\nJUnit 5.11.1 = Platform 1.11.1 + Jupiter 5.11.1 + Vintage 5.11.1\nSee Release Notes.\nFull Changelog: junit-team/junit-framework@r5.11.0...r5.11.1\nJUnit 5.11.0 = Platform 1.11.0 + Jupiter 5.11.0 + Vintage 5.11.0\nSee Release Notes.\nNew Contributors\n\n@​pshevche made their first contribution in junit-team/junit5#3427\n@​rybak made their first contribution in junit-team/junit5#3416\n@​pixeebot made their first contribution in junit-team/junit5#3491\n@​shartte made their first contribution in junit-team/junit5#3562\n@​eliasnogueira made their first contribution in junit-team/junit5#3674\n@​bigdaz made their first contribution in junit-team/junit5#3668\n@​gilday made their first contribution in junit-team/junit5#3667\n@​bjmi made their first contribution in junit-team/junit5#3806\n@​madalingiurca made their first contribution in junit-team/junit5#3787\n@​dmlloyd made their first contribution in junit-team/junit5#3820\n@​compf made their first contribution in junit-team/junit5#3867\n@​SveinKare made their first contribution in junit-team/junit5#3840\n@​mobounya made their first contribution in junit-team/junit5#3720\n@​robinjhector made their first contribution in junit-team/junit5#3345\n@​jabhatfield made their first contribution in junit-team/junit5#3829\n@​rfscholte made their first contribution in junit-team/junit5#3909\n\nFull Changelog: junit-team/junit-framework@r5.10.3...r5.11.0\nJUnit 5.11.0-RC1 = Platform 1.11.0-RC1 + Jupiter 5.11.0-RC1 + Vintage 5.11.0-RC1\nSee Release Notes.\nNew Contributors\n\n@​compf made their first contribution in junit-team/junit5#3867\n@​SveinKare made their first contribution in junit-team/junit5#3840\n@​mobounya made their first contribution in junit-team/junit5#3720\n\n\n\n... (truncated)\n\n\nCommits\n\nb20991e Release 5.11.3\ne57b508 Finalize 5.11.3 release notes\nfb1254c Allow repeating ExtendWith annotation on fields and parameters\na3192bd Fix package name comparison on Java 8 (#4077)\nfcb7b01 Remove useless Order annotation\n57dfcb5 Allow repeating @…Source annotations when used as meta annotations\n09cd8b3 Add ArchUnit test for consistency of repeatable annotations\nfa46a92 Hard-wrap at 90 characters\n8f45eea Find repeatable @⁠ExtendWith meta-annotations on fields again\nb451122 Introduce release notes for 5.11.3\nAdditional commits viewable in compare view\n\n\n\n\nYou can trigger a rebase of this PR by commenting @dependabot rebase.\n\n\nDependabot commands and options\n\nYou can trigger Dependabot actions by commenting on this PR:\n\n@dependabot rebase will rebase this PR\n@dependabot recreate will recreate this PR, overwriting any edits that have been made to it\n@dependabot merge will merge this PR after your CI passes on it\n@dependabot squash and merge will squash and merge this PR after your CI passes on it\n@dependabot cancel merge will cancel a previously requested merge and block automerging\n@dependabot reopen will reopen this PR if it is closed\n@dependabot close will close this PR and stop Dependabot recreating it. You can achieve the same result by closing it manually\n@dependabot show \u003cdependency name\u003e ignore conditions will show all of the ignore conditions of the specified dependency\n@dependabot ignore this major version will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)\n@dependabot ignore this minor version will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)\n@dependabot ignore this dependency will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)\n\n\n\nNote\nAutomatic rebases have been disabled on this pull request as it has been open for over 30 days.",
-      "createdAt": "2024-10-22T01:57:16Z"
-    },
-    {
       "title": "chore(deps): bump io.jenkins.plugins:dark-theme from 524.vd675b_22b_30cb_ to 564.vf07c6a_db_3a_27 in /bom-weekly",
       "url": "https://github.com/jenkinsci/bom/pull/5152",
       "repository": "jenkinsci/bom",
@@ -7112,6 +7100,18 @@
       ],
       "body": "Bumps io.jenkins.plugins:dark-theme from 524.vd675b_22b_30cb_ to 564.vf07c6a_db_3a_27.\n\nRelease notes\nSourced from io.jenkins.plugins:dark-theme's releases.\n\n564.vf07c6a_db_3a_27\n\n🚀 New features and improvements\n\nRefine colors for Jenkins 2.513 (#591) @​janfaracik\n\n👻 Maintenance\n\nMigrate to standard node.js renovate updater (#605) @​timja\n\n🚦 Tests\n\nMigrate tests to JUnit5 (#576) @​strangelookingnerd\n\n📦 Dependency updates\n\n\nUpdate dependency sass to v1.89.1 (#607) @renovate[bot]\nUpdate dependency io.jenkins.tools.bom:bom-2.479.x to v4862 (#608) @renovate[bot]\nMigrate renovate config (#606) @renovate[bot]\nUpdate dependency sass to v1.89.0 (#604) @renovate[bot]\nUpdate dependency npm to v11.4.1 (#603) @renovate[bot]\nUpdate dependency org.jenkins-ci.plugins:plugin to v5.17 (#602) @renovate[bot]\nUpdate dependency npm to v11.4.0 (#601) @renovate[bot]\nUpdate dependency sass to v1.88.0 (#600) @renovate[bot]\nUpdate dependency org.jenkins-ci.plugins:plugin to v5.16 (#599) @renovate[bot]\nUpdate dependency io.jenkins.tools.bom:bom-2.479.x to v4710 (#597) @renovate[bot]\nUpdate dependency org.jenkins-ci.plugins:plugin to v5.14 (#596) @renovate[bot]\nUpdate dependency sass to v1.87.0 (#595) @renovate[bot]\nUpdate dependency org.jenkins-ci.plugins:plugin to v5.12 (#594) @renovate[bot]\nUpdate dependency io.jenkins.plugins:theme-manager to v294 (#593) @renovate[bot]\nUpdate dependency org.jenkins-ci.plugins:plugin to v5.11 (#592) @renovate[bot]\nUpdate dependency org.jenkins-ci.plugins:plugin to v5.10 (#590) @renovate[bot]\nUpdate dependency npm to v11.3.0 (#589) @renovate[bot]\nUpdate dependency io.jenkins.tools.bom:bom-2.479.x to v4570 (#587) @renovate[bot]\nUpdate dependency sass to v1.86.3 (#586) @renovate[bot]\nUpdate dependency io.jenkins.tools.bom:bom-2.479.x to v4545 (#584) @renovate[bot]\nUpdate dependency node to v18.20.8 (#583) @renovate[bot]\nUpdate dependency io.jenkins.tools.bom:bom-2.479.x to v4488 (#582) @renovate[bot]\nUpdate dependency sass to v1.86.0 (#581) @renovate[bot]\nUpdate dependency login-theme to v262 (#580) @renovate[bot]\nUpdate dependency io.jenkins.tools.bom:bom-2.479.x to v4440 (#579) @renovate[bot]\nUpdate dependency org.jenkins-ci.plugins:plugin to v5.9 (#578) @renovate[bot]\nUpdate dependency npm to v11.2.0 (#577) @renovate[bot]\nUpdate dependency io.jenkins.plugins:theme-manager to v278 (#573) @renovate[bot]\nUpdate dependency io.jenkins.tools.bom:bom-2.479.x to v4228 (#575) @renovate[bot]\nUpdate dependency sass to v1.85.1 (#574) @renovate[bot]\nUpdate dependency node to v18.20.7 (#572) @renovate[bot]\n\n\n\n... (truncated)\n\n\nCommits\n\nSee full diff in compare view\n\n\n\n\nDependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting @dependabot rebase.\n\n\nDependabot commands and options\n\nYou can trigger Dependabot actions by commenting on this PR:\n\n@dependabot rebase will rebase this PR\n@dependabot recreate will recreate this PR, overwriting any edits that have been made to it\n@dependabot merge will merge this PR after your CI passes on it\n@dependabot squash and merge will squash and merge this PR after your CI passes on it\n@dependabot cancel merge will cancel a previously requested merge and block automerging\n@dependabot reopen will reopen this PR if it is closed\n@dependabot close will close this PR and stop Dependabot recreating it. You can achieve the same result by closing it manually\n@dependabot show \u003cdependency name\u003e ignore conditions will show all of the ignore conditions of the specified dependency\n@dependabot ignore this major version will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)\n@dependabot ignore this minor version will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)\n@dependabot ignore this dependency will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)",
       "createdAt": "2025-06-03T22:32:06Z"
+    },
+    {
+      "title": "[dependabot] Bump org.junit.jupiter:junit-jupiter-engine from 5.9.1 to 5.11.3",
+      "url": "https://github.com/jenkinsci/horreum-plugin/pull/39",
+      "repository": "jenkinsci/horreum-plugin",
+      "state": "CLOSED",
+      "author": "dependabot",
+      "labels": [
+        "dependencies"
+      ],
+      "body": "Bumps org.junit.jupiter:junit-jupiter-engine from 5.9.1 to 5.11.3.\n\nRelease notes\nSourced from org.junit.jupiter:junit-jupiter-engine's releases.\n\nJUnit 5.11.3 = Platform 1.11.3 + Jupiter 5.11.3 + Vintage 5.11.3\nSee Release Notes.\nFull Changelog: junit-team/junit-framework@r5.11.2...r5.11.3\nJUnit 5.11.2 = Platform 1.11.2 + Jupiter 5.11.2 + Vintage 5.11.2\nSee Release Notes.\nFull Changelog: junit-team/junit-framework@r5.11.1...r5.11.2\nJUnit 5.11.1 = Platform 1.11.1 + Jupiter 5.11.1 + Vintage 5.11.1\nSee Release Notes.\nFull Changelog: junit-team/junit-framework@r5.11.0...r5.11.1\nJUnit 5.11.0 = Platform 1.11.0 + Jupiter 5.11.0 + Vintage 5.11.0\nSee Release Notes.\nNew Contributors\n\n@​pshevche made their first contribution in junit-team/junit5#3427\n@​rybak made their first contribution in junit-team/junit5#3416\n@​pixeebot made their first contribution in junit-team/junit5#3491\n@​shartte made their first contribution in junit-team/junit5#3562\n@​eliasnogueira made their first contribution in junit-team/junit5#3674\n@​bigdaz made their first contribution in junit-team/junit5#3668\n@​gilday made their first contribution in junit-team/junit5#3667\n@​bjmi made their first contribution in junit-team/junit5#3806\n@​madalingiurca made their first contribution in junit-team/junit5#3787\n@​dmlloyd made their first contribution in junit-team/junit5#3820\n@​compf made their first contribution in junit-team/junit5#3867\n@​SveinKare made their first contribution in junit-team/junit5#3840\n@​mobounya made their first contribution in junit-team/junit5#3720\n@​robinjhector made their first contribution in junit-team/junit5#3345\n@​jabhatfield made their first contribution in junit-team/junit5#3829\n@​rfscholte made their first contribution in junit-team/junit5#3909\n\nFull Changelog: junit-team/junit-framework@r5.10.3...r5.11.0\nJUnit 5.11.0-RC1 = Platform 1.11.0-RC1 + Jupiter 5.11.0-RC1 + Vintage 5.11.0-RC1\nSee Release Notes.\nNew Contributors\n\n@​compf made their first contribution in junit-team/junit5#3867\n@​SveinKare made their first contribution in junit-team/junit5#3840\n@​mobounya made their first contribution in junit-team/junit5#3720\n\n\n\n... (truncated)\n\n\nCommits\n\nb20991e Release 5.11.3\ne57b508 Finalize 5.11.3 release notes\nfb1254c Allow repeating ExtendWith annotation on fields and parameters\na3192bd Fix package name comparison on Java 8 (#4077)\nfcb7b01 Remove useless Order annotation\n57dfcb5 Allow repeating @…Source annotations when used as meta annotations\n09cd8b3 Add ArchUnit test for consistency of repeatable annotations\nfa46a92 Hard-wrap at 90 characters\n8f45eea Find repeatable @⁠ExtendWith meta-annotations on fields again\nb451122 Introduce release notes for 5.11.3\nAdditional commits viewable in compare view\n\n\n\n\nYou can trigger a rebase of this PR by commenting @dependabot rebase.\n\n\nDependabot commands and options\n\nYou can trigger Dependabot actions by commenting on this PR:\n\n@dependabot rebase will rebase this PR\n@dependabot recreate will recreate this PR, overwriting any edits that have been made to it\n@dependabot merge will merge this PR after your CI passes on it\n@dependabot squash and merge will squash and merge this PR after your CI passes on it\n@dependabot cancel merge will cancel a previously requested merge and block automerging\n@dependabot reopen will reopen this PR if it is closed\n@dependabot close will close this PR and stop Dependabot recreating it. You can achieve the same result by closing it manually\n@dependabot show \u003cdependency name\u003e ignore conditions will show all of the ignore conditions of the specified dependency\n@dependabot ignore this major version will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)\n@dependabot ignore this minor version will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)\n@dependabot ignore this dependency will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)\n\n\n\nNote\nAutomatic rebases have been disabled on this pull request as it has been open for over 30 days.",
+      "createdAt": "2024-10-22T01:57:16Z"
     },
     {
       "title": "chore(deps): bump io.jenkins.plugins:theme-manager from 278.v2e3c063e42cc to 294.vf2c2fd783821 in /bom-weekly",
@@ -10651,6 +10651,16 @@
     },
     {
       "title": "Ban JUnit 4 imports",
+      "url": "https://github.com/jenkinsci/createjobadvanced-plugin/pull/21",
+      "repository": "jenkinsci/createjobadvanced-plugin",
+      "state": "MERGED",
+      "author": "strangelookingnerd",
+      "labels": null,
+      "body": "Ban JUnit 4 imports\nTo prevent regressions when adding new tests, jenkinsci/plugin-pom#1178 introduced a new flag that enables a Maven Enforcer rule banning org.junit.* imports while allowing org.junit.jupiter.*.\nWith this change, the build will fail if any org.junit.* imports are introduced.\nTesting done\nNone. Rely on ci.jenkins.io.\nSubmitter checklist\n\n Make sure you are opening from a topic/feature/bugfix branch (right side) and not your main branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub or Jira\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests that demonstrate the feature works or the issue is fixed",
+      "createdAt": "2025-09-29T08:30:57Z"
+    },
+    {
+      "title": "Ban JUnit 4 imports",
       "url": "https://github.com/jenkinsci/winstone/pull/468",
       "repository": "jenkinsci/winstone",
       "state": "MERGED",
@@ -10660,16 +10670,6 @@
       ],
       "body": "Ban JUnit 4 imports\nTo prevent regressions when adding new tests, jenkinsci/plugin-pom#1178 introduced a new flag that enables a Maven Enforcer rule banning org.junit.* imports while allowing org.junit.jupiter.*.\nWith this change, the build will fail if any org.junit.* imports are introduced.\nTesting done\nNone. Rely on ci.jenkins.io.\nSubmitter checklist\n\n Make sure you are opening from a topic/feature/bugfix branch (right side) and not your main branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub or Jira\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests that demonstrate the feature works or the issue is fixed",
       "createdAt": "2025-11-05T07:43:24Z"
-    },
-    {
-      "title": "Ban JUnit 4 imports",
-      "url": "https://github.com/jenkinsci/createjobadvanced-plugin/pull/21",
-      "repository": "jenkinsci/createjobadvanced-plugin",
-      "state": "MERGED",
-      "author": "strangelookingnerd",
-      "labels": null,
-      "body": "Ban JUnit 4 imports\nTo prevent regressions when adding new tests, jenkinsci/plugin-pom#1178 introduced a new flag that enables a Maven Enforcer rule banning org.junit.* imports while allowing org.junit.jupiter.*.\nWith this change, the build will fail if any org.junit.* imports are introduced.\nTesting done\nNone. Rely on ci.jenkins.io.\nSubmitter checklist\n\n Make sure you are opening from a topic/feature/bugfix branch (right side) and not your main branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub or Jira\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests that demonstrate the feature works or the issue is fixed",
-      "createdAt": "2025-09-29T08:30:57Z"
     },
     {
       "title": "Ban JUnit 4 imports",
@@ -11062,18 +11062,6 @@
     },
     {
       "title": "Ban JUnit 4 imports",
-      "url": "https://github.com/jenkinsci/s3-jobcacher-storage-plugin/pull/38",
-      "repository": "jenkinsci/s3-jobcacher-storage-plugin",
-      "state": "MERGED",
-      "author": "strangelookingnerd",
-      "labels": [
-        "maintenance"
-      ],
-      "body": "Ban JUnit 4 imports\nTo prevent regressions when adding new tests, jenkinsci/plugin-pom#1178 introduced a new flag that enables a Maven Enforcer rule banning org.junit.* imports while allowing org.junit.jupiter.*.\nWith this change, the build will fail if any org.junit.* imports are introduced.\nTesting done\nNone. Rely on ci.jenkins.io.\nSubmitter checklist\n\n Make sure you are opening from a topic/feature/bugfix branch (right side) and not your main branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub or Jira\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests that demonstrate the feature works or the issue is fixed",
-      "createdAt": "2025-10-01T08:33:16Z"
-    },
-    {
-      "title": "Ban JUnit 4 imports",
       "url": "https://github.com/jenkinsci/nunit-plugin/pull/165",
       "repository": "jenkinsci/nunit-plugin",
       "state": "MERGED",
@@ -11083,6 +11071,18 @@
       ],
       "body": "Ban JUnit 4 imports\nTo prevent regressions when adding new tests, jenkinsci/plugin-pom#1178 introduced a new flag that enables a Maven Enforcer rule banning org.junit.* imports while allowing org.junit.jupiter.*.\nWith this change, the build will fail if any org.junit.* imports are introduced.\nTesting done\nNone. Rely on ci.jenkins.io.\nSubmitter checklist\n\n Make sure you are opening from a topic/feature/bugfix branch (right side) and not your main branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub or Jira\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests that demonstrate the feature works or the issue is fixed",
       "createdAt": "2025-10-02T07:16:28Z"
+    },
+    {
+      "title": "Ban JUnit 4 imports",
+      "url": "https://github.com/jenkinsci/s3-jobcacher-storage-plugin/pull/38",
+      "repository": "jenkinsci/s3-jobcacher-storage-plugin",
+      "state": "MERGED",
+      "author": "strangelookingnerd",
+      "labels": [
+        "maintenance"
+      ],
+      "body": "Ban JUnit 4 imports\nTo prevent regressions when adding new tests, jenkinsci/plugin-pom#1178 introduced a new flag that enables a Maven Enforcer rule banning org.junit.* imports while allowing org.junit.jupiter.*.\nWith this change, the build will fail if any org.junit.* imports are introduced.\nTesting done\nNone. Rely on ci.jenkins.io.\nSubmitter checklist\n\n Make sure you are opening from a topic/feature/bugfix branch (right side) and not your main branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub or Jira\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests that demonstrate the feature works or the issue is fixed",
+      "createdAt": "2025-10-01T08:33:16Z"
     },
     {
       "title": "Ban JUnit 4 imports",
@@ -11110,6 +11110,16 @@
     },
     {
       "title": "Ban JUnit 4 imports",
+      "url": "https://github.com/jenkinsci/collapsing-console-sections-plugin/pull/65",
+      "repository": "jenkinsci/collapsing-console-sections-plugin",
+      "state": "MERGED",
+      "author": "strangelookingnerd",
+      "labels": null,
+      "body": "Ban JUnit 4 imports\nTo prevent regressions when adding new tests, jenkinsci/plugin-pom#1178 introduced a new flag that enables a Maven Enforcer rule banning org.junit.* imports while allowing org.junit.jupiter.*.\nWith this change, the build will fail if any org.junit.* imports are introduced.\nTesting done\nNone. Rely on ci.jenkins.io.\nSubmitter checklist\n\n Make sure you are opening from a topic/feature/bugfix branch (right side) and not your main branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub or Jira\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests that demonstrate the feature works or the issue is fixed",
+      "createdAt": "2025-10-01T07:22:23Z"
+    },
+    {
+      "title": "Ban JUnit 4 imports",
       "url": "https://github.com/jenkinsci/database-mariadb-plugin/pull/95",
       "repository": "jenkinsci/database-mariadb-plugin",
       "state": "MERGED",
@@ -11119,16 +11129,6 @@
       ],
       "body": "Ban JUnit 4 imports\nTo prevent regressions when adding new tests, jenkinsci/plugin-pom#1178 introduced a new flag that enables a Maven Enforcer rule banning org.junit.* imports while allowing org.junit.jupiter.*.\nWith this change, the build will fail if any org.junit.* imports are introduced.\nTesting done\nNone. Rely on ci.jenkins.io.\nSubmitter checklist\n\n Make sure you are opening from a topic/feature/bugfix branch (right side) and not your main branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub or Jira\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests that demonstrate the feature works or the issue is fixed",
       "createdAt": "2025-10-01T07:22:42Z"
-    },
-    {
-      "title": "Ban JUnit 4 imports",
-      "url": "https://github.com/jenkinsci/collapsing-console-sections-plugin/pull/65",
-      "repository": "jenkinsci/collapsing-console-sections-plugin",
-      "state": "MERGED",
-      "author": "strangelookingnerd",
-      "labels": null,
-      "body": "Ban JUnit 4 imports\nTo prevent regressions when adding new tests, jenkinsci/plugin-pom#1178 introduced a new flag that enables a Maven Enforcer rule banning org.junit.* imports while allowing org.junit.jupiter.*.\nWith this change, the build will fail if any org.junit.* imports are introduced.\nTesting done\nNone. Rely on ci.jenkins.io.\nSubmitter checklist\n\n Make sure you are opening from a topic/feature/bugfix branch (right side) and not your main branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub or Jira\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests that demonstrate the feature works or the issue is fixed",
-      "createdAt": "2025-10-01T07:22:23Z"
     },
     {
       "title": "Ban JUnit 4 imports",
@@ -11156,18 +11156,6 @@
     },
     {
       "title": "Ban JUnit 4 imports",
-      "url": "https://github.com/jenkinsci/categorized-view-plugin/pull/123",
-      "repository": "jenkinsci/categorized-view-plugin",
-      "state": "MERGED",
-      "author": "strangelookingnerd",
-      "labels": [
-        "test"
-      ],
-      "body": "Ban JUnit 4 imports\nTo prevent regressions when adding new tests, jenkinsci/plugin-pom#1178 introduced a new flag that enables a Maven Enforcer rule banning org.junit.* imports while allowing org.junit.jupiter.*.\nWith this change, the build will fail if any org.junit.* imports are introduced.\nTesting done\nNone. Rely on ci.jenkins.io.\nSubmitter checklist\n\n Make sure you are opening from a topic/feature/bugfix branch (right side) and not your main branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub or Jira\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests that demonstrate the feature works or the issue is fixed",
-      "createdAt": "2025-10-02T07:16:38Z"
-    },
-    {
-      "title": "Ban JUnit 4 imports",
       "url": "https://github.com/jenkinsci/ionicons-api-plugin/pull/89",
       "repository": "jenkinsci/ionicons-api-plugin",
       "state": "MERGED",
@@ -11177,6 +11165,18 @@
       ],
       "body": "Ban JUnit 4 imports\nTo prevent regressions when adding new tests, jenkinsci/plugin-pom#1178 introduced a new flag that enables a Maven Enforcer rule banning org.junit.* imports while allowing org.junit.jupiter.*.\nWith this change, the build will fail if any org.junit.* imports are introduced.\nTesting done\nNone. Rely on ci.jenkins.io.\nSubmitter checklist\n\n Make sure you are opening from a topic/feature/bugfix branch (right side) and not your main branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub or Jira\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests that demonstrate the feature works or the issue is fixed",
       "createdAt": "2025-10-01T07:22:26Z"
+    },
+    {
+      "title": "Ban JUnit 4 imports",
+      "url": "https://github.com/jenkinsci/categorized-view-plugin/pull/123",
+      "repository": "jenkinsci/categorized-view-plugin",
+      "state": "MERGED",
+      "author": "strangelookingnerd",
+      "labels": [
+        "test"
+      ],
+      "body": "Ban JUnit 4 imports\nTo prevent regressions when adding new tests, jenkinsci/plugin-pom#1178 introduced a new flag that enables a Maven Enforcer rule banning org.junit.* imports while allowing org.junit.jupiter.*.\nWith this change, the build will fail if any org.junit.* imports are introduced.\nTesting done\nNone. Rely on ci.jenkins.io.\nSubmitter checklist\n\n Make sure you are opening from a topic/feature/bugfix branch (right side) and not your main branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub or Jira\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests that demonstrate the feature works or the issue is fixed",
+      "createdAt": "2025-10-02T07:16:38Z"
     },
     {
       "title": "Ban JUnit 4 imports",
