@@ -1,0 +1,33 @@
+[
+  {
+    "number": 764,
+    "title": "fix(graph): download the Update Center snapshot when it is missing",
+    "state": "OPEN",
+    "createdAt": "2026-12-31T14:42:39Z",
+    "updatedAt": "2026-12-31T18:10:11Z",
+    "user": "HerambInamke",
+    "repository": "jenkinsci/resources-ai-chatbot-plugin",
+    "pluginName": "resources-ai-chatbot",
+    "labels": null,
+    "url": "https://github.com/jenkinsci/resources-ai-chatbot-plugin/pull/764",
+    "description": "Fixes #763\nSummary\nmake run-data-pipeline fails on a clean checkout because the graph step reads a file that no pipeline step downloads. This started with #449.\nAs agreed in #763, the snapshot is now downloaded only when it is missing:\nif --refresh-update-center is set, or the default snapshot is missing\n  download it\nbuild the graph from the snapshot on disk\n\n\nAn existing file is reused, as before. The Makefile does not change.\nOnly the default data/raw/update-center.actual.json is downloaded this way. A mistyped --update-center-path still fails.\nThe backend tests now also run when the Makefile changes, because the new tests read its recipe.\n\nThis replaces #669.\nTesting done\nmake run-data-graph IS_CPU_REQ=1 on a fresh clone with the real plugin chunks (about 19,200) (Debian 12, Python 3.12):\n\n\n\nCase\nResult\n\n\n\n\nBefore, no snapshot\nFileNotFoundError (log)\n\n\nAfter, no snapshot\nDownloads it, builds 5913 triples and 2160 nodes\n\n\nAfter, second run\nNo download, file unchanged, same graph\n\n\nAfter, network blocked\nNo download, same graph\n\n\n\nThe full make run-data-pipeline IS_CPU_REQ=1 passed on a fresh clone with the first version of this PR (da161eb), including all three FAISS indexes. I did not repeat the full crawl after the change to download only when missing. On a clean checkout both versions download the file and build the graph the same way.\nNew unit tests, with the download mocked: a missing snapshot is downloaded (fails on main), an existing one is reused, and a mistyped path fails. Full suites on Python 3.13: 1066 unit tests passed and 3 skipped, 36 integration tests passed.\nMerge Danger\nDoor: two-way. No data format changes.\nBlast radius: small. An old snapshot stays in use until someone passes --refresh-update-center, deletes it, or the API refreshes it at startup.\nSubmitter checklist\n\n Make sure you are opening from a topic/feature/bugfix branch (right side) and not your main branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub or Jira\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests that demonstrate the feature works or the issue is fixed",
+    "checkStatus": "SUCCESS"
+  },
+  {
+    "number": 440,
+    "title": "Declare json-api as a direct dependency",
+    "state": "MERGED",
+    "createdAt": "2026-12-30T10:44:11Z",
+    "updatedAt": "2026-12-30T14:32:16Z",
+    "user": "ananyasaras",
+    "repository": "jenkinsci/postgresql-fingerprint-storage-plugin",
+    "pluginName": "postgresql-fingerprint-storage",
+    "labels": [
+      "dependencies",
+      "chore"
+    ],
+    "url": "https://github.com/jenkinsci/postgresql-fingerprint-storage-plugin/pull/440",
+    "description": "Both DataConversion and PostgreSQLFingerprintStorage use org.json, but the plugin currently gets json-api as a transitive dependency of flyway-api.\nNewer versions of flyway-api no longer bring in json-api. I ran into this while testing the Plugin Modernizer's UpgradeToRecommendCoreVersion recipe with Jenkins 2.568, where compilation failed with package org.json does not exist.\nThis PR declares json-api directly and leaves the version to the Jenkins plugin BOM.\nTesting done\nI ran clean compile with Enforcer skipped to isolate the compilation failure.\n\n\n\nCode\nResult\n\n\n\n\nBefore the upgrade\nPasses\n\n\nAfter the upgrade\nFails with package org.json does not exist\n\n\nAfter the upgrade with json-api declared\nPasses\n\n\n\nOn the current baseline with this change, mvn -B -ntp -Dset.changelist clean verify passed on Java 21 with all 32 tests passing.\nThe upgraded build also has a separate jaxb-impl version conflict, which is outside the scope of this PR.\nSubmitter checklist\n\n Make sure you are opening from a topic/feature/bugfix branch and not your main branch!\n Ensure that the pull request title represents the desired changelog entry\n Please describe what you did\n Link to relevant issues in GitHub or Jira\n Link to relevant pull requests, esp. upstream and downstream changes\n Ensure you have provided tests that demonstrate the feature works or the issue is fixed",
+    "checkStatus": "SUCCESS"
+  }
+]
